@@ -1,0 +1,3 @@
+[[rule]]
+name = "owncloud"
+type = "BG_CPUIO"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "dropbox"
+type = "BG_CPUIO"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "protonmail-bridge"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "bridge"
+type = "BG_CPUIO"

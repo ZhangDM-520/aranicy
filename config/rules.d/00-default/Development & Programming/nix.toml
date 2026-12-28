@@ -1,0 +1,39 @@
+[[rule]]
+name = "nix"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nix-daemon"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nix-store"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nom"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nom-shell"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nixd"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nixd-attrset-eval"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nil"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nixpkgs-review"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nh"
+type = "BG_CPUIO"

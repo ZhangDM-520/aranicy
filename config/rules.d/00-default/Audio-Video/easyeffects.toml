@@ -1,0 +1,3 @@
+[[rule]]
+name = "easyeffects"
+type = "LowLatency_RT"

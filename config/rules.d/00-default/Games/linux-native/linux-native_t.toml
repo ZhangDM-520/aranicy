@@ -1,0 +1,539 @@
+[[rule]]
+name = "Tabletop Simulator.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TabooUniversity"
+type = "Game"
+
+[[rule]]
+name = "TOI1ArtBook.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TOI.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TOI2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tainted_Grail.x86_64"
+type = "Game"
+
+[[rule]]
+name = "taisei"
+type = "Game"
+
+[[rule]]
+name = "t-engine"
+type = "Game"
+
+[[rule]]
+name = "t-engine64"
+type = "Game"
+
+[[rule]]
+name = "Tangledeep.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tank Force.x86_64"
+type = "Game"
+
+[[rule]]
+name = "tankionline"
+type = "Game"
+
+[[rule]]
+name = "Tank-Team"
+type = "Game"
+
+[[rule]]
+name = "Tannenberg"
+type = "Game"
+
+[[rule]]
+name = "Tap Ninja.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tap Wizard 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TavernMaster.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TDS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TeamfightManager2"
+type = "Game"
+
+[[rule]]
+name = "tf_linux64"
+type = "Game"
+
+[[rule]]
+name = "tf2classified_linux64"
+type = "Game"
+
+[[rule]]
+name = "TMNT"
+type = "Game"
+
+[[rule]]
+name = "teeworlds"
+type = "Game"
+
+[[rule]]
+name = "teeworlds_srv"
+type = "Game"
+
+[[rule]]
+name = "runme"
+type = "Game"
+
+[[rule]]
+name = "Tempest.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tenpure"
+type = "Game"
+
+[[rule]]
+name = "TennisElbow2013"
+type = "Game"
+
+[[rule]]
+name = "Terminator 2D NO FATE"
+type = "Game"
+
+[[rule]]
+name = "Terraformental.x86_64"
+type = "Game"
+
+[[rule]]
+name = "terraformers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Terra Nil.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Terraria.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TerraTechLinux64.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Teslagrad"
+type = "Game"
+
+[[rule]]
+name = "That's not my neighbor (Steam).x86_64"
+type = "Game"
+
+[[rule]]
+name = "Thea.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ThemsFightinHerds.Linux.x64"
+type = "Game"
+
+[[rule]]
+name = "TheoTown32"
+type = "Game"
+
+[[rule]]
+name = "TheoTown64"
+type = "Game"
+
+[[rule]]
+name = "TheyBleedPixels"
+type = "Game"
+
+[[rule]]
+name = "ThimbleweedPark"
+type = "Game"
+
+[[rule]]
+name = "tfol"
+type = "Game"
+
+[[rule]]
+name = "Police.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Police2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "This War of Mine"
+type = "Game"
+
+[[rule]]
+name = "thomasWasAlone"
+type = "Game"
+
+[[rule]]
+name = "ThriftyBusiness"
+type = "Game"
+
+[[rule]]
+name = "ThriveLauncher"
+type = "Game"
+
+[[rule]]
+name = "Thrive"
+type = "Game"
+
+[[rule]]
+name = "Throbbin Hood 🏹🔞.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TiamatX"
+type = "Game"
+
+[[rule]]
+name = "Ticket to Ride"
+type = "Game"
+
+[[rule]]
+name = "Timberman.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TimeClickers.x86"
+type = "Game"
+
+[[rule]]
+name = "TimeClickers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Timeflow.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheAncientSpectres_amd64"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheAncientSpectres_i386"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheFinalEnigma_amd64"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheFinalEnigma_i386"
+type = "Game"
+
+[[rule]]
+name = "Timespinner"
+type = "Game"
+
+[[rule]]
+name = "tinyandbig"
+type = "Game"
+
+[[rule]]
+name = "TinyAquarium.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tiny Bookshop.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TinyDinoRoyale.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CGH-Linux-Test"
+type = "Game"
+
+[[rule]]
+name = "tis100.x86"
+type = "Game"
+
+[[rule]]
+name = "tis100.x86_64"
+type = "Game"
+
+[[rule]]
+name = "tModLoader"
+type = "Game"
+
+[[rule]]
+name = "backinthegroove.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TOEM.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TokiTori.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "TokiTori2.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "TokiTori2.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TombRaider"
+type = "Game"
+
+[[rule]]
+name = "ToothAndTail"
+type = "Game"
+
+[[rule]]
+name = "Torchlight.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Torchlight.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Torchlight2.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Torchlight2.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "toribash_steam"
+type = "Game"
+
+[[rule]]
+name = "TidesOfNumenera"
+type = "Game"
+
+[[rule]]
+name = "totallyreliabledeliveryservice.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Attila"
+type = "Game"
+
+[[rule]]
+name = "game.i386"
+type = "Game"
+
+[[rule]]
+name = "Medieval2"
+type = "Game"
+
+[[rule]]
+name = "Rome2"
+type = "Game"
+
+[[rule]]
+name = "Rome"
+type = "Game"
+
+[[rule]]
+name = "Shogun2"
+type = "Game"
+
+[[rule]]
+name = "ThreeKingdoms"
+type = "Game"
+
+[[rule]]
+name = "TotalWarhammer"
+type = "Game"
+
+[[rule]]
+name = "TotalWarhammer2"
+type = "Game"
+
+[[rule]]
+name = "TotalWarhammer3"
+type = "Game"
+
+[[rule]]
+name = "parent.amd64"
+type = "Game"
+
+[[rule]]
+name = "parent.x86"
+type = "Game"
+
+[[rule]]
+name = "TowerFall"
+type = "Game"
+
+[[rule]]
+name = "TowerOfTime.x86"
+type = "Game"
+
+[[rule]]
+name = "TowerOfTime.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Tower-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "train-valley.x86"
+type = "Game"
+
+[[rule]]
+name = "train-valley.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TrainValley2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Transformice"
+type = "Game"
+
+[[rule]]
+name = "Transistor"
+type = "Game"
+
+[[rule]]
+name = "TransportFever"
+type = "Game"
+
+[[rule]]
+name = "TransportFever2"
+type = "Game"
+
+[[rule]]
+name = "TreesHateYou.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Trials Survivors.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TRICKING 0 ALPHA.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TrickyTowers.x86"
+type = "Game"
+
+[[rule]]
+name = "trine2_linux_32bit"
+type = "Game"
+
+[[rule]]
+name = "trine3_linux_64bit"
+type = "Game"
+
+[[rule]]
+name = "trine1_linux_32bit"
+type = "Game"
+
+[[rule]]
+name = "Tropico5"
+type = "Game"
+
+[[rule]]
+name = "Tropico6-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "TrypFPV-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Turing Complete.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Turmoil.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Turnip Boy Commits Tax Evasion.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TurokEx"
+type = "Game"
+
+[[rule]]
+name = "Turok2Ex"
+type = "Game"
+
+[[rule]]
+name = "Twinkleby.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TPC.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TPH.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Borelli.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TPM.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TypeRider.x86"
+type = "Game"
+
+[[rule]]
+name = "Tyranny.x86"
+type = "Game"
+
+[[rule]]
+name = "Tyranny.x86_64"
+type = "Game"
+
+[[rule]]
+name = "tyr-glquake"
+type = "Game"
+
+[[rule]]
+name = "tyr-glqwcl"
+type = "Game"
+
+[[rule]]
+name = "tyr-quake"
+type = "Game"
+
+[[rule]]
+name = "tyr-qwcl"
+type = "Game"
+
+[[rule]]
+name = "TY"
+type = "Game"

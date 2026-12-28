@@ -1,0 +1,7 @@
+[[rule]]
+name = "niri"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "niri-session"
+type = "LowLatency_RT"

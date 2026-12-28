@@ -1,0 +1,7 @@
+[[rule]]
+name = "kdeconnect-indicator"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kdeconnectd"
+type = "BG_CPUIO"

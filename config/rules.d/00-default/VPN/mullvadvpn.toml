@@ -1,0 +1,7 @@
+[[rule]]
+name = "mullvad-daemon"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "mullvad-gui"
+type = "Doc-View"

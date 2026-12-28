@@ -1,0 +1,7 @@
+[[rule]]
+name = "qbittorrent"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "qbittorrent-nox"
+type = "BG_CPUIO"

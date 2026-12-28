@@ -1,0 +1,1111 @@
+[[rule]]
+name = "mahjongP.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadow Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Light.exe"
+type = "Game"
+
+[[rule]]
+name = "canyu.exe"
+type = "Game"
+
+[[rule]]
+name = "BackpackJianghu.exe"
+type = "Game"
+
+[[rule]]
+name = "miniBONG.exe"
+type = "Game"
+
+[[rule]]
+name = "Aliya-Dawn Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Subzero.exe"
+type = "Game"
+
+[[rule]]
+name = "GirlsNationGame.exe"
+type = "Game"
+
+[[rule]]
+name = "slime.exe"
+type = "Game"
+
+[[rule]]
+name = "AfterLongNight.exe"
+type = "Game"
+
+[[rule]]
+name = "coder.exe"
+type = "Game"
+
+[[rule]]
+name = "Lord and Maiden.exe"
+type = "Game"
+
+[[rule]]
+name = "Cricket.exe"
+type = "Game"
+
+[[rule]]
+name = "CatFantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "A_Second_Chance_to_Relive_Summer.exe"
+type = "Game"
+
+[[rule]]
+name = "KaijuPrincess.exe"
+type = "Game"
+
+[[rule]]
+name = "Take Me To The Dungeon!!.exe"
+type = "Game"
+
+[[rule]]
+name = "TheWorldOfKongFu.exe"
+type = "Game"
+
+[[rule]]
+name = "C2Dgame.exe"
+type = "Game"
+
+[[rule]]
+name = "C2Dgame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TOHOTOPIA.exe"
+type = "Game"
+
+[[rule]]
+name = "dgqzywm.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonBrawl.exe"
+type = "Game"
+
+[[rule]]
+name = "Return From Core.exe"
+type = "Game"
+
+[[rule]]
+name = "EastNorthStory.exe"
+type = "Game"
+
+[[rule]]
+name = "DongBeiZhiXia.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Hero of Ice Fairy Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Hero of Ice Fairy Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "ModTheLBoL.Desktop.exe"
+type = "Game"
+
+[[rule]]
+name = "LBoL.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Blooming Soul.exe"
+type = "Game"
+
+[[rule]]
+name = "BalladsOfHongye.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Dystopian.exe"
+type = "Game"
+
+[[rule]]
+name = "JC.exe"
+type = "Game"
+
+[[rule]]
+name = "RollQ.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RollQ-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyCivilization.exe"
+type = "Game"
+
+[[rule]]
+name = "fzzml.exe"
+type = "Game"
+
+[[rule]]
+name = "ChronicleOfScarlet.exe"
+type = "Game"
+
+[[rule]]
+name = "FFWallpaper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FFSL.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PassTheFear.exe"
+type = "Game"
+
+[[rule]]
+name = "NotesOfSoulServer-Win64-Shipping.exe"
+type = "Service"
+
+[[rule]]
+name = "fxl.exe"
+type = "Game"
+
+[[rule]]
+name = "fxl-32.exe"
+type = "Game"
+
+[[rule]]
+name = "M3K3.exe"
+type = "Game"
+
+[[rule]]
+name = "M3K4.exe"
+type = "Game"
+
+[[rule]]
+name = "M3K5.exe"
+type = "Game"
+
+[[rule]]
+name = "ThankYouForYourApplicationDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "怪棋物语.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleDevils.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleKitty.exe"
+type = "Game"
+
+[[rule]]
+name = "GuaJiShenHua.exe"
+type = "Game"
+
+[[rule]]
+name = "MoNiShouYou.exe"
+type = "Game"
+
+[[rule]]
+name = "guajixiuxian.exe"
+type = "Game"
+
+[[rule]]
+name = "mini_guaji.exe"
+type = "Game"
+
+[[rule]]
+name = "guigubahuang.exe"
+type = "Game"
+
+[[rule]]
+name = "GuJian2.exe"
+type = "Game"
+
+[[rule]]
+name = "GuJian.exe"
+type = "Game"
+
+[[rule]]
+name = "GuJianConfigTool.exe"
+type = "Game"
+
+[[rule]]
+name = "GuLong.exe"
+type = "Game"
+
+[[rule]]
+name = "鼓手余命十日谭.exe"
+type = "Game"
+
+[[rule]]
+name = "海沙风云.exe"
+type = "Game"
+
+[[rule]]
+name = "HanChen.exe"
+type = "Game"
+
+[[rule]]
+name = "OceanTradeKings.exe"
+type = "Game"
+
+[[rule]]
+name = "J2.exe"
+type = "Game"
+
+[[rule]]
+name = "UninhabitedIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "TalesofWasteLand.exe"
+type = "Game"
+
+[[rule]]
+name = "xldr_aurakingdom_gl_loader_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "hxss.exe"
+type = "Game"
+
+[[rule]]
+name = "jcGame.exe"
+type = "Game"
+
+[[rule]]
+name = "jianghukezhan.exe"
+type = "Game"
+
+[[rule]]
+name = "project-beifa-client-full.exe"
+type = "Game"
+
+[[rule]]
+name = "降妖散记.exe"
+type = "Game"
+
+[[rule]]
+name = "Arrow a Row.exe"
+type = "Game"
+
+[[rule]]
+name = "KalpaOfSword.exe"
+type = "Game"
+
+[[rule]]
+name = "Kengakimi.exe"
+type = "Game"
+
+[[rule]]
+name = "DeathIntern.exe"
+type = "Game"
+
+[[rule]]
+name = "Cellveillance.exe"
+type = "Game"
+
+[[rule]]
+name = "JinGu.exe"
+type = "Game"
+
+[[rule]]
+name = "Stiff Neck.exe"
+type = "Game"
+
+[[rule]]
+name = "RE.exe"
+type = "Game"
+
+[[rule]]
+name = "Abyss.exe"
+type = "Game"
+
+[[rule]]
+name = "Jixie Lianxin.exe"
+type = "Game"
+
+[[rule]]
+name = "决战紫禁怀旧服.exe"
+type = "Game"
+
+[[rule]]
+name = "game_original.exe"
+type = "Game"
+
+[[rule]]
+name = "开局一把剑.exe"
+type = "Game"
+
+[[rule]]
+name = "DinoIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "懒人修仙传.exe"
+type = "Game"
+
+[[rule]]
+name = "LanRen2.exe"
+type = "Game"
+
+[[rule]]
+name = "BeastSaga.exe"
+type = "Game"
+
+[[rule]]
+name = "ChongZhenSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "LongYinLiZhiZhuan.exe"
+type = "Game"
+
+[[rule]]
+name = "Re-xiuxian Legend.exe"
+type = "Game"
+
+[[rule]]
+name = "轮回修仙路.exe"
+type = "Game"
+
+[[rule]]
+name = "落幕之前 Before the Fall.exe"
+type = "Game"
+
+[[rule]]
+name = "METEORITEFALL.exe"
+type = "Game"
+
+[[rule]]
+name = "LoserIsekaieSJT.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LoserIsekaieSJT-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LoserIsekaieSJTDemo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LoserIsekaieSJTDemo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CatCaptains.exe"
+type = "Game"
+
+[[rule]]
+name = "妹居物语.exe"
+type = "Game"
+
+[[rule]]
+name = "LSP2Game.exe"
+type = "Game"
+
+[[rule]]
+name = "LSP2Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "LSPGame.exe"
+type = "Game"
+
+[[rule]]
+name = "觅长生.exe"
+type = "Game"
+
+[[rule]]
+name = "mjs.exe"
+type = "Game"
+
+[[rule]]
+name = "MingJing.exe"
+type = "Game"
+
+[[rule]]
+name = "FameAndWealth.exe"
+type = "Game"
+
+[[rule]]
+name = "LateMing.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LateMing-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GameOfFate2.exe"
+type = "Game"
+
+[[rule]]
+name = "GameOfFate3.exe"
+type = "Game"
+
+[[rule]]
+name = "MarisaReturnTheBook.exe"
+type = "Game"
+
+[[rule]]
+name = "Sim Empire.exe"
+type = "Game"
+
+[[rule]]
+name = "末日战姬.exe"
+type = "Game"
+
+[[rule]]
+name = "墨仙箓.exe"
+type = "Game"
+
+[[rule]]
+name = "WuXiuXianTu.exe"
+type = "Game"
+
+[[rule]]
+name = "YourWife.exe"
+type = "Game"
+
+[[rule]]
+name = "AfterYouLeft_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "nshm.exe"
+type = "Game"
+
+[[rule]]
+name = "WarmSnow.exe"
+type = "Game"
+
+[[rule]]
+name = "BoxingWaifu.exe"
+type = "Game"
+
+[[rule]]
+name = "P5XGame.exe"
+type = "Game"
+
+[[rule]]
+name = "P5XLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "WLM.exe"
+type = "Game"
+
+[[rule]]
+name = "RevengeOnGoldDiggers.exe"
+type = "Game"
+
+[[rule]]
+name = "REST IN PEACE.exe"
+type = "Game"
+
+[[rule]]
+name = "POQ.exe"
+type = "Game"
+
+[[rule]]
+name = "Poq.exe"
+type = "Game"
+
+[[rule]]
+name = "KIOU.exe"
+type = "Game"
+
+[[rule]]
+name = "Whispering Village.exe"
+type = "Game"
+
+[[rule]]
+name = "wuxia_launch.exe"
+type = "Game"
+
+[[rule]]
+name = "game_rm.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "game_rm-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "三国百将牌.exe"
+type = "Game"
+
+[[rule]]
+name = "Sango.exe"
+type = "Game"
+
+[[rule]]
+name = "Sango2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sango3.exe"
+type = "Game"
+
+[[rule]]
+name = "Sango5.exe"
+type = "Game"
+
+[[rule]]
+name = "Sango6.exe"
+type = "Game"
+
+[[rule]]
+name = "SG8.exe"
+type = "Game"
+
+[[rule]]
+name = "SGC.exe"
+type = "Game"
+
+[[rule]]
+name = "Sgsc10th.exe"
+type = "Game"
+
+[[rule]]
+name = "SangokushiBOND.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLostVillage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheLostVillage-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "少女的移动城堡.exe"
+type = "Game"
+
+[[rule]]
+name = "GrilsFrontLine.exe"
+type = "Game"
+
+[[rule]]
+name = "Maiden And Lord.exe"
+type = "Game"
+
+[[rule]]
+name = "Terminal.exe"
+type = "Game"
+
+[[rule]]
+name = "Luoyang.exe"
+type = "Game"
+
+[[rule]]
+name = "ZsdovThiGodhrkar-32.exe"
+type = "Game"
+
+[[rule]]
+name = "ZsdovThiGodhrkar.exe"
+type = "Game"
+
+[[rule]]
+name = "hallclient.exe"
+type = "Game"
+
+[[rule]]
+name = "ACE-Launcher64.exe"
+type = "Game"
+
+[[rule]]
+name = "SX.exe"
+type = "Game"
+
+[[rule]]
+name = "GodForsaken.exe"
+type = "Game"
+
+[[rule]]
+name = "Shattered Divinities.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeRestaurant.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeSupermarket.exe"
+type = "Game"
+
+[[rule]]
+name = "DreamOfLadyZombie.exe"
+type = "Game"
+
+[[rule]]
+name = "Dating4Girls.exe"
+type = "Game"
+
+[[rule]]
+name = "BloodySpell.exe"
+type = "Game"
+
+[[rule]]
+name = "ilostmyjob.exe"
+type = "Game"
+
+[[rule]]
+name = "GNSBT.exe"
+type = "Game"
+
+[[rule]]
+name = "ShuShan.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShuShan-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "蜀仙传.exe"
+type = "Game"
+
+[[rule]]
+name = "AncientVersion.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AncientVersion-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fate Seeker Journey.exe"
+type = "Game"
+
+[[rule]]
+name = "FateSeeker.exe"
+type = "Game"
+
+[[rule]]
+name = "FateSeekerII.exe"
+type = "Game"
+
+[[rule]]
+name = "J2Card.exe"
+type = "Game"
+
+[[rule]]
+name = "mystina_heroes.exe"
+type = "Game"
+
+[[rule]]
+name = "MKSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "CavalryGirls.exe"
+type = "Game"
+
+[[rule]]
+name = "Noobs Want To Live.exe"
+type = "Game"
+
+[[rule]]
+name = "Touqi.exe"
+type = "Game"
+
+[[rule]]
+name = "CoinPushRPG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CoinPushRPG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "aLogin.exe"
+type = "Game"
+
+[[rule]]
+name = "wcp.exe"
+type = "Game"
+
+[[rule]]
+name = "WDHD6.exe"
+type = "Game"
+
+[[rule]]
+name = "hpatchz.exe"
+type = "Game"
+
+[[rule]]
+name = "wanjie.exe"
+type = "Game"
+
+[[rule]]
+name = "WXQXZ.exe"
+type = "Game"
+
+[[rule]]
+name = "UE4Game.exe"
+type = "Game"
+
+[[rule]]
+name = "文字遊戲.exe"
+type = "Game"
+
+[[rule]]
+name = "Love to Live.exe"
+type = "Game"
+
+[[rule]]
+name = "App.exe"
+type = "Game"
+
+[[rule]]
+name = "FromJianghu.exe"
+type = "Game"
+
+[[rule]]
+name = "SevenDaysLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "The seven days i spent with you.exe"
+type = "Game"
+
+[[rule]]
+name = "Demonic Mahjong.exe"
+type = "Game"
+
+[[rule]]
+name = "IAmTheDao.exe"
+type = "Game"
+
+[[rule]]
+name = "MIDA.exe"
+type = "Game"
+
+[[rule]]
+name = "Long Live The Emperor.exe"
+type = "Game"
+
+[[rule]]
+name = "winpc_launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Trials of Innocence.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMortal.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheMortal-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "YoungHero.exe"
+type = "Game"
+
+[[rule]]
+name = "wuxia.exe"
+type = "Game"
+
+[[rule]]
+name = "百花杀尽.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal3AWorks.exe"
+type = "Game"
+
+[[rule]]
+name = "PAL3A.exe"
+type = "Game"
+
+[[rule]]
+name = "咸鱼的挂机游戏快餐版.exe"
+type = "Game"
+
+[[rule]]
+name = "咸鱼的挂机游戏.exe"
+type = "Game"
+
+[[rule]]
+name = "咸鱼的挂机游戏(English).exe"
+type = "Game"
+
+[[rule]]
+name = "MyJourneyStory.exe"
+type = "Game"
+
+[[rule]]
+name = "heyboxacc.exe"
+type = "Game"
+
+[[rule]]
+name = "LostInTheSecret_GameMake_Import.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyShadowsInterwovenHearts.exe"
+type = "Game"
+
+[[rule]]
+name = "MiniMartialWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "下一站江湖Ⅱ.exe"
+type = "Game"
+
+[[rule]]
+name = "PathOfWuxia.exe"
+type = "Game"
+
+[[rule]]
+name = "WindstopStrategy.exe"
+type = "Game"
+
+[[rule]]
+name = "Happiness Double Room.exe"
+type = "Game"
+
+[[rule]]
+name = "星空列车与白的旅行.exe"
+type = "Game"
+
+[[rule]]
+name = "xmgj.exe"
+type = "Game"
+
+[[rule]]
+name = "StarArc_Echo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StarArc_Echo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Clover Days Plus.exe"
+type = "Game"
+
+[[rule]]
+name = "evelauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "LogLite.exe"
+type = "Game"
+
+[[rule]]
+name = "XZYPlay.exe"
+type = "Game"
+
+[[rule]]
+name = "xlcx.exe"
+type = "Game"
+
+[[rule]]
+name = "Immortal.exe"
+type = "Game"
+
+[[rule]]
+name = "cultivation_idle.exe"
+type = "Game"
+
+[[rule]]
+name = "xiuxianWPF.exe"
+type = "Game"
+
+[[rule]]
+name = "Night Blood W Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "JungleGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JungleGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CosClient.exe"
+type = "Game"
+
+[[rule]]
+name = "patch.exe"
+type = "Game"
+
+[[rule]]
+name = "steam_patch.exe"
+type = "Game"
+
+[[rule]]
+name = "英雄黄昏.exe"
+type = "Game"
+
+[[rule]]
+name = "TheInvisibleGuardian.exe"
+type = "Game"
+
+[[rule]]
+name = "异世界厨房：女子高中生的美食餐厅.exe"
+type = "Game"
+
+[[rule]]
+name = "EndlessBlackSong.exe"
+type = "Game"
+
+[[rule]]
+name = "haak.exe"
+type = "Game"
+
+[[rule]]
+name = "OurBriefEternity.exe"
+type = "Game"
+
+[[rule]]
+name = "eternaltree.exe"
+type = "Game"
+
+[[rule]]
+name = "月华辉映之刻.exe"
+type = "Game"
+
+[[rule]]
+name = "Night of the Full Moon.exe"
+type = "Game"
+
+[[rule]]
+name = "Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "dragon.exe"
+type = "Game"
+
+[[rule]]
+name = "ZJDD.exe"
+type = "Game"
+
+[[rule]]
+name = "DisasterPRPlus.exe"
+type = "Game"
+
+[[rule]]
+name = "葬花.exe"
+type = "Game"
+
+[[rule]]
+name = "造梦西游：无双.exe"
+type = "Game"
+
+[[rule]]
+name = "Legion of Valkyrie.exe"
+type = "Game"
+
+[[rule]]
+name = "AutoRTS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AutoRTS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Supreme Summoner.exe"
+type = "Game"
+
+[[rule]]
+name = "Journey of Realm Dawn Dew.exe"
+type = "Game"
+
+[[rule]]
+name = "PatrioticWar.exe"
+type = "Game"
+
+[[rule]]
+name = "ZX.exe"
+type = "Game"
+
+[[rule]]
+name = "BadPunPC.exe"
+type = "Game"
+
+[[rule]]
+name = "SweetHome.exe"
+type = "Game"
+
+[[rule]]
+name = "zjy.exe"
+type = "Game"
+
+[[rule]]
+name = "qbf.exe"
+type = "Game"
+
+[[rule]]
+name = "CFS.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfTheThreeKingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfTheThreeKingdomsNoNvGuan.exe"
+type = "Game"
+
+[[rule]]
+name = "EastTradeTycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "boukensyachan_syokusyuSLG.exe"
+type = "Game"
+
+[[rule]]
+name = "zcytx.exe"
+type = "Game"
+
+[[rule]]
+name = "Protagonist.exe"
+type = "Game"
+
+[[rule]]
+name = "逐鹿.exe"
+type = "Game"
+
+[[rule]]
+name = "Desktop Kitten Girl.exe"
+type = "Game"
+
+[[rule]]
+name = "EasternEra.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EasternEra-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "the last immortals.exe"
+type = "Game"

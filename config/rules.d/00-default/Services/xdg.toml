@@ -1,0 +1,43 @@
+[[rule]]
+name = "xdg-desktop-portal"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-gtk"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-gnome"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-hyprland"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-kde"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-lxqt"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-shana"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-wlr"
+type = "Service"
+
+[[rule]]
+name = "xdg-desktop-portal-xapp"
+type = "Service"
+
+[[rule]]
+name = "xdg-document-portal"
+type = "Service"
+
+[[rule]]
+name = "xdg-permission-store"
+type = "Service"

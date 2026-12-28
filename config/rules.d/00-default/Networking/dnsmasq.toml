@@ -1,0 +1,3 @@
+[[rule]]
+name = "dnsmasq"
+type = "Doc-View"

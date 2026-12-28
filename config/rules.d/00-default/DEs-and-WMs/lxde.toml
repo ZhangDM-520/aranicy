@@ -1,0 +1,3 @@
+[[rule]]
+name = "pcmanfm"
+type = "LowLatency_RT"

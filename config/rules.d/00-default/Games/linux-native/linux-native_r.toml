@@ -1,0 +1,319 @@
+[[rule]]
+name = "RaceOfLife"
+type = "Game"
+
+[[rule]]
+name = "RaceTheSun.x86"
+type = "Game"
+
+[[rule]]
+name = "RC.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Rail Route.x86"
+type = "Game"
+
+[[rule]]
+name = "RailwayEmpire"
+type = "Game"
+
+[[rule]]
+name = "Rakuen.amd64"
+type = "Game"
+
+[[rule]]
+name = "REMProject.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Ravager"
+type = "Game"
+
+[[rule]]
+name = "ravenfield.x86_64"
+type = "Game"
+
+[[rule]]
+name = "rbdoom3bfg"
+type = "Game"
+
+[[rule]]
+name = "ReassemblySteam64"
+type = "Game"
+
+[[rule]]
+name = "Rebel Cops.x86_64"
+type = "Game"
+
+[[rule]]
+name = "receiver"
+type = "Game"
+
+[[rule]]
+name = "Receiver2"
+type = "Game"
+
+[[rule]]
+name = "ReclaimingtheLost"
+type = "Game"
+
+[[rule]]
+name = "redorchestra-bin"
+type = "Game"
+
+[[rule]]
+name = "Refence.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Refunct-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Regions of Ruin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Reigns.x86"
+type = "Game"
+
+[[rule]]
+name = "Reigns.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ReignsGoT.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ReignsGoT.x86"
+type = "Game"
+
+[[rule]]
+name = "Reigns2.x86"
+type = "Game"
+
+[[rule]]
+name = "Reigns2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RelicHuntersZero"
+type = "Game"
+
+[[rule]]
+name = "Rento.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Replicube.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Resolutiion.x86_64"
+type = "Game"
+
+[[rule]]
+name = "retrocityrampage"
+type = "Game"
+
+[[rule]]
+name = "Retrocycles"
+type = "Game"
+
+[[rule]]
+name = "Retrocycles_Dedicated"
+type = "Service"
+
+[[rule]]
+name = "Return to Monkey Island"
+type = "Game"
+
+[[rule]]
+name = "Reus"
+type = "Game"
+
+[[rule]]
+name = "reversion"
+type = "Game"
+
+[[rule]]
+name = "rhythia"
+type = "Game"
+
+[[rule]]
+name = "Rhythm Doctor"
+type = "Game"
+
+[[rule]]
+name = "Mahjong-JP.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RimWorldLinux"
+type = "Game"
+
+[[rule]]
+name = "riot-web"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "Rise of Industry.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RiseOfTheTombRaider"
+type = "Game"
+
+[[rule]]
+name = "ROWS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RisingLords"
+type = "Game"
+
+[[rule]]
+name = "risingworld"
+type = "Game"
+
+[[rule]]
+name = "RisingWorld.x64"
+type = "Game"
+
+[[rule]]
+name = "Risk_of_Rain"
+type = "Game"
+
+[[rule]]
+name = "RCRU"
+type = "Game"
+
+[[rule]]
+name = "RoadRedemption.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Roadwarden"
+type = "Game"
+
+[[rule]]
+name = "Robocraft.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Robothorium.x86"
+type = "Game"
+
+[[rule]]
+name = "Disco Dodgeball.x86"
+type = "Game"
+
+[[rule]]
+name = "Disco Dodgeball.x86_64"
+type = "Game"
+
+[[rule]]
+name = "rbz.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Rochard"
+type = "Game"
+
+[[rule]]
+name = "rocketbirds.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "RocketLeague"
+type = "Game"
+
+[[rule]]
+name = "Roguebook"
+type = "Game"
+
+[[rule]]
+name = "Rogue Genesia.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RogueLegacy"
+type = "Game"
+
+[[rule]]
+name = "RogueLegacy2"
+type = "Game"
+
+[[rule]]
+name = "RogueLegacy2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RogueVoltage.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Roots of Pacha.x86_64"
+type = "Game"
+
+[[rule]]
+name = "rott-registered"
+type = "Game"
+
+[[rule]]
+name = "rott-shareware"
+type = "Game"
+
+[[rule]]
+name = "rott"
+type = "Game"
+
+[[rule]]
+name = "rottexpr"
+type = "Game"
+
+[[rule]]
+name = "RPG Maker MV"
+type = "Game"
+
+[[rule]]
+name = "Ruiner-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "rs3linux"
+type = "Game"
+
+[[rule]]
+name = "rs2client"
+type = "Game"
+
+[[rule]]
+name = "launch_config"
+type = "Game"
+
+[[rule]]
+name = "launch_game"
+type = "Game"
+
+[[rule]]
+name = "ZeusRunner.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RUSH.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "RussianLifeSimulator.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RUSSIAPHOBIA.x86_64"
+type = "Game"
+
+[[rule]]
+name = "rust"
+type = "Game"

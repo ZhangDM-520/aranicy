@@ -1,0 +1,391 @@
+[[rule]]
+name = "YachtDice.exe"
+type = "Game"
+
+[[rule]]
+name = "NRZGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakuza0.exe"
+type = "Game"
+
+[[rule]]
+name = "yakuza0_dc.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakuza3.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakuza4.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakuza5.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakuza6.exe"
+type = "Game"
+
+[[rule]]
+name = "yakuzakiwami_r.exe"
+type = "Game"
+
+[[rule]]
+name = "yakuzakiwami2_r.exe"
+type = "Game"
+
+[[rule]]
+name = "YakuzaKiwami2.exe"
+type = "Game"
+
+[[rule]]
+name = "YakuzaKiwami.exe"
+type = "Game"
+
+[[rule]]
+name = "YakuzaLikeADragon.exe"
+type = "Game"
+
+[[rule]]
+name = "MassageShop.exe"
+type = "Game"
+
+[[rule]]
+name = "YandereSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Yaoling.exe"
+type = "Game"
+
+[[rule]]
+name = "yapyap.exe"
+type = "Game"
+
+[[rule]]
+name = "YAR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "YAR-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "YargisServer.exe"
+type = "Service"
+
+[[rule]]
+name = "YargisServerConfig.exe"
+type = "Service"
+
+[[rule]]
+name = "YargisFeedback.exe"
+type = "Service"
+
+[[rule]]
+name = "YARISUTEMESUBUTA.exe"
+type = "Game"
+
+[[rule]]
+name = "YM.exe"
+type = "Game"
+
+[[rule]]
+name = "THOSE GAMES.exe"
+type = "Game"
+
+[[rule]]
+name = "yearwalk.exe"
+type = "Game"
+
+[[rule]]
+name = "Yellow Taxi Goes Vroom.exe"
+type = "Game"
+
+[[rule]]
+name = "yellow.exe"
+type = "Game"
+
+[[rule]]
+name = "Yesterday.exe"
+type = "Game"
+
+[[rule]]
+name = "Yes, Your Grace.exe"
+type = "Game"
+
+[[rule]]
+name = "Yes Your Grace Snowfall.exe"
+type = "Game"
+
+[[rule]]
+name = "yaig.exe"
+type = "Game"
+
+[[rule]]
+name = "YetAnotherZombieDefense.exe"
+type = "Game"
+
+[[rule]]
+name = "YAZD_HD.exe"
+type = "Game"
+
+[[rule]]
+name = "Yet Another Zombie Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "YGGDRA REFRAIN.exe"
+type = "Game"
+
+[[rule]]
+name = "YiXianPai.exe"
+type = "Game"
+
+[[rule]]
+name = "YKMETStrade.exe"
+type = "Game"
+
+[[rule]]
+name = "Ylands.exe"
+type = "Game"
+
+[[rule]]
+name = "Ymir.exe"
+type = "Game"
+
+[[rule]]
+name = "Yog-Sothoth's Yard.exe"
+type = "Game"
+
+[[rule]]
+name = "Yokai Art 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Yokai Art.exe"
+type = "Game"
+
+[[rule]]
+name = "Yoko no Hanashi.exe"
+type = "Game"
+
+[[rule]]
+name = "Yoku.exe"
+type = "Game"
+
+[[rule]]
+name = "YoloMouse.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "YoloX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "yomawari-steam.exe"
+type = "Game"
+
+[[rule]]
+name = "YookaLaylee64.exe"
+type = "Game"
+
+[[rule]]
+name = "BounceWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "YLILWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "ReplayleeWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "NightRemaster.exe"
+type = "Game"
+
+[[rule]]
+name = "totono_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "YOU ARE THE MONSTER.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kaiju_2025-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "YDKJVH.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJVM.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJVS.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJVT.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJV1.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJV2.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJV3.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJV4.EXE"
+type = "Game"
+
+[[rule]]
+name = "YDKJ6.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGame.exe"
+type = "Game"
+
+[[rule]]
+name = "yktd.exe"
+type = "Game"
+
+[[rule]]
+name = "YMBAB.exe"
+type = "Game"
+
+[[rule]]
+name = "YNAB 4.exe"
+type = "Game"
+
+[[rule]]
+name = "MonsterFarm.exe"
+type = "Game"
+
+[[rule]]
+name = "YourChronicle.exe"
+type = "Game"
+
+[[rule]]
+name = "YourMom.exe"
+type = "Game"
+
+[[rule]]
+name = "YourMother.exe"
+type = "Game"
+
+[[rule]]
+name = "YourOnlyMoveIsHUSTLE.exe"
+type = "Game"
+
+[[rule]]
+name = "YourSisters.exe"
+type = "Game"
+
+[[rule]]
+name = "YSAP.exe"
+type = "Game"
+
+[[rule]]
+name = "YoutubersLife.exe"
+type = "Game"
+
+[[rule]]
+name = "Youtubers Life 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Youtubers Life 3.exe"
+type = "Game"
+
+[[rule]]
+name = "ys1plus.exe"
+type = "Game"
+
+[[rule]]
+name = "ys9.exe"
+type = "Game"
+
+[[rule]]
+name = "ys9_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "Ysc_dx11.exe"
+type = "Game"
+
+[[rule]]
+name = "yso_win.exe"
+type = "Game"
+
+[[rule]]
+name = "Ys7.exe"
+type = "Game"
+
+[[rule]]
+name = "ysf_win.exe"
+type = "Game"
+
+[[rule]]
+name = "ysf_win_dx9.exe"
+type = "Game"
+
+[[rule]]
+name = "ys8.exe"
+type = "Game"
+
+[[rule]]
+name = "ys6_win_dx9.exe"
+type = "Game"
+
+[[rule]]
+name = "ys6_win.exe"
+type = "Game"
+
+[[rule]]
+name = "ysx_pn.exe"
+type = "Game"
+
+[[rule]]
+name = "ysx.exe"
+type = "Game"
+
+[[rule]]
+name = "dlpc.exe"
+type = "Game"
+
+[[rule]]
+name = "DuelLinksTakeOver.exe"
+type = "Game"
+
+[[rule]]
+name = "yugioh_early_days_collection.exe"
+type = "Game"
+
+[[rule]]
+name = "masterduel.exe"
+type = "Game"
+
+[[rule]]
+name = "Yunyun_Syndrome.exe"
+type = "Game"
+
+[[rule]]
+name = "yuppiepsycho.exe"
+type = "Game"

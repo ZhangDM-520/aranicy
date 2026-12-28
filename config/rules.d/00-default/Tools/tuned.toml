@@ -1,0 +1,7 @@
+[[rule]]
+name = "tuned"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "tuned-ppd"
+type = "BG_CPUIO"

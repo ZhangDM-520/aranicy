@@ -1,0 +1,4 @@
+[[rule]]
+name = "hummingbird"
+type = "LowLatency_RT"
+ionice = 1

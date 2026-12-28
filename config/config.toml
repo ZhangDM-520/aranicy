@@ -1,0 +1,43 @@
+[daemon]
+check_freq = 60
+loglevel = "info"
+log_applied_rule = false
+cgroup_load = true
+type_load = true
+rule_load = true
+
+[apply]
+nice = true
+latnice = true
+ionice = true
+sched = true
+oom_score_adj = true
+cgroup = true
+cpuset = true
+autogroup = true
+cgroup_realtime_workaround = true
+
+[collector]
+stats_socket = "/run/aranicy/collector-stats.sock"
+
+[bias]
+enable = true
+min = -1
+max = 3
+window_s = 60
+deadband_pct = 15
+min_samples = 30
+cadence_ms = 2000
+max_entries = 4096
+half_life_s = 1800
+state_path = "/var/lib/aranicy/bias-state"
+attack_min_util = 512
+starved_min_demand = 64
+starved_ratio = 0.5
+shadow = false
+lean_stage_min_ns = 64000
+lean_hop_hz = 100
+protect = ["systemd", "aranicy", "dbus-broker", "dbus-daemon", "sshd", "gdm", "sddm", "polkitd", "elogind"]
+
+[bias.groups]
+build = "^(cc1.*|lto1.*|collect2|as|ld.*)$"

@@ -1,0 +1,59 @@
+[[rule]]
+name = "X3AP_main"
+type = "Game"
+
+[[rule]]
+name = "X3FL_main"
+type = "Game"
+
+[[rule]]
+name = "test_X3FL_main"
+type = "Game"
+
+[[rule]]
+name = "test_X3TC_main"
+type = "Game"
+
+[[rule]]
+name = "X4"
+type = "Game"
+
+[[rule]]
+name = "net.studio08.xbplay"
+type = "Game"
+
+[[rule]]
+name = "XCOM2"
+type = "Game"
+
+[[rule]]
+name = "Xenonauts.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "xonotic-glx"
+type = "Game"
+
+[[rule]]
+name = "xonotic-local-sdl"
+type = "Game"
+
+[[rule]]
+name = "xonotic-sdl"
+type = "Game"
+
+[[rule]]
+name = "Airfoil-Maker-i386"
+type = "Game"
+
+[[rule]]
+name = "Plane-Maker-i386"
+type = "Game"
+
+[[rule]]
+name = "X-Plane-i386"
+type = "Game"
+
+[[rule]]
+name = "XRebirth"
+type = "Game"

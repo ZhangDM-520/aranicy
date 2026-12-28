@@ -1,0 +1,4 @@
+[[rule]]
+name = "thrash-protect"
+nice = -12
+ioclass = "realtime"

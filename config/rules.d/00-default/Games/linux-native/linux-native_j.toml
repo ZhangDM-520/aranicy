@@ -1,0 +1,63 @@
+[[rule]]
+name = "jbep3"
+type = "Game"
+
+[[rule]]
+name = "jackal"
+type = "Game"
+
+[[rule]]
+name = "JabiaLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "JASON"
+type = "Game"
+
+[[rule]]
+name = "Jazzpunk.x86"
+type = "Game"
+
+[[rule]]
+name = "jrex.x86_64"
+type = "Game"
+
+[[rule]]
+name = "jrex.x86"
+type = "Game"
+
+[[rule]]
+name = "jng_gold"
+type = "Game"
+
+[[rule]]
+name = "Jotun.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Jotun.x86"
+type = "Game"
+
+[[rule]]
+name = "JoaR.x86"
+type = "Game"
+
+[[rule]]
+name = "JoaR.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Juice Galaxy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BeachEpisode.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Just Pizza.x86_64"
+type = "Game"
+
+[[rule]]
+name = "JSB.x86_64"
+type = "Game"

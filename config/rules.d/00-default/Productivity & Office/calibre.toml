@@ -1,0 +1,11 @@
+[[rule]]
+name = "calibre"
+type = "Doc-View"
+
+[[rule]]
+name = "ebook-viewer"
+type = "Doc-View"
+
+[[rule]]
+name = "lrfviewer"
+type = "Doc-View"

@@ -1,0 +1,31 @@
+[[rule]]
+name = "speech-dispatcher"
+type = "Service"
+
+[[rule]]
+name = "sd_pico"
+type = "Service"
+
+[[rule]]
+name = "sd_flite"
+type = "Service"
+
+[[rule]]
+name = "sd_dummy"
+type = "Service"
+
+[[rule]]
+name = "sd_espeak-ng"
+type = "Service"
+
+[[rule]]
+name = "sd_espeak-ng-mb"
+type = "Service"
+
+[[rule]]
+name = "sd_espeak-ng-mbrola"
+type = "Service"
+
+[[rule]]
+name = "mbrola"
+type = "Service"

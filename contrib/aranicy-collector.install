@@ -1,0 +1,21 @@
+# Same reasoning as the daemon package: a collector left running owns the
+# stats-collection BPF programs and collector-stats.sock, so a reinstall cannot
+# take effect and an uninstall leaves the machine collecting.
+pre_remove() {
+    systemctl --quiet disable --now aranicy-collector.service 2>/dev/null || true
+}
+
+post_install() {
+    systemctl --quiet daemon-reload 2>/dev/null || true
+    echo "aranicy-collector: optional stats-only service for dynamic nice bias."
+    echo "aranicy-collector: enable aranicy-collector.service if bias_enable = true in /etc/aranicy/config.toml."
+}
+
+post_upgrade() {
+    systemctl --quiet daemon-reload 2>/dev/null || true
+    systemctl --quiet try-restart aranicy-collector.service 2>/dev/null || true
+}
+
+post_remove() {
+    systemctl --quiet daemon-reload 2>/dev/null || true
+}

@@ -1,0 +1,3 @@
+[[rule]]
+name = "cmake-gui"
+type = "BG_CPUIO"

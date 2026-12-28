@@ -1,0 +1,3 @@
+[[rule]]
+name = "thinkfan"
+type = "BG_CPUIO"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "jellyfin-desktop"
+type = "Player-Video"
+
+[[rule]]
+name = "jellyfin-desktop-cef"
+type = "Player-Video"

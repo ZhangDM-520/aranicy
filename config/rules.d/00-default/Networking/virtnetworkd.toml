@@ -1,0 +1,3 @@
+[[rule]]
+name = "virtnetworkd"
+type = "Service"

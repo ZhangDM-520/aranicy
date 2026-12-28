@@ -1,0 +1,7 @@
+[[rule]]
+name = "swww"
+type = "Service"
+
+[[rule]]
+name = "swww-daemon"
+type = "Service"

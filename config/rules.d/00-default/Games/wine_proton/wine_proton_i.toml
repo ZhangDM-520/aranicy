@@ -1,0 +1,1191 @@
+[[rule]]
+name = "iamalive_game.exe"
+type = "Game"
+
+[[rule]]
+name = "IAmAlive_game.exe"
+type = "Game"
+
+[[rule]]
+name = "AXA.exe"
+type = "Game"
+
+[[rule]]
+name = "iambread.exe"
+type = "Game"
+
+[[rule]]
+name = "IamBread.exe"
+type = "Game"
+
+[[rule]]
+name = "iamcat.exe"
+type = "Game"
+
+[[rule]]
+name = "IAmFish.exe"
+type = "Game"
+
+[[rule]]
+name = "I Am Future.exe"
+type = "Game"
+
+[[rule]]
+name = "IMJCH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IMJCH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "StandSurvivors.exe"
+type = "Game"
+
+[[rule]]
+name = "I Am Your Beast.exe"
+type = "Game"
+
+[[rule]]
+name = "ibbobb.exe"
+type = "Game"
+
+[[rule]]
+name = "Icaria.exe"
+type = "Game"
+
+[[rule]]
+name = "Icarus-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Icarus.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ICBM_MOD.exe"
+type = "Game"
+
+[[rule]]
+name = "ICBM_mod.exe"
+type = "Game"
+
+[[rule]]
+name = "Ice Cream Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "icewind.exe"
+type = "Game"
+
+[[rule]]
+name = "ICEY.exe"
+type = "Game"
+
+[[rule]]
+name = "Iconoclasts.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleAwakening.exe"
+type = "Game"
+
+[[rule]]
+name = "IDLE BOSS RUSH.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Cave Miner.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleDragons.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Chapel.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Clans.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleColony.exe"
+type = "Game"
+
+[[rule]]
+name = "Commonwealth.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleCookingEmperor.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Crown.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleCultivation.exe"
+type = "Game"
+
+[[rule]]
+name = "idledeepcore.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Dice 2.exe"
+type = "Game"
+
+[[rule]]
+name = "IDLE_DIRECTIVE.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Dyson Swarm.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Fishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Guy.exe"
+type = "Game"
+
+[[rule]]
+name = "idle_hacking.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleHeroTD.exe"
+type = "Game"
+
+[[rule]]
+name = "idle_iktah.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleKittiesOnline.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IdleKittiesOnline-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Knight.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Looter.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleMonsterTD.exe"
+type = "Game"
+
+[[rule]]
+name = "MonsterTD.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendsOfIdleon.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Pins.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Pixel Fantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "IdlequariumLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Idlequarium.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Quest Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Realms - The Eternal Spire.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Research.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleSkilling.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Slayer.exe"
+type = "Game"
+
+[[rule]]
+name = "isr.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Sphere.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleSpiral.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Startup.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleTale.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Tower Defense.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Waters.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Weaponshop.exe"
+type = "Game"
+
+[[rule]]
+name = "IdleWizard.exe"
+type = "Game"
+
+[[rule]]
+name = "Idle Xanxia.exe"
+type = "Game"
+
+[[rule]]
+name = "Idling Gears Low Res.exe"
+type = "Game"
+
+[[rule]]
+name = "Idling Gears.exe"
+type = "Game"
+
+[[rule]]
+name = "Idling to Rule the Gods.exe"
+type = "Game"
+
+[[rule]]
+name = "IM.exe"
+type = "Game"
+
+[[rule]]
+name = "Idol Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "Idol Showdown.exe"
+type = "Game"
+
+[[rule]]
+name = "idols_of_ash.exe"
+type = "Game"
+
+[[rule]]
+name = "IDUN.exe"
+type = "Game"
+
+[[rule]]
+name = "Idyll Isle.exe"
+type = "Game"
+
+[[rule]]
+name = "iffound.exe"
+type = "Game"
+
+[[rule]]
+name = "AdvHD.exe"
+type = "Game"
+
+[[rule]]
+name = "IFSS.exe"
+type = "Game"
+
+[[rule]]
+name = "IGTAP.exe"
+type = "Game"
+
+[[rule]]
+name = "IHaveNoChange.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IHaveNoChange-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "IHNMAIMS.exe"
+type = "Game"
+
+[[rule]]
+name = "I Know a Guy.exe"
+type = "Game"
+
+[[rule]]
+name = "il2fb.exe"
+type = "Game"
+
+[[rule]]
+name = "DGen.exe"
+type = "Game"
+
+[[rule]]
+name = "NGen.exe"
+type = "Game"
+
+[[rule]]
+name = "Il-2.exe"
+type = "Game"
+
+[[rule]]
+name = "Launcher64.exe"
+type = "Game"
+
+[[rule]]
+name = "Illusion Carnival.exe"
+type = "Game"
+
+[[rule]]
+name = "Immerse Gamepack.exe"
+type = "Game"
+
+[[rule]]
+name = "Immoral-Bathhouse.exe"
+type = "Game"
+
+[[rule]]
+name = "修仙家族模拟器.exe"
+type = "Game"
+
+[[rule]]
+name = "Immortal IDLE.exe"
+type = "Game"
+
+[[rule]]
+name = "Immortality.exe"
+type = "Game"
+
+[[rule]]
+name = "ImmortalLife.exe"
+type = "Game"
+
+[[rule]]
+name = "ImmortalRedneck.exe"
+type = "Game"
+
+[[rule]]
+name = "ImmortalsFenyxRising.exe"
+type = "Game"
+
+[[rule]]
+name = "ImmortalsOfAveum.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ImmortalsOfAveum-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "I'm on Observation Duty.exe"
+type = "Game"
+
+[[rule]]
+name = "I'm on Observation Duty 8.exe"
+type = "Game"
+
+[[rule]]
+name = "imperator.exe"
+type = "Game"
+
+[[rule]]
+name = "Imperial Ambitions.exe"
+type = "Game"
+
+[[rule]]
+name = "ImperialGlory.exe"
+type = "Game"
+
+[[rule]]
+name = "ig2.exe"
+type = "Game"
+
+[[rule]]
+name = "gbr.exe"
+type = "Game"
+
+[[rule]]
+name = "IC.exe"
+type = "Game"
+
+[[rule]]
+name = "ICSDK.exe"
+type = "Game"
+
+[[rule]]
+name = "Inari.exe"
+type = "Game"
+
+[[rule]]
+name = "nie.exe"
+type = "Game"
+
+[[rule]]
+name = "EACLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "inbento.exe"
+type = "Game"
+
+[[rule]]
+name = "Incantation-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Incredibox_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Incredicer.exe"
+type = "Game"
+
+[[rule]]
+name = "IncreKnight.exe"
+type = "Game"
+
+[[rule]]
+name = "Increlution.exe"
+type = "Game"
+
+[[rule]]
+name = "IncrementalAdventures.exe"
+type = "Game"
+
+[[rule]]
+name = "IncrementalCubes.exe"
+type = "Game"
+
+[[rule]]
+name = "Incremental Dice.exe"
+type = "Game"
+
+[[rule]]
+name = "IEH.exe"
+type = "Game"
+
+[[rule]]
+name = "Incremental Epic Hero 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Test_C-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Test_C.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Indiana Jones and the Fate of Atlantis.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGreatCircle.exe"
+type = "Game"
+
+[[rule]]
+name = "Indie Cross.exe"
+type = "Game"
+
+[[rule]]
+name = "IGTM.exe"
+type = "Game"
+
+[[rule]]
+name = "RaccoonCh1.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RaccoonCh1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Indika.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Indika-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Indivisible.exe"
+type = "Game"
+
+[[rule]]
+name = "Industria.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Industria-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Industria_2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Industria_2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "ig2_AddOn.exe"
+type = "Game"
+
+[[rule]]
+name = "ig4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ig4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "IndustryIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "In Exilium.exe"
+type = "Game"
+
+[[rule]]
+name = "if-app.exe"
+type = "Game"
+
+[[rule]]
+name = "Infection Free Zone.exe"
+type = "Game"
+
+[[rule]]
+name = "Infectonator3.exe"
+type = "Game"
+
+[[rule]]
+name = "Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "Inferna.exe"
+type = "Game"
+
+[[rule]]
+name = "Infernax.exe"
+type = "Game"
+
+[[rule]]
+name = "Inferno Protocol Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "InfestedPlanet.exe"
+type = "Game"
+
+[[rule]]
+name = "infinifactory.exe"
+type = "Game"
+
+[[rule]]
+name = "InfiniteBorders_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "InfiniteBorders3Kingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "InfiniteLivesModLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Infinite Lives.exe"
+type = "Game"
+
+[[rule]]
+name = "ITP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ITP8-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "infinitode-2.exe"
+type = "Game"
+
+[[rule]]
+name = "Infinity Kingdom.exe"
+type = "Game"
+
+[[rule]]
+name = "InfinityNikki.exe"
+type = "Game"
+
+[[rule]]
+name = "IS-DQDai.exe"
+type = "Game"
+
+[[rule]]
+name = "Infinity Sweeper.exe"
+type = "Game"
+
+[[rule]]
+name = "InfinityHeroes Windows desktop 64-bit.exe"
+type = "Game"
+
+[[rule]]
+name = "Influent.exe"
+type = "Game"
+
+[[rule]]
+name = "infra.exe"
+type = "Game"
+
+[[rule]]
+name = "InfraSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "IN HEAT.exe"
+type = "Game"
+
+[[rule]]
+name = "Initial Drift.exe"
+type = "Game"
+
+[[rule]]
+name = "Injustice2.exe"
+type = "Game"
+
+[[rule]]
+name = "Injustice.exe"
+type = "Game"
+
+[[rule]]
+name = "Inkbound.exe"
+type = "Game"
+
+[[rule]]
+name = "inKONBINI.exe"
+type = "Game"
+
+[[rule]]
+name = "Inkulinati.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoToo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TwoToo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "InnocenceOrMoney-32.exe"
+type = "Game"
+
+[[rule]]
+name = "InnocenceOrMoney.exe"
+type = "Game"
+
+[[rule]]
+name = "Innocent Girl.exe"
+type = "Game"
+
+[[rule]]
+name = "In Other Waters.exe"
+type = "Game"
+
+[[rule]]
+name = "Inotia4.exe"
+type = "Game"
+
+[[rule]]
+name = "fcengine.exe"
+type = "Game"
+
+[[rule]]
+name = "Insaniquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "InsaniquariumDeluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "Insanity Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Inscryption.exe"
+type = "Game"
+
+[[rule]]
+name = "InsectSwarm.exe"
+type = "Game"
+
+[[rule]]
+name = "INSIDE.exe"
+type = "Game"
+
+[[rule]]
+name = "InsideJennifer.exe"
+type = "Game"
+
+[[rule]]
+name = "Insider_Trading.exe"
+type = "Game"
+
+[[rule]]
+name = "Inside the Backrooms.exe"
+type = "Game"
+
+[[rule]]
+name = "In Silence.exe"
+type = "Game"
+
+[[rule]]
+name = "In Sink.exe"
+type = "Game"
+
+[[rule]]
+name = "In Sink A Co-Op Escape Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "In Sound Mind.exe"
+type = "Game"
+
+[[rule]]
+name = "Instruments.exe"
+type = "Game"
+
+[[rule]]
+name = "instruments.exe"
+type = "Game"
+
+[[rule]]
+name = "insurgency_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "insurgency.exe"
+type = "Game"
+
+[[rule]]
+name = "Insurgency.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "InsurgencyClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "InsurgencyEAC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IVM_windows.exe"
+type = "Game"
+
+[[rule]]
+name = "Intergalactic Bubbles.exe"
+type = "Game"
+
+[[rule]]
+name = "IBM 2026.exe"
+type = "Game"
+
+[[rule]]
+name = "Internet Cafe Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Internet Cafe Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Internet Cafe & Supermarket Simulator 2024.exe"
+type = "Game"
+
+[[rule]]
+name = "InterstellarMarines.exe"
+type = "Game"
+
+[[rule]]
+name = "isg.exe"
+type = "Game"
+
+[[rule]]
+name = "Intertwined.exe"
+type = "Game"
+
+[[rule]]
+name = "InTheBlack.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "InTheBlack-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Breach.exe"
+type = "Game"
+
+[[rule]]
+name = "IntoTheDeadOurDarkestDays.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectTwo.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectTwo-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Flames.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_Flames-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Necrovale.exe"
+type = "Game"
+
+[[rule]]
+name = "IntoTheRadius2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IntoTheRadius2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "IntoTheRadius-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "IntoTheRadius.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "intravenous.exe"
+type = "Game"
+
+[[rule]]
+name = "intravenous2.exe"
+type = "Game"
+
+[[rule]]
+name = "IntruderLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Intruder.exe"
+type = "Game"
+
+[[rule]]
+name = "intrusion2.exe"
+type = "Game"
+
+[[rule]]
+name = "IVV.exe"
+type = "Game"
+
+[[rule]]
+name = "InvincibleVS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "InvincibleVS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "invisibleinc.exe"
+type = "Game"
+
+[[rule]]
+name = "vhs.exe"
+type = "Game"
+
+[[rule]]
+name = "inZOI-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "inZOI.exe"
+type = "Game"
+
+[[rule]]
+name = "IO_Auto_Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "fury.exe"
+type = "Game"
+
+[[rule]]
+name = "ION Shift.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Overkill-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "iosoccer.exe"
+type = "Game"
+
+[[rule]]
+name = "IQ Under Construction.exe"
+type = "Game"
+
+[[rule]]
+name = "iRacingSim64DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "iRacingUI.exe"
+type = "Game"
+
+[[rule]]
+name = "iRacingLocalServer64.exe"
+type = "Service"
+
+[[rule]]
+name = "iracing-arcade.exe"
+type = "Game"
+
+[[rule]]
+name = "Iratus.exe"
+type = "Game"
+
+[[rule]]
+name = "igeb2.exe"
+type = "Game"
+
+[[rule]]
+name = "IronBrigade.exe"
+type = "Game"
+
+[[rule]]
+name = "IronHarvest.exe"
+type = "Game"
+
+[[rule]]
+name = "Iron Lung.exe"
+type = "Game"
+
+[[rule]]
+name = "SpinNShoot.exe"
+type = "Game"
+
+[[rule]]
+name = "ironmarines.exe"
+type = "Game"
+
+[[rule]]
+name = "Iron Meat.exe"
+type = "Game"
+
+[[rule]]
+name = "Iron Nest Heavy Turret Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Iron Rebellion.exe"
+type = "Game"
+
+[[rule]]
+name = "ironsight.exe"
+type = "Game"
+
+[[rule]]
+name = "ISI_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "ISI_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "IronSnout.exe"
+type = "Game"
+
+[[rule]]
+name = "IsekaiBigDick.exe"
+type = "Game"
+
+[[rule]]
+name = "ISEKAI FRONTLINE.exe"
+type = "Game"
+
+[[rule]]
+name = "ISEKAI QUEST.exe"
+type = "Game"
+
+[[rule]]
+name = "IsekaiSexBoutique.exe"
+type = "Game"
+
+[[rule]]
+name = "IsekaiSuccubus.exe"
+type = "Game"
+
+[[rule]]
+name = "IsekaiWaifuOverlord.exe"
+type = "Game"
+
+[[rule]]
+name = "ISLANDERS.exe"
+type = "Game"
+
+[[rule]]
+name = "Islanders New Shores.exe"
+type = "Game"
+
+[[rule]]
+name = "GuDao106.exe"
+type = "Game"
+
+[[rule]]
+name = "moneybox.exe"
+type = "Game"
+
+[[rule]]
+name = "IslandsofInsight.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IslandsofInsight-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Islands & Trains.exe"
+type = "Game"
+
+[[rule]]
+name = "IslandSurvival.exe"
+type = "Game"
+
+[[rule]]
+name = "Isle of Arrows.exe"
+type = "Game"
+
+[[rule]]
+name = "IslesOfSeaAndSky.exe"
+type = "Game"
+
+[[rule]]
+name = "Islets.exe"
+type = "Game"
+
+[[rule]]
+name = "Isonzo.exe"
+type = "Game"
+
+[[rule]]
+name = "Is This Seat Taken.exe"
+type = "Game"
+
+[[rule]]
+name = "Item Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "ITER-8.exe"
+type = "Game"
+
+[[rule]]
+name = "Magic Studies.exe"
+type = "Game"
+
+[[rule]]
+name = "iEasyDesk.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Its Fine Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "ItTakesTwo_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "dew.exe"
+type = "Game"
+
+[[rule]]
+name = "Iverian Wars.exe"
+type = "Game"
+
+[[rule]]
+name = "TClient.exe"
+type = "Game"
+
+[[rule]]
+name = "WaniGame.exe"
+type = "Game"
+
+[[rule]]
+name = "AG.exe"
+type = "Game"
+
+[[rule]]
+name = "i wanna be the Creator.exe"
+type = "Game"
+
+[[rule]]
+name = "I Wanna Maker.exe"
+type = "Game"
+
+[[rule]]
+name = "Exocolonist.exe"
+type = "Game"
+
+[[rule]]
+name = "Ixion.exe"
+type = "Game"
+
+[[rule]]
+name = "I, Zombie.exe"
+type = "Game"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "DivAcerManagerMax"
+type = "BG_CPUIO"

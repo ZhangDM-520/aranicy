@@ -1,0 +1,3 @@
+[[rule]]
+name = "evince"
+type = "Doc-View"

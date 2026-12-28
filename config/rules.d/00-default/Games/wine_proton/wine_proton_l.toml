@@ -1,0 +1,1679 @@
+[[rule]]
+name = "labyrinthCity.exe"
+type = "Game"
+
+[[rule]]
+name = "Labyrinthine.exe"
+type = "Game"
+
+[[rule]]
+name = "aetheria_win.exe"
+type = "Game"
+
+[[rule]]
+name = "LabyrinthOfGalleria.exe"
+type = "Game"
+
+[[rule]]
+name = "refrain.exe"
+type = "Game"
+
+[[rule]]
+name = "Shinigami.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Shinigami-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "THLabyrinth3.exe"
+type = "Game"
+
+[[rule]]
+name = "lacops.exe"
+type = "Game"
+
+[[rule]]
+name = "Lacuna.exe"
+type = "Game"
+
+[[rule]]
+name = "Laika Aged through Blood.exe"
+type = "Game"
+
+[[rule]]
+name = "Lake.exe"
+type = "Game"
+
+[[rule]]
+name = "Lakeburg Legacies.exe"
+type = "Game"
+
+[[rule]]
+name = "Lakeside Bar.exe"
+type = "Game"
+
+[[rule]]
+name = "Lakeview Cabin Collection.exe"
+type = "Game"
+
+[[rule]]
+name = "lambdawars.exe"
+type = "Game"
+
+[[rule]]
+name = "LaMulanaWin.exe"
+type = "Game"
+
+[[rule]]
+name = "LaMulana2.exe"
+type = "Game"
+
+[[rule]]
+name = "Land Drifters.exe"
+type = "Game"
+
+[[rule]]
+name = "Airships 2.exe"
+type = "Game"
+
+[[rule]]
+name = "LandlordsSuper.exe"
+type = "Game"
+
+[[rule]]
+name = "VikingOyunu.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "VikingOyunu-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Langoth.exe"
+type = "Game"
+
+[[rule]]
+name = "Langoth-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Langoth-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Langrisser I & II.exe"
+type = "Game"
+
+[[rule]]
+name = "LANoire.exe"
+type = "Game"
+
+[[rule]]
+name = "LQM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LQMSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "lcgol.exe"
+type = "Game"
+
+[[rule]]
+name = "LC2.exe"
+type = "Game"
+
+[[rule]]
+name = "Lara Croft GO.exe"
+type = "Game"
+
+[[rule]]
+name = "LASERS.exe"
+type = "Game"
+
+[[rule]]
+name = "Last Call BBS.exe"
+type = "Game"
+
+[[rule]]
+name = "LastDayOfJune.exe"
+type = "Game"
+
+[[rule]]
+name = "Last Epoch.exe"
+type = "Game"
+
+[[rule]]
+name = "LastEvil.exe"
+type = "Game"
+
+[[rule]]
+name = "Last Group Out.exe"
+type = "Game"
+
+[[rule]]
+name = "LMSGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LMSGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MistClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MistClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "OasisLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Last Pirates Die Together.exe"
+type = "Game"
+
+[[rule]]
+name = "LastReport.exe"
+type = "Game"
+
+[[rule]]
+name = "Last Train Out Of WormTown.exe"
+type = "Game"
+
+[[rule]]
+name = "LastYear.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LastYear-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LateShift.exe"
+type = "Game"
+
+[[rule]]
+name = "Laundry Store Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Lawgivers II.exe"
+type = "Game"
+
+[[rule]]
+name = "Lawnmowergame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Lawnmowergame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Lawn Mowing Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "LMS2.exe"
+type = "Game"
+
+[[rule]]
+name = "LawSchool_S1_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "LayersOfFear.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LayersOfFear-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LOF2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LOF2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Layers of FearSub.exe"
+type = "Game"
+
+[[rule]]
+name = "Layers of Fear.exe"
+type = "Game"
+
+[[rule]]
+name = "LayOfTheLand.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LayOfTheLand-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Laysara.exe"
+type = "Game"
+
+[[rule]]
+name = "lazy_kickers.exe"
+type = "Game"
+
+[[rule]]
+name = "lag_win32_public_dev.exe"
+type = "Game"
+
+[[rule]]
+name = "LeafBlowerCo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LeafBlowerSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LeafBlowerSim.exe"
+type = "Game"
+
+[[rule]]
+name = "LeafBlowerSim-Win64-DebugGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Leaf it Alone.exe"
+type = "Game"
+
+[[rule]]
+name = "LeafyCorner.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LeafyCorner-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "loa-hf-steam.exe"
+type = "Game"
+
+[[rule]]
+name = "LOM.exe"
+type = "Game"
+
+[[rule]]
+name = "LeapofFaith.exe"
+type = "Game"
+
+[[rule]]
+name = "LeapofFaith-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Learn to Fly 3.exe"
+type = "Game"
+
+[[rule]]
+name = "LeavingDNA.exe"
+type = "Game"
+
+[[rule]]
+name = "left4dead2.exe"
+type = "Game"
+
+[[rule]]
+name = "Rise_of_the_Left_Overs.exe"
+type = "Game"
+
+[[rule]]
+name = "LeftToSurviveSteamLoader.exe"
+type = "Game"
+
+[[rule]]
+name = "LeftToSurvive.exe"
+type = "Game"
+
+[[rule]]
+name = "Legacy of Kain Ascendance.exe"
+type = "Game"
+
+[[rule]]
+name = "kain2.exe"
+type = "Game"
+
+[[rule]]
+name = "SRX.exe"
+type = "Game"
+
+[[rule]]
+name = "sr2.exe"
+type = "Game"
+
+[[rule]]
+name = "Legendary.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendaryTales.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendBattles-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendBattles.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "win.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendofDungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendofDungeon_DirectToRift.exe"
+type = "Game"
+
+[[rule]]
+name = "grimrock.exe"
+type = "Game"
+
+[[rule]]
+name = "grimrock2.exe"
+type = "Game"
+
+[[rule]]
+name = "TKEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendOfKeepers.exe"
+type = "Game"
+
+[[rule]]
+name = "Legend of Mana.exe"
+type = "Game"
+
+[[rule]]
+name = "Mortal.exe"
+type = "Game"
+
+[[rule]]
+name = "YmirSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "YmirSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Legends Of Dragaea Idle Dungeons.exe"
+type = "Game"
+
+[[rule]]
+name = "Eisenwald.exe"
+type = "Game"
+
+[[rule]]
+name = "legends.exe"
+type = "Game"
+
+[[rule]]
+name = "Legends of the Round Table.exe"
+type = "Game"
+
+[[rule]]
+name = "Legionbound.exe"
+type = "Game"
+
+[[rule]]
+name = "Legion TD 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Legion Was Here.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO2KDrive.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LEGO2KDrive-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOBatman2.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOBatman3.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOBatman3_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOBatmanLotDK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LEGOBatmanLotDK-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOBatman.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO_Bricktales.exe"
+type = "Game"
+
+[[rule]]
+name = "Builder's Journey.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOLCUR_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO DC Super-villains_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LHPC.exe"
+type = "Game"
+
+[[rule]]
+name = "harry1.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOHarryPotter.exe"
+type = "Game"
+
+[[rule]]
+name = "harry2.exe"
+type = "Game"
+
+[[rule]]
+name = "LegoHorizonAdventures-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LegoHorizonAdventures.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LEGOIndy2.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOIndy.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOJurassicWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOJurassicWorld_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOMARVELAvengers.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOMARVELAvengers_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOMARVEL.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOMARVEL2.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOMARVEL2_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO Party.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOPirates.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOCloneWars.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOStarWarsSaga.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOSWTFA.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOSWTFA_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOSTARWARSSKYWALKERSAGA_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOHobbit.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOHobbit_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO The Incredibles.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO The Incredibles_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOLOTR.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO Voyagers.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO_Worlds.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO_Worlds_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "larry.exe"
+type = "Game"
+
+[[rule]]
+name = "Le Mans Ultimate.exe"
+type = "Game"
+
+[[rule]]
+name = "Lemon.exe"
+type = "Game"
+
+[[rule]]
+name = "Len's Island.exe"
+type = "Game"
+
+[[rule]]
+name = "Lessaria.exe"
+type = "Game"
+
+[[rule]]
+name = "Lethal Company.exe"
+type = "Game"
+
+[[rule]]
+name = "lethalleague.exe"
+type = "Game"
+
+[[rule]]
+name = "LLBlaze.exe"
+type = "Game"
+
+[[rule]]
+name = "LethalVR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LethalVR-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "BrgGame-Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "LETITDIE_INFERNO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FLCGame.exe"
+type = "Game"
+
+[[rule]]
+name = "FLCGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LetsBuildAZoo.exe"
+type = "Game"
+
+[[rule]]
+name = "Let's Cook Together 2.exe"
+type = "Game"
+
+[[rule]]
+name = "LetsGetLoot.exe"
+type = "Game"
+
+[[rule]]
+name = "koreoma.exe"
+type = "Game"
+
+[[rule]]
+name = "LetterLost.exe"
+type = "Game"
+
+[[rule]]
+name = "Letters.exe"
+type = "Game"
+
+[[rule]]
+name = "LetThemTrade.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LetThemTrade-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Level Devil.exe"
+type = "Game"
+
+[[rule]]
+name = "Levelhead_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Lewdapocalypse.exe"
+type = "Game"
+
+[[rule]]
+name = "LewdCup.exe"
+type = "Game"
+
+[[rule]]
+name = "Lewd Dungeon Manager DEMO.exe"
+type = "Game"
+
+[[rule]]
+name = "LiarGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Liar's Bar.exe"
+type = "Game"
+
+[[rule]]
+name = "Librarian.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Librarian-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LibraryOfRuina.exe"
+type = "Game"
+
+[[rule]]
+name = "LichdomBattlemage.exe"
+type = "Game"
+
+[[rule]]
+name = "LiEat_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "LOP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LOP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Life Goes On.exe"
+type = "Game"
+
+[[rule]]
+name = "Lifeguard Holic.exe"
+type = "Game"
+
+[[rule]]
+name = "LauncherHost.exe"
+type = "Game"
+
+[[rule]]
+name = "ForestVillage.exe"
+type = "Game"
+
+[[rule]]
+name = "yo_cm_client.exe"
+type = "Game"
+
+[[rule]]
+name = "LIS2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LIS2-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "LIS2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Chronos.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LifeIsStrangeDoubleExposure.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Chronos-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LifeIsStrange.exe"
+type = "Game"
+
+[[rule]]
+name = "LiS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LiS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LifeIsStrangeReunion.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Iris-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LifeIsStrange3.exe"
+type = "Game"
+
+[[rule]]
+name = "Siren-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "LifelessPlanet.exe"
+type = "Game"
+
+[[rule]]
+name = "Liftoff.exe"
+type = "Game"
+
+[[rule]]
+name = "Liftoff Micro Drones.exe"
+type = "Game"
+
+[[rule]]
+name = "LRFF13.exe"
+type = "Game"
+
+[[rule]]
+name = "LightyearFrontier.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FarMech-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "likeadragongaiden.exe"
+type = "Game"
+
+[[rule]]
+name = "likeadragon8.exe"
+type = "Game"
+
+[[rule]]
+name = "LikeaDragonIshin-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "likeadragonpirates.exe"
+type = "Game"
+
+[[rule]]
+name = "Lil Gator Game.exe"
+type = "Game"
+
+[[rule]]
+name = "LilGuardsman.exe"
+type = "Game"
+
+[[rule]]
+name = "GuardianAngels.exe"
+type = "Game"
+
+[[rule]]
+name = "limbo.exe"
+type = "Game"
+
+[[rule]]
+name = "LimbusCompany.exe"
+type = "Game"
+
+[[rule]]
+name = "Limitless Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "LSGame.exe"
+type = "Game"
+
+[[rule]]
+name = "LSGame_BE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LineWarClient.exe"
+type = "Game"
+
+[[rule]]
+name = "Lingo.exe"
+type = "Game"
+
+[[rule]]
+name = "Lingo2.exe"
+type = "Game"
+
+[[rule]]
+name = "Liquor Store Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "lisa.exe"
+type = "Game"
+
+[[rule]]
+name = "LISA The Joyful Definitive Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "LISA The Painful Definitive Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "LISC.exe"
+type = "Game"
+
+[[rule]]
+name = "Literally_Just_Pixels_On_A_Screen.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleBigWorkshop.exe"
+type = "Game"
+
+[[rule]]
+name = "LITBUS_WIN32.exe"
+type = "Game"
+
+[[rule]]
+name = "lf2.exe"
+type = "Game"
+
+[[rule]]
+name = "LGTS.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Incrementisle.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Inferno.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Kitty, Big City.exe"
+type = "Game"
+
+[[rule]]
+name = "Little-Known Galaxy.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Misfortune.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Nemo.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleNightmares.exe"
+type = "Game"
+
+[[rule]]
+name = "Little_Nightmares_Enhanced.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Atlas-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Nightmares II.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Nightmares II Demo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Helios-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleNightmaresIII.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleNoah.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleRocketLab.exe"
+type = "Game"
+
+[[rule]]
+name = "Little Sim World.exe"
+type = "Game"
+
+[[rule]]
+name = "LWA.exe"
+type = "Game"
+
+[[rule]]
+name = "LWIW.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleWitchNobeta.exe"
+type = "Game"
+
+[[rule]]
+name = "Littlewood.exe"
+type = "Game"
+
+[[rule]]
+name = "LIV.App.exe"
+type = "Game"
+
+[[rule]]
+name = "LIVEALIVE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LIVEALIVE-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wallpaper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Liveza-Death Of The Earth.exe"
+type = "Game"
+
+[[rule]]
+name = "LivingBattle.exe"
+type = "Game"
+
+[[rule]]
+name = "LivingForest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UMSPV5-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "sister30days.exe"
+type = "Game"
+
+[[rule]]
+name = "LizardsMustDie.exe"
+type = "Game"
+
+[[rule]]
+name = "Lizards_Must_Die_2.exe"
+type = "Game"
+
+[[rule]]
+name = "Loadout.exe"
+type = "Game"
+
+[[rule]]
+name = "LoafingTown.exe"
+type = "Game"
+
+[[rule]]
+name = "LobotomyCorp.exe"
+type = "Game"
+
+[[rule]]
+name = "LockdownProtocol.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LockdownProtocol-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Lococycle32.exe"
+type = "Game"
+
+[[rule]]
+name = "Lococycle64.exe"
+type = "Game"
+
+[[rule]]
+name = "Locomoto.exe"
+type = "Game"
+
+[[rule]]
+name = "Loddlenaut.exe"
+type = "Game"
+
+[[rule]]
+name = "Logic Town.exe"
+type = "Game"
+
+[[rule]]
+name = "LogisticalApp.exe"
+type = "Game"
+
+[[rule]]
+name = "Log Riders.exe"
+type = "Game"
+
+[[rule]]
+name = "lollipop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "lollipop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LMD_Win_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "LMSR_Windows64_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "LONESTAR.exe"
+type = "Game"
+
+[[rule]]
+name = "LoneSurvivor.exe"
+type = "Game"
+
+[[rule]]
+name = "LongLiveTheQueen.exe"
+type = "Game"
+
+[[rule]]
+name = "Longvinter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Longvinter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LookingForFael.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LookingForFael-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Loop Hero.exe"
+type = "Game"
+
+[[rule]]
+name = "LoopQueen.exe"
+type = "Game"
+
+[[rule]]
+name = "Loop Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "Lootborne.exe"
+type = "Game"
+
+[[rule]]
+name = "Loot Box.exe"
+type = "Game"
+
+[[rule]]
+name = "LootLoop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LootLoop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Loot of Baal.exe"
+type = "Game"
+
+[[rule]]
+name = "umg.exe"
+type = "Game"
+
+[[rule]]
+name = "Loot Tycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "Lootun.exe"
+type = "Game"
+
+[[rule]]
+name = "witn.exe"
+type = "Game"
+
+[[rule]]
+name = "Lords Mobile.exe"
+type = "Game"
+
+[[rule]]
+name = "LOMLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "lomse.exe"
+type = "Game"
+
+[[rule]]
+name = "LOTF2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LOTF2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LordsOfTheFallen.exe"
+type = "Game"
+
+[[rule]]
+name = "LOTR2Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Lords2.exe"
+type = "Game"
+
+[[rule]]
+name = "LORED.exe"
+type = "Game"
+
+[[rule]]
+name = "Lorelei and the Laser Eyes.exe"
+type = "Game"
+
+[[rule]]
+name = "LornsLure.exe"
+type = "Game"
+
+[[rule]]
+name = "LortGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LortGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LosslessScaling.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LossPrevention.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost2.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost and Found Co.exe"
+type = "Game"
+
+[[rule]]
+name = "LOSTARK.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost But Found.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost_Castle.exe"
+type = "Game"
+
+[[rule]]
+name = "LostCastle2.exe"
+type = "Game"
+
+[[rule]]
+name = "LostEidolons.exe"
+type = "Game"
+
+[[rule]]
+name = "VOTW.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost in Anomaly.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost In Fantaland.exe"
+type = "Game"
+
+[[rule]]
+name = "LostInPlay.exe"
+type = "Game"
+
+[[rule]]
+name = "Lost In Random.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEternalDie.exe"
+type = "Game"
+
+[[rule]]
+name = "LostJudgment.exe"
+type = "Game"
+
+[[rule]]
+name = "LostLandsF2P.exe"
+type = "Game"
+
+[[rule]]
+name = "Game_x64r.exe"
+type = "Game"
+
+[[rule]]
+name = "LP3Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "LostPlanetGame.exe"
+type = "Game"
+
+[[rule]]
+name = "LostPlanetDX10.exe"
+type = "Game"
+
+[[rule]]
+name = "LostPlanetDX9.exe"
+type = "Game"
+
+[[rule]]
+name = "Bloom&Rage.exe"
+type = "Game"
+
+[[rule]]
+name = "VictoriaClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "VictoriaClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LostRuins.exe"
+type = "Game"
+
+[[rule]]
+name = "LostSkies.exe"
+type = "Game"
+
+[[rule]]
+name = "LW1.exe"
+type = "Game"
+
+[[rule]]
+name = "LW2.exe"
+type = "Game"
+
+[[rule]]
+name = "Lots of Cats on an Adventure.exe"
+type = "Game"
+
+[[rule]]
+name = "Lou's Lagoon.exe"
+type = "Game"
+
+[[rule]]
+name = "LOVE-Classic.exe"
+type = "Game"
+
+[[rule]]
+name = "Love.exe"
+type = "Game"
+
+[[rule]]
+name = "LoSeSb-32.exe"
+type = "Game"
+
+[[rule]]
+name = "LoSeSb.exe"
+type = "Game"
+
+[[rule]]
+name = "LoveBeat.exe"
+type = "Game"
+
+[[rule]]
+name = "lovebyte.exe"
+type = "Game"
+
+[[rule]]
+name = "LoveChallenge.exe"
+type = "Game"
+
+[[rule]]
+name = "LoveChoice.exe"
+type = "Game"
+
+[[rule]]
+name = "冒險途中全員告白.exe"
+type = "Game"
+
+[[rule]]
+name = "Curio.exe"
+type = "Game"
+
+[[rule]]
+name = "love_curse.exe"
+type = "Game"
+
+[[rule]]
+name = "love_curse_game.exe"
+type = "Game"
+
+[[rule]]
+name = "LoveEternal.exe"
+type = "Game"
+
+[[rule]]
+name = "LOVE Hotel Simulator Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "WD.exe"
+type = "Game"
+
+[[rule]]
+name = "WDHD5.exe"
+type = "Game"
+
+[[rule]]
+name = "LoveLoveMysteryClub.exe"
+type = "Game"
+
+[[rule]]
+name = "Love, Money, Rock'n'Roll.exe"
+type = "Game"
+
+[[rule]]
+name = "Happy Student.exe"
+type = "Game"
+
+[[rule]]
+name = "Lucky Teacher.exe"
+type = "Game"
+
+[[rule]]
+name = "LoversInADangerousSpacetime.exe"
+type = "Game"
+
+[[rule]]
+name = "Lovish.exe"
+type = "Game"
+
+[[rule]]
+name = "low_magic_age.exe"
+type = "Game"
+
+[[rule]]
+name = "lucid-blocks.exe"
+type = "Game"
+
+[[rule]]
+name = "Lucius.exe"
+type = "Game"
+
+[[rule]]
+name = "Luck be a Landlord.exe"
+type = "Game"
+
+[[rule]]
+name = "Lucky Tower Ultimate.exe"
+type = "Game"
+
+[[rule]]
+name = "LGP.exe"
+type = "Game"
+
+[[rule]]
+name = "Luftrausers.exe"
+type = "Game"
+
+[[rule]]
+name = "Lugh World.exe"
+type = "Game"
+
+[[rule]]
+name = "Luma Island.exe"
+type = "Game"
+
+[[rule]]
+name = "Lumberjacked.exe"
+type = "Game"
+
+[[rule]]
+name = "LumberjacksDynasty.exe"
+type = "Game"
+
+[[rule]]
+name = "Lumina Veil.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EternalTerror-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LuminesArise.exe"
+type = "Game"
+
+[[rule]]
+name = "Lumines-remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Lumino City.exe"
+type = "Game"
+
+[[rule]]
+name = "LunaAbyss.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LunaAbyss-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LUNACID.exe"
+type = "Game"
+
+[[rule]]
+name = "LunarEclipse.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LunarEclipse-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Lunar MirrorThe Pavilion of Desire.exe"
+type = "Game"
+
+[[rule]]
+name = "lunar_launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "lunar1.exe"
+type = "Game"
+
+[[rule]]
+name = "lunar2.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectCoop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectCoop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LurkBait Twitch Fishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Lurk in the Dark Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "LushfoilSim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LushfoilSimVR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LushfoilSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust-Academy-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust-Academy-2-Cordale-Pack.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust-Academy-2.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust-Academy-2-32.exe"
+type = "Game"
+
+[[rule]]
+name = "LustAge.exe"
+type = "Game"
+
+[[rule]]
+name = "LustArcanum.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust Epidemic 18+.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust From Beyond.exe"
+type = "Game"
+
+[[rule]]
+name = "Lustful Dead.exe"
+type = "Game"
+
+[[rule]]
+name = "Adult_wars.exe"
+type = "Game"
+
+[[rule]]
+name = "Lustquake Legion.exe"
+type = "Game"
+
+[[rule]]
+name = "LustsCupid.exe"
+type = "Game"
+
+[[rule]]
+name = "LustTheoryS1.exe"
+type = "Game"
+
+[[rule]]
+name = "LustTheory2.exe"
+type = "Game"
+
+[[rule]]
+name = "Lyca.exe"
+type = "Game"
+
+[[rule]]
+name = "LYNE.exe"
+type = "Game"
+
+[[rule]]
+name = "Saturn-Win64-Shipping.exe"
+type = "Game"

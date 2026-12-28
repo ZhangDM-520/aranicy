@@ -1,0 +1,171 @@
+[[rule]]
+name = "brave"
+type = "Doc-View"
+
+[[rule]]
+name = "brave-bin"
+type = "Doc-View"
+
+[[rule]]
+name = "brave-browser"
+type = "Doc-View"
+
+[[rule]]
+name = "brave-origin"
+type = "Doc-View"
+
+[[rule]]
+name = "brave-sandbox"
+type = "Doc-View"
+
+[[rule]]
+name = "chrome"
+type = "Doc-View"
+
+[[rule]]
+name = "chrome-sandbox"
+type = "Doc-View"
+
+[[rule]]
+name = "google-chrome-dev"
+type = "Doc-View"
+
+[[rule]]
+name = "google-chrome-unstable"
+type = "Doc-View"
+
+[[rule]]
+name = "nacl_helper"
+type = "Doc-View"
+
+[[rule]]
+name = "chrome_crashpad_handler"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "chromium"
+type = "Doc-View"
+
+[[rule]]
+name = "msedge"
+type = "Doc-View"
+
+[[rule]]
+name = "msedge_crashpad"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "thorium"
+type = "Doc-View"
+
+[[rule]]
+name = "thorium-browser"
+type = "Doc-View"
+
+[[rule]]
+name = "cromite"
+type = "Doc-View"
+
+[[rule]]
+name = "opera"
+type = "Doc-View"
+
+[[rule]]
+name = "opera-gx"
+type = "Doc-View"
+
+[[rule]]
+name = "opera-sandbox"
+type = "Doc-View"
+
+[[rule]]
+name = "vivaldi"
+type = "Doc-View"
+
+[[rule]]
+name = "vivaldi-snapshot"
+type = "Doc-View"
+
+[[rule]]
+name = "firedragon"
+type = "Doc-View"
+
+[[rule]]
+name = "firedragon-bin"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox-bin"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox-developer-edition"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox-esr"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox-nightly"
+type = "Doc-View"
+
+[[rule]]
+name = "icecat"
+type = "Doc-View"
+
+[[rule]]
+name = "librewolf"
+type = "Doc-View"
+
+[[rule]]
+name = "librewolf-bin"
+type = "Doc-View"
+
+[[rule]]
+name = "librewolf-nightly"
+type = "Doc-View"
+
+[[rule]]
+name = "firefox.real"
+type = "Doc-View"
+
+[[rule]]
+name = "waterfox-g"
+type = "Doc-View"
+
+[[rule]]
+name = "zen-bin"
+type = "Doc-View"
+
+[[rule]]
+name = "zen"
+type = "Doc-View"
+
+[[rule]]
+name = "floorp"
+type = "Doc-View"
+
+[[rule]]
+name = "mullvadbrowser.real"
+type = "Doc-View"
+
+[[rule]]
+name = "yandex_browser"
+type = "Doc-View"
+
+[[rule]]
+name = "yandex-browser"
+type = "Doc-View"
+
+[[rule]]
+name = "yandex-browser-stable"
+type = "Doc-View"
+
+[[rule]]
+name = "yandex-browser-beta"
+type = "Doc-View"

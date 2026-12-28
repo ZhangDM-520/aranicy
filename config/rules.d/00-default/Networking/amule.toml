@@ -1,0 +1,3 @@
+[[rule]]
+name = "amule"
+type = "BG_CPUIO"

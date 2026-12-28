@@ -1,0 +1,431 @@
+[[rule]]
+name = "MadMax"
+type = "Game"
+
+[[rule]]
+name = "MageQuit.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MagicalDiary"
+type = "Game"
+
+[[rule]]
+name = "Magicite"
+type = "Game"
+
+[[rule]]
+name = "Magicka2"
+type = "Game"
+
+[[rule]]
+name = "Magicka2_x64"
+type = "Game"
+
+[[rule]]
+name = "Magicraft.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RunMaia"
+type = "Game"
+
+[[rule]]
+name = "Mainframe.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MII.x86"
+type = "Game"
+
+[[rule]]
+name = "MII.x86_64"
+type = "Game"
+
+[[rule]]
+name = "mh2"
+type = "Game"
+
+[[rule]]
+name = "Maktala.x86_64"
+type = "Game"
+
+[[rule]]
+name = "maniac"
+type = "Game"
+
+[[rule]]
+name = "mcpelauncher-ui-qt"
+type = "Game"
+
+[[rule]]
+name = "mcpelauncher-client"
+type = "Game"
+
+[[rule]]
+name = "Manual Samuel.x86"
+type = "Game"
+
+[[rule]]
+name = "Manual Samuel.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MarbleItUp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ninja-bin32"
+type = "Game"
+
+[[rule]]
+name = "Ninja"
+type = "Game"
+
+[[rule]]
+name = "Game.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MC"
+type = "Game"
+
+[[rule]]
+name = "MasterOfOrion.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ChineseDating.x86_64"
+type = "Game"
+
+[[rule]]
+name = "McEngine"
+type = "Game"
+
+[[rule]]
+name = "mcpixel3"
+type = "Game"
+
+[[rule]]
+name = "Meadow.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Megabonk.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MegabytePunch.x86"
+type = "Game"
+
+[[rule]]
+name = "Megaquarium.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MelodysEscape"
+type = "Game"
+
+[[rule]]
+name = "Melvor Idle"
+type = "Game"
+
+[[rule]]
+name = "MelvorIdle2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "mow2_editor"
+type = "Game"
+
+[[rule]]
+name = "mow2"
+type = "Game"
+
+[[rule]]
+name = "mow2_cli_local"
+type = "Game"
+
+[[rule]]
+name = "MercenaryKings"
+type = "Game"
+
+[[rule]]
+name = "MergeAdventure.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MetroExodus"
+type = "Game"
+
+[[rule]]
+name = "MetroLL"
+type = "Game"
+
+[[rule]]
+name = "ShadowOfMordor"
+type = "Game"
+
+[[rule]]
+name = "MidnightParadise"
+type = "Game"
+
+[[rule]]
+name = "MN9Game.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MilfsOfSunville"
+type = "Game"
+
+[[rule]]
+name = "MilfsOfSunville2"
+type = "Game"
+
+[[rule]]
+name = "MilfsPlaza"
+type = "Game"
+
+[[rule]]
+name = "mcv_linux64"
+type = "Game"
+
+[[rule]]
+name = "PMKM"
+type = "Game"
+
+[[rule]]
+name = "PMKM2"
+type = "Game"
+
+[[rule]]
+name = "MimpiDreams.x86"
+type = "Game"
+
+[[rule]]
+name = "MinamiLane.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MinaTheHollower"
+type = "Game"
+
+[[rule]]
+name = "Mindustry"
+type = "Game"
+
+[[rule]]
+name = "MiniAirways.x86_64"
+type = "Game"
+
+[[rule]]
+name = "launchscript"
+type = "Game"
+
+[[rule]]
+name = "Mini Metro"
+type = "Game"
+
+[[rule]]
+name = "RoomRoyalA-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Mini_Thief"
+type = "Game"
+
+[[rule]]
+name = "Miscrits_Linux"
+type = "Game"
+
+[[rule]]
+name = "MissFurry.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Mister Furry.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MisterFurryHotMusclesLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "mistlegacy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MMALife.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MT2"
+type = "Game"
+
+[[rule]]
+name = "Mobbos"
+type = "Game"
+
+[[rule]]
+name = "mocktail"
+type = "Game"
+
+[[rule]]
+name = "Modern Tanks.x86_64"
+type = "Game"
+
+[[rule]]
+name = "momentum"
+type = "Game"
+
+[[rule]]
+name = "MomodoraRUtM.out"
+type = "Game"
+
+[[rule]]
+name = "MomodoraRUtM"
+type = "Game"
+
+[[rule]]
+name = "Monaco.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "monstercakes.x86"
+type = "Game"
+
+[[rule]]
+name = "MonsterLovesYou.x86"
+type = "Game"
+
+[[rule]]
+name = "MonsterLovesYou.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MonsterProm.x86"
+type = "Game"
+
+[[rule]]
+name = "MonsterProm.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MonsterCamp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MonsterRoadtrip.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MonsterCon.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Monster Sanctuary.x86"
+type = "Game"
+
+[[rule]]
+name = "Monster Sanctuary.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Monstrum.x86"
+type = "Game"
+
+[[rule]]
+name = "Monstrum.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MoonHunters.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MoonHunters.x86"
+type = "Game"
+
+[[rule]]
+name = "Moonlighter.x86"
+type = "Game"
+
+[[rule]]
+name = "Moonlighter.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Moonsigil Atlas.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Moonstone Island"
+type = "Game"
+
+[[rule]]
+name = "mordheim.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Mosaique Neko Waifus 4.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Mosa Lina"
+type = "Game"
+
+[[rule]]
+name = "MoSimulator.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Mother Russia Bleeds.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MM.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Mountain.x86"
+type = "Game"
+
+[[rule]]
+name = "Mountain.x86_64"
+type = "Game"
+
+[[rule]]
+name = "mb_warband_linux"
+type = "Game"
+
+[[rule]]
+name = "mrfarmboyLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MrShifty.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Muck.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Munin.x86"
+type = "Game"
+
+[[rule]]
+name = "Munin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MurderMiners"
+type = "Game"
+
+[[rule]]
+name = "mxgp3.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MyBimboDream"
+type = "Game"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "localsend"
+type = "BG_CPUIO"

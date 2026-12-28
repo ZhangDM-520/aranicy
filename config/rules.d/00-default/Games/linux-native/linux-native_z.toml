@@ -1,0 +1,63 @@
+[[rule]]
+name = "ZaccariaPinball"
+type = "Game"
+
+[[rule]]
+name = "ZATO"
+type = "Game"
+
+[[rule]]
+name = "gzdoom"
+type = "Game"
+
+[[rule]]
+name = "uzdoom"
+type = "Game"
+
+[[rule]]
+name = "zdoom"
+type = "Game"
+
+[[rule]]
+name = "Zephon.bin"
+type = "Game"
+
+[[rule]]
+name = "Zero-K_linux64"
+type = "Game"
+
+[[rule]]
+name = "Zero-K_linux32"
+type = "Game"
+
+[[rule]]
+name = "Ziggurat2"
+type = "Game"
+
+[[rule]]
+name = "ZombieDefense.x86_64"
+type = "Game"
+
+[[rule]]
+name = "znt.x86"
+type = "Game"
+
+[[rule]]
+name = "znt.x86_64"
+type = "Game"
+
+[[rule]]
+name = "zps_linux"
+type = "Game"
+
+[[rule]]
+name = "Zombotron.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Zombotron.x86"
+type = "Game"
+
+[[rule]]
+name = "ZomcatsInvasionLinux.x86_64"
+type = "Game"

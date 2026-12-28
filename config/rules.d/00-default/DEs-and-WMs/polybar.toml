@@ -1,0 +1,3 @@
+[[rule]]
+name = "polybar"
+type = "Service"

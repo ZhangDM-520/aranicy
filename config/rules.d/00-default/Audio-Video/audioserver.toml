@@ -1,0 +1,15 @@
+[[rule]]
+name = "pipewire"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "pipewire-pulse"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "wireplumber"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "pulseaudio"
+type = "LowLatency_RT"

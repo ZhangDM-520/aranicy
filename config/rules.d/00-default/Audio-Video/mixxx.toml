@@ -1,0 +1,3 @@
+[[rule]]
+name = "mixxx"
+type = "LowLatency_RT"

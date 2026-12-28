@@ -1,0 +1,31 @@
+[[rule]]
+name = "lxpolkit"
+type = "Service"
+
+[[rule]]
+name = "xfce-polkit"
+type = "Service"
+
+[[rule]]
+name = "ts-polkitagent"
+type = "Service"
+
+[[rule]]
+name = "hyprpolkitagent"
+type = "Service"
+
+[[rule]]
+name = "lxqt-policykit-agent"
+type = "Service"
+
+[[rule]]
+name = "polkit-kde-authentication-agent-1"
+type = "Service"
+
+[[rule]]
+name = "polkit-mate-authentication-agent-1"
+type = "Service"
+
+[[rule]]
+name = "io.elementary.desktop.agent-polkit"
+type = "Service"

@@ -1,0 +1,11 @@
+[[rule]]
+name = "river"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "riverctl"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "rivertile"
+type = "LowLatency_RT"

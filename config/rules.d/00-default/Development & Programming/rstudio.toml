@@ -1,0 +1,7 @@
+[[rule]]
+name = "rstudio"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "rsession"
+type = "BG_CPUIO"

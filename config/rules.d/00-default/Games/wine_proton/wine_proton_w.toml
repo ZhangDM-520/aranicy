@@ -1,0 +1,1819 @@
+[[rule]]
+name = "Wabisabi.exe"
+type = "Game"
+
+[[rule]]
+name = "Wagotabi.exe"
+type = "Game"
+
+[[rule]]
+name = "Waifu.exe"
+type = "Game"
+
+[[rule]]
+name = "Waifu Shop.exe"
+type = "Game"
+
+[[rule]]
+name = "Waifusitter.exe"
+type = "Game"
+
+[[rule]]
+name = "mars-pc.exe"
+type = "Game"
+
+[[rule]]
+name = "WalkaboutMiniGolf.exe"
+type = "Game"
+
+[[rule]]
+name = "The Walking Zombie 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Walk of Life.exe"
+type = "Game"
+
+[[rule]]
+name = "WallpaperAliveMenu.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WallpaperAlive.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "wallpaper64.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "webview2runtime.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WallpaperPlay.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "wsr10.exe"
+type = "Game"
+
+[[rule]]
+name = "WallWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "WallWorld2.exe"
+type = "Game"
+
+[[rule]]
+name = "Waltz of the Wizard Witchcraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Waltz of the Wizard Extended Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "Wanba Warriors.exe"
+type = "Game"
+
+[[rule]]
+name = "WanderburgDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "JH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "clearing-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "clearing.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GalGod.exe"
+type = "Game"
+
+[[rule]]
+name = "WDGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WDGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wantless.exe"
+type = "Game"
+
+[[rule]]
+name = "Warborne.exe"
+type = "Game"
+
+[[rule]]
+name = "War_Brokers.exe"
+type = "Game"
+
+[[rule]]
+name = "WARCANA.exe"
+type = "Game"
+
+[[rule]]
+name = "Wardrum.exe"
+type = "Game"
+
+[[rule]]
+name = "WarfaceSteamLauncherInstaller.exe"
+type = "Game"
+
+[[rule]]
+name = "WarfaceClutchSteamLoader.exe"
+type = "Game"
+
+[[rule]]
+name = "Warfare.exe"
+type = "Game"
+
+[[rule]]
+name = "warfork_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WFTO.exe"
+type = "Game"
+
+[[rule]]
+name = "WFTOGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Warframe.x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WarGame2.exe"
+type = "Game"
+
+[[rule]]
+name = "WarGame.exe"
+type = "Game"
+
+[[rule]]
+name = "WarGame3.exe"
+type = "Game"
+
+[[rule]]
+name = "wargroove32.exe"
+type = "Game"
+
+[[rule]]
+name = "wargroove64.exe"
+type = "Game"
+
+[[rule]]
+name = "ArmageddonGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer 40K Battlesector.exe"
+type = "Game"
+
+[[rule]]
+name = "Battle_Sisters.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer 40,000 Boltgun.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Boltgun-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Boltgun2Demo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Boltgun2Demo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "BoltgunWOV.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BoltgunWOV-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ChaosGate.exe"
+type = "Game"
+
+[[rule]]
+name = "WH40KDH.exe"
+type = "Game"
+
+[[rule]]
+name = "Darktide.exe"
+type = "Game"
+
+[[rule]]
+name = "darkcrusade.exe"
+type = "Game"
+
+[[rule]]
+name = "W40kME.exe"
+type = "Game"
+
+[[rule]]
+name = "RelicDoW3.exe"
+type = "Game"
+
+[[rule]]
+name = "DOW2_r.exe"
+type = "Game"
+
+[[rule]]
+name = "soulstorm.exe"
+type = "Game"
+
+[[rule]]
+name = "W40kWA.exe"
+type = "Game"
+
+[[rule]]
+name = "Gladius.exe"
+type = "Game"
+
+[[rule]]
+name = "WarHammer_Inquisitor_Prophecy.exe"
+type = "Game"
+
+[[rule]]
+name = "Mechanicus.exe"
+type = "Game"
+
+[[rule]]
+name = "Mechanicus2.exe"
+type = "Game"
+
+[[rule]]
+name = "WH40KRT.exe"
+type = "Game"
+
+[[rule]]
+name = "SanctusReach.EXE"
+type = "Game"
+
+[[rule]]
+name = "ShootasBloodAndTeef.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer 40000 Space Marine 2 - Retail.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceMarineBootstrapper.exe"
+type = "Game"
+
+[[rule]]
+name = "SpeedFreeks.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpeedFreeks-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Warpforge.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer Age of Sigmar - Realms of Ruin.exe"
+type = "Game"
+
+[[rule]]
+name = "StormGround.exe"
+type = "Game"
+
+[[rule]]
+name = "Chaosbane.exe"
+type = "Game"
+
+[[rule]]
+name = "Combat Cards.exe"
+type = "Game"
+
+[[rule]]
+name = "vermintide.exe"
+type = "Game"
+
+[[rule]]
+name = "Silver Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "WarhammerSurvivors.exe"
+type = "Game"
+
+[[rule]]
+name = "HorusHeresyLegions.exe"
+type = "Game"
+
+[[rule]]
+name = "wuo.exe"
+type = "Game"
+
+[[rule]]
+name = "vermintide2_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "vermintide2.exe"
+type = "Game"
+
+[[rule]]
+name = "War Hospital.exe"
+type = "Game"
+
+[[rule]]
+name = "Warlord Britannia.exe"
+type = "Game"
+
+[[rule]]
+name = "Battlecry III.exe"
+type = "Game"
+
+[[rule]]
+name = "Warlords Battlecry III Hero Selection.exe"
+type = "Game"
+
+[[rule]]
+name = "WarmachineGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WarmachineGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WARNO.exe"
+type = "Game"
+
+[[rule]]
+name = "WOB.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WOB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "War of Rights Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WarOfRights.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WarOnTheSea.exe"
+type = "Game"
+
+[[rule]]
+name = "Warpips.exe"
+type = "Game"
+
+[[rule]]
+name = "Warplanes.exe"
+type = "Game"
+
+[[rule]]
+name = "WarPlanetOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "GamePro.exe"
+type = "Game"
+
+[[rule]]
+name = "WoL.exe"
+type = "Game"
+
+[[rule]]
+name = "WARRIORSAbyss.exe"
+type = "Game"
+
+[[rule]]
+name = "Star_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "Star_KR.exe"
+type = "Game"
+
+[[rule]]
+name = "Star_TW.exe"
+type = "Game"
+
+[[rule]]
+name = "Star_US.exe"
+type = "Game"
+
+[[rule]]
+name = "Warriors Of The Nile 2.exe"
+type = "Game"
+
+[[rule]]
+name = "WO3U.exe"
+type = "Game"
+
+[[rule]]
+name = "WO4.exe"
+type = "Game"
+
+[[rule]]
+name = "War Robots Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "WarRobotsSteamLoader.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WRFrontiers-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WRLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "warrock.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "GlyphEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "Warside.exe"
+type = "Game"
+
+[[rule]]
+name = "Warsim.exe"
+type = "Game"
+
+[[rule]]
+name = "Warsim classic.exe"
+type = "Game"
+
+[[rule]]
+name = "warspear.exe"
+type = "Game"
+
+[[rule]]
+name = "Warstride.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Warstride-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wartales.exe"
+type = "Game"
+
+[[rule]]
+name = "War Tanks.exe"
+type = "Game"
+
+[[rule]]
+name = "aces-min-cpu.exe"
+type = "Game"
+
+[[rule]]
+name = "War Trigger 3.exe"
+type = "Game"
+
+[[rule]]
+name = "WartuneReborn.exe"
+type = "Game"
+
+[[rule]]
+name = "Warudo.exe"
+type = "Game"
+
+[[rule]]
+name = "warzone2100.exe"
+type = "Game"
+
+[[rule]]
+name = "WASD.exe"
+type = "Game"
+
+[[rule]]
+name = "WashingtonPrime.exe"
+type = "Game"
+
+[[rule]]
+name = "wasteland.exe"
+type = "Game"
+
+[[rule]]
+name = "WL3.exe"
+type = "Game"
+
+[[rule]]
+name = "Watch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WatchClicker-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Watch_Dogs.exe"
+type = "Game"
+
+[[rule]]
+name = "watch_dogs.exe"
+type = "Game"
+
+[[rule]]
+name = "WatchDogs2.exe"
+type = "Game"
+
+[[rule]]
+name = "WatchDogsLegion.exe"
+type = "Game"
+
+[[rule]]
+name = "KapowMulti.exe"
+type = "Game"
+
+[[rule]]
+name = "Waveform.exe"
+type = "Game"
+
+[[rule]]
+name = "Waven.exe"
+type = "Game"
+
+[[rule]]
+name = "Waves.exe"
+type = "Game"
+
+[[rule]]
+name = "WAVESHAPER.exe"
+type = "Game"
+
+[[rule]]
+name = "Wavetale.exe"
+type = "Game"
+
+[[rule]]
+name = "wax_heads.exe"
+type = "Game"
+
+[[rule]]
+name = "Wayfinder.exe"
+type = "Game"
+
+[[rule]]
+name = "WayOfTheHunter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WayOfTheHunter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WOTH2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WOTH2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WayOfTheSamurai3.exe"
+type = "Game"
+
+[[rule]]
+name = "WayOfTheSamurai4.exe"
+type = "Game"
+
+[[rule]]
+name = "WaysOfAlchemy.exe"
+type = "Game"
+
+[[rule]]
+name = "wayward.exe"
+type = "Game"
+
+[[rule]]
+name = "weable.exe"
+type = "Game"
+
+[[rule]]
+name = "WeaponGenius.exe"
+type = "Game"
+
+[[rule]]
+name = "WeaponShopFantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "fe_nt.exe"
+type = "Game"
+
+[[rule]]
+name = "fe.exe"
+type = "Game"
+
+[[rule]]
+name = "waf2024.exe"
+type = "Game"
+
+[[rule]]
+name = "webbed.exe"
+type = "Game"
+
+[[rule]]
+name = "We-Become-What-We-Behold.exe"
+type = "Game"
+
+[[rule]]
+name = "webfishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Wedding Witch.exe"
+type = "Game"
+
+[[rule]]
+name = "Wednesdays.exe"
+type = "Game"
+
+[[rule]]
+name = "ThirdPersonTemplate.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ThirdPersonTemplate-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Weed Shop 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Weed Supermarket Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "We Escaped a Twisted Game.exe"
+type = "Game"
+
+[[rule]]
+name = "Pluto-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GlimpseGame.exe"
+type = "Game"
+
+[[rule]]
+name = "WeirdWest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WeirdWest-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Welcome to Doll Town.exe"
+type = "Game"
+
+[[rule]]
+name = "WelcometoFreeWill.exe"
+type = "Game"
+
+[[rule]]
+name = "Zombie3.exe"
+type = "Game"
+
+[[rule]]
+name = "WTTG.exe"
+type = "Game"
+
+[[rule]]
+name = "WTTG2.exe"
+type = "Game"
+
+[[rule]]
+name = "WTTG3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WTTGSD-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WLKRR.exe"
+type = "Game"
+
+[[rule]]
+name = "WeNeedToGoDeeper.exe"
+type = "Game"
+
+[[rule]]
+name = "WW.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WW-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WTIB.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WTIB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WesteradoDB.exe"
+type = "Game"
+
+[[rule]]
+name = "West Hunt.exe"
+type = "Game"
+
+[[rule]]
+name = "Westland Survival.exe"
+type = "Game"
+
+[[rule]]
+name = "WestOfDead.exe"
+type = "Game"
+
+[[rule]]
+name = "West of Loathing.exe"
+type = "Game"
+
+[[rule]]
+name = "LabEscape.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LabEscape-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WetGirl.exe"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution_x86_64.exe"
+type = "Game"
+
+[[rule]]
+name = "Wet passion.exe"
+type = "Game"
+
+[[rule]]
+name = "Wet Wealth.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Expeditions The FriendShip.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Forever.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Together.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Tomorrow.exe"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Too.exe"
+type = "Game"
+
+[[rule]]
+name = "WWAATD.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WWAATD-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "What in HELL is Bad.exe"
+type = "Game"
+
+[[rule]]
+name = "FinchGame.exe"
+type = "Game"
+
+[[rule]]
+name = "WHAT THE GOLF.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectHermes.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectHermes-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wizards.exe"
+type = "Game"
+
+[[rule]]
+name = "Wheel Make It.exe"
+type = "Game"
+
+[[rule]]
+name = "LyraGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LyraGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WTHI_Season1.exe"
+type = "Game"
+
+[[rule]]
+name = "wwm.exe"
+type = "Game"
+
+[[rule]]
+name = "wtl.exe"
+type = "Game"
+
+[[rule]]
+name = "While_We_Wait_Here-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "While_We_Wait_Here.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Whimsical Artefacts.exe"
+type = "Game"
+
+[[rule]]
+name = "Whimsy Bake and Craft.exe"
+type = "Game"
+
+[[rule]]
+name = "Whirlight.exe"
+type = "Game"
+
+[[rule]]
+name = "Whiskerwood.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Whiskerwood-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WhisperingLedger.exe"
+type = "Game"
+
+[[rule]]
+name = "WhisperingWillows.exe"
+type = "Game"
+
+[[rule]]
+name = "Whisper of the House.exe"
+type = "Game"
+
+[[rule]]
+name = "GaiaSWEntry.exe"
+type = "Game"
+
+[[rule]]
+name = "WhiteDay.exe"
+type = "Game"
+
+[[rule]]
+name = "Wholesome-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wholesome.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WhosLila.exe"
+type = "Game"
+
+[[rule]]
+name = "WhosNext.exe"
+type = "Game"
+
+[[rule]]
+name = "WHO'S WHO 2.0.exe"
+type = "Game"
+
+[[rule]]
+name = "WhosYourDaddy.exe"
+type = "Game"
+
+[[rule]]
+name = "Wicked Seed.exe"
+type = "Game"
+
+[[rule]]
+name = "WickedWays.exe"
+type = "Game"
+
+[[rule]]
+name = "WidgetInc.exe"
+type = "Game"
+
+[[rule]]
+name = "WildAssault.exe"
+type = "Game"
+
+[[rule]]
+name = "WildBastards.exe"
+type = "Game"
+
+[[rule]]
+name = "Wildcat Gun Machine.exe"
+type = "Game"
+
+[[rule]]
+name = "wildermyth.exe"
+type = "Game"
+
+[[rule]]
+name = "Wildfrost.exe"
+type = "Game"
+
+[[rule]]
+name = "NebulaLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NebulaClientSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WILD HEARTS.exe"
+type = "Game"
+
+[[rule]]
+name = "WILD HEARTS_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "WildLifeC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WildLifeC-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wildmender_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "Wild-Terra-2.exe"
+type = "Game"
+
+[[rule]]
+name = "wildwest.exe"
+type = "Game"
+
+[[rule]]
+name = "Wild Woods.exe"
+type = "Game"
+
+[[rule]]
+name = "WILL.exe"
+type = "Game"
+
+[[rule]]
+name = "Will.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WillProject-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Will Glow the Wisp.exe"
+type = "Game"
+
+[[rule]]
+name = "WTL.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WTL-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wilmot Works It Out Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Wilmot Works It Out.exe"
+type = "Game"
+
+[[rule]]
+name = "Windblown.exe"
+type = "Game"
+
+[[rule]]
+name = "Windosill.exe"
+type = "Game"
+
+[[rule]]
+name = "godotworkshoputility.exe"
+type = "Game"
+
+[[rule]]
+name = "windowkill-vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "Windrose-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Windrose.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectSandbox.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectSandbox-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Windward Horizon.exe"
+type = "Game"
+
+[[rule]]
+name = "Winexy.exe"
+type = "Game"
+
+[[rule]]
+name = "WingsOfSeduction.exe"
+type = "Game"
+
+[[rule]]
+name = "Wingspan.exe"
+type = "Game"
+
+[[rule]]
+name = "Shopkeeper.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2024_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2024.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2025_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2025.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2025_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2026_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WP10_2026.exe"
+type = "Game"
+
+[[rule]]
+name = "WP9_2022_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WP9_2022.exe"
+type = "Game"
+
+[[rule]]
+name = "Winter Burrow.exe"
+type = "Game"
+
+[[rule]]
+name = "WinterResortSimulator_Season2.exe"
+type = "Game"
+
+[[rule]]
+name = "WiresAndWhiskers.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PFE-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wireworks.exe"
+type = "Game"
+
+[[rule]]
+name = "RICO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RICO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Witchfire.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Witchfire-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WitchHand.exe"
+type = "Game"
+
+[[rule]]
+name = "Witch_Hunt.exe"
+type = "Game"
+
+[[rule]]
+name = "PropWitchHuntModule-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WitchIt.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WoH.exe"
+type = "Game"
+
+[[rule]]
+name = "Witch's Apocalyptic Journey.exe"
+type = "Game"
+
+[[rule]]
+name = "Hercules.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Hercules-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WitchSpringR.exe"
+type = "Game"
+
+[[rule]]
+name = "Witchy Business.exe"
+type = "Game"
+
+[[rule]]
+name = "Withering Rooms.exe"
+type = "Game"
+
+[[rule]]
+name = "WithEyesClosed.exe"
+type = "Game"
+
+[[rule]]
+name = "AquaticTime.exe"
+type = "Game"
+
+[[rule]]
+name = "without_within.exe"
+type = "Game"
+
+[[rule]]
+name = "YourCoworker.exe"
+type = "Game"
+
+[[rule]]
+name = "ZetaDesktopApp.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Wizard101.exe"
+type = "Game"
+
+[[rule]]
+name = "Wizard and Minion Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "WizardOfLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "WOL2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WOL2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wiz8.exe"
+type = "Game"
+
+[[rule]]
+name = "wizardry.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Wizardry.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "murphy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WizardryFoV2.exe"
+type = "Game"
+
+[[rule]]
+name = "WizardryVariantsDaphne.exe"
+type = "Game"
+
+[[rule]]
+name = "Wizard's Wheel 2.exe"
+type = "Game"
+
+[[rule]]
+name = "wizardwithagun.exe"
+type = "Game"
+
+[[rule]]
+name = "WiZmans World ReTry.exe"
+type = "Game"
+
+[[rule]]
+name = "Wizordum.exe"
+type = "Game"
+
+[[rule]]
+name = "WizUp.exe"
+type = "Game"
+
+[[rule]]
+name = "Wobbledogs.exe"
+type = "Game"
+
+[[rule]]
+name = "Wobbly Life.exe"
+type = "Game"
+
+[[rule]]
+name = "Wolcen.exe"
+type = "Game"
+
+[[rule]]
+name = "Spear.exe"
+type = "Game"
+
+[[rule]]
+name = "wolf3d.exe"
+type = "Game"
+
+[[rule]]
+name = "et.exe"
+type = "Game"
+
+[[rule]]
+name = "etded.exe"
+type = "Game"
+
+[[rule]]
+name = "WolfOldBlood_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Youngblood_x64vk.exe"
+type = "Game"
+
+[[rule]]
+name = "Wolfpack.exe"
+type = "Game"
+
+[[rule]]
+name = "WolfQuestAE.exe"
+type = "Game"
+
+[[rule]]
+name = "WoLong.exe"
+type = "Game"
+
+[[rule]]
+name = "Wolvesville.exe"
+type = "Game"
+
+[[rule]]
+name = "wb.exe"
+type = "Game"
+
+[[rule]]
+name = "wb_gl.exe"
+type = "Game"
+
+[[rule]]
+name = "WonderKing.exe"
+type = "Game"
+
+[[rule]]
+name = "Wool at the Gates.exe"
+type = "Game"
+
+[[rule]]
+name = "WoolfeLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WoolfeGame.exe"
+type = "Game"
+
+[[rule]]
+name = "WooLoop.exe"
+type = "Game"
+
+[[rule]]
+name = "Wordle_FR.exe"
+type = "Game"
+
+[[rule]]
+name = "Wordle_Rus.exe"
+type = "Game"
+
+[[rule]]
+name = "Wordle.exe"
+type = "Game"
+
+[[rule]]
+name = "Wordle_chi.exe"
+type = "Game"
+
+[[rule]]
+name = "Wordle_DE.exe"
+type = "Game"
+
+[[rule]]
+name = "wordle2.exe"
+type = "Game"
+
+[[rule]]
+name = "wordle3.exe"
+type = "Game"
+
+[[rule]]
+name = "Word Play.exe"
+type = "Game"
+
+[[rule]]
+name = "SOVIET.exe"
+type = "Game"
+
+[[rule]]
+name = "SOVIET64.exe"
+type = "Game"
+
+[[rule]]
+name = "Workspace Fantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "worldbox.exe"
+type = "Game"
+
+[[rule]]
+name = "NewKaragon.exe"
+type = "Game"
+
+[[rule]]
+name = "Worldless.exe"
+type = "Game"
+
+[[rule]]
+name = "WOFF.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfFootball.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WorldOfFootball-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfGoo.exe"
+type = "Game"
+
+[[rule]]
+name = "disasm.exe"
+type = "Game"
+
+[[rule]]
+name = "disasm64.exe"
+type = "Game"
+
+[[rule]]
+name = "worldofhorror.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfOutlaws24.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfSeaBattleClient.exe"
+type = "Game"
+
+[[rule]]
+name = "World of Shooting.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfTalesworth.exe"
+type = "Game"
+
+[[rule]]
+name = "wgc.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WorldOfTanks.exe"
+type = "Game"
+
+[[rule]]
+name = "wotblitz.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "wgcs_api.exe"
+type = "Game"
+
+[[rule]]
+name = "Wow.exe"
+type = "Game"
+
+[[rule]]
+name = "WowClassic.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfWarplanes.exe"
+type = "Game"
+
+[[rule]]
+name = "WoWSLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WorldOfWarships64.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldOfWarships.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WorldOfWarshipsLegends.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldsOfMagic.exe"
+type = "Game"
+
+[[rule]]
+name = "ww2.exe"
+type = "Game"
+
+[[rule]]
+name = "WW3_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WW3_Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldWarArmies.exe"
+type = "Game"
+
+[[rule]]
+name = "WW3.exe"
+type = "Game"
+
+[[rule]]
+name = "WorldWarLegion.exe"
+type = "Game"
+
+[[rule]]
+name = "wwzRetail.exe"
+type = "Game"
+
+[[rule]]
+name = "Worldwide Rush.exe"
+type = "Game"
+
+[[rule]]
+name = "Wormis.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsBlast.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsClanWars.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsCrazyGolf.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsReloaded.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsRevolution.exe"
+type = "Game"
+
+[[rule]]
+name = "WormsMayhem.exe"
+type = "Game"
+
+[[rule]]
+name = "Worms W.M.D.exe"
+type = "Game"
+
+[[rule]]
+name = "w2.exe"
+type = "Game"
+
+[[rule]]
+name = "WorshippersOfCthulhu.exe"
+type = "Game"
+
+[[rule]]
+name = "BlitzSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BlitzSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "wrath-sdl.exe"
+type = "Game"
+
+[[rule]]
+name = "wrath.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC10.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC4.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC5.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC6.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC7.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC8.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC9.exe"
+type = "Game"
+
+[[rule]]
+name = "WRCG.exe"
+type = "Game"
+
+[[rule]]
+name = "Wreckfest.exe"
+type = "Game"
+
+[[rule]]
+name = "Wreckfest_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Wreckfest2.exe"
+type = "Game"
+
+[[rule]]
+name = "WrenchGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WrenchGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WrestlingEmpireModLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Wrestling Empire.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunlight.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunlight-Win64-DebugGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Plague.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_Plague-Deck-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Plague-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wuppo.exe"
+type = "Game"
+
+[[rule]]
+name = "WurmLauncher64.exe"
+type = "Game"
+
+[[rule]]
+name = "WurmLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "KRSDKExternal.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Client-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Wuthering Waves.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rebuilder.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rebuilder-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K16_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K17_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K18_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K19_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K20_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K22_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K23_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K24_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K25_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWE2K26_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "WWEBattlegrounds.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WWEPlaygrounds-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WW2.exe"
+type = "Game"
+
+[[rule]]
+name = "WyldeFlowers.exe"
+type = "Game"
+
+[[rule]]
+name = "UnrealGameSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Wytchwood.exe"
+type = "Game"

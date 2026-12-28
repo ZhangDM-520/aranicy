@@ -1,0 +1,23 @@
+[[rule]]
+name = "android-studio"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "android-studio-stable"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "android-studio-beta"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "android-studio-dev"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "android-studio-canary"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "avd"
+type = "Heavy_CPU"

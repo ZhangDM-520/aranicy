@@ -1,0 +1,3 @@
+[[rule]]
+name = "wpaperd"
+type = "BG_CPUIO"

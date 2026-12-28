@@ -1,0 +1,1047 @@
+[[rule]]
+name = "saeko_linux_amd64"
+type = "Game"
+
+[[rule]]
+name = "SAELIG.x86_64"
+type = "Game"
+
+[[rule]]
+name = "saintsrow2"
+type = "Game"
+
+[[rule]]
+name = "saintsrow2.i386"
+type = "Game"
+
+[[rule]]
+name = "saintsrowgooh"
+type = "Game"
+
+[[rule]]
+name = "SaintsRow4.i386"
+type = "Game"
+
+[[rule]]
+name = "saintsrow3"
+type = "Game"
+
+[[rule]]
+name = "SaintsRow3.i386"
+type = "Game"
+
+[[rule]]
+name = "sakura_dungeon"
+type = "Game"
+
+[[rule]]
+name = "Sally Face.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sally Face.x86"
+type = "Game"
+
+[[rule]]
+name = "Salt.x86"
+type = "Game"
+
+[[rule]]
+name = "SaltAndSanctuary"
+type = "Game"
+
+[[rule]]
+name = "Samawa Idle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sanctum2"
+type = "Game"
+
+[[rule]]
+name = "sandbox"
+type = "Game"
+
+[[rule]]
+name = "SatelliteReignLinux.x86"
+type = "Game"
+
+[[rule]]
+name = "SatelliteReignLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "FactoryServer-Linux-Shipping"
+type = "Service"
+
+[[rule]]
+name = "FactoryServer-Linux-Shipping-Cmd"
+type = "Service"
+
+[[rule]]
+name = "satisfactory_modeler"
+type = "Game"
+
+[[rule]]
+name = "ScarletHollow"
+type = "Game"
+
+[[rule]]
+name = "SCB_Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ScourgeBringer"
+type = "Game"
+
+[[rule]]
+name = "SCPSL.x86_64"
+type = "Service"
+
+[[rule]]
+name = "LocalAdmin"
+type = "Service"
+
+[[rule]]
+name = "screeps_server"
+type = "Service"
+
+[[rule]]
+name = "ScribbleIt-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Seablip.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Seasons after Fall.x86"
+type = "Game"
+
+[[rule]]
+name = "Secret of the Magic Crystal"
+type = "Game"
+
+[[rule]]
+name = "Launch Sector Space"
+type = "Game"
+
+[[rule]]
+name = "seeds-of-chaos"
+type = "Game"
+
+[[rule]]
+name = "SEGAGameRoom"
+type = "Game"
+
+[[rule]]
+name = "Selaco.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Selene"
+type = "Game"
+
+[[rule]]
+name = "Sentinels.x86_64"
+type = "Game"
+
+[[rule]]
+name = "dagon"
+type = "Game"
+
+[[rule]]
+name = "dagon.64"
+type = "Game"
+
+[[rule]]
+name = "Cleaner.x86"
+type = "Game"
+
+[[rule]]
+name = "Cleaner.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sam3"
+type = "Game"
+
+[[rule]]
+name = "Sam2017"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_Unrestricted"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_Unrestricted_VR"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_VR"
+type = "Game"
+
+[[rule]]
+name = "SamTLH"
+type = "Game"
+
+[[rule]]
+name = "Seum"
+type = "Game"
+
+[[rule]]
+name = "SexBot"
+type = "Game"
+
+[[rule]]
+name = "SEXCLUBSimulator.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SextatesManager"
+type = "Game"
+
+[[rule]]
+name = "Shadowgate.x86"
+type = "Game"
+
+[[rule]]
+name = "ShadowIsland"
+type = "Game"
+
+[[rule]]
+name = "ShadowOfTheTombRaider"
+type = "Game"
+
+[[rule]]
+name = "Dragonfall"
+type = "Game"
+
+[[rule]]
+name = "SRHK"
+type = "Game"
+
+[[rule]]
+name = "Shadowrun"
+type = "Game"
+
+[[rule]]
+name = "ShadowWarrior.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "sw"
+type = "Game"
+
+[[rule]]
+name = "Shank"
+type = "Game"
+
+[[rule]]
+name = "shank2"
+type = "Game"
+
+[[rule]]
+name = "shapezio"
+type = "Game"
+
+[[rule]]
+name = "Shatter.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Shattered_Minds"
+type = "Game"
+
+[[rule]]
+name = "Shattered Pixel Dungeon"
+type = "Game"
+
+[[rule]]
+name = "sheepchat"
+type = "Game"
+
+[[rule]]
+name = "ShellShockLive.x64"
+type = "Game"
+
+[[rule]]
+name = "Shelter.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shelter2.x86"
+type = "Game"
+
+[[rule]]
+name = "Shelter"
+type = "Game"
+
+[[rule]]
+name = "Sheltered.x86"
+type = "Game"
+
+[[rule]]
+name = "Sheltered.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shenzhen.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shenzhen.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Shenzhen"
+type = "Game"
+
+[[rule]]
+name = "Shift Happens.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shift Happens.x86"
+type = "Game"
+
+[[rule]]
+name = "ShipOfFools.x86_64"
+type = "Game"
+
+[[rule]]
+name = "soh.appimage"
+type = "Game"
+
+[[rule]]
+name = "Shipped.x86_64"
+type = "Game"
+
+[[rule]]
+name = "sm_sdl_steam"
+type = "Game"
+
+[[rule]]
+name = "ShogunShowdown.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shoppe Keep.x86"
+type = "Game"
+
+[[rule]]
+name = "Shoppe Keep.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Shotgun Farmers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "shotgun_king"
+type = "Game"
+
+[[rule]]
+name = "ShovelKnight"
+type = "Game"
+
+[[rule]]
+name = "Shroud of the Avatar.x86"
+type = "Game"
+
+[[rule]]
+name = "Shroud of the Avatar.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SickBrick.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SickBrick.x86"
+type = "Game"
+
+[[rule]]
+name = "CivBE"
+type = "Game"
+
+[[rule]]
+name = "Civ5XP"
+type = "Game"
+
+[[rule]]
+name = "Civ6"
+type = "Game"
+
+[[rule]]
+name = "Civ7_linux_Vulkan_FinalRelease"
+type = "Game"
+
+[[rule]]
+name = "Siegeturtle"
+type = "Game"
+
+[[rule]]
+name = "Silicone-2.x86"
+type = "Game"
+
+[[rule]]
+name = "Silicone-2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Silly Polly Beast.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SimAirport.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SimAirport.x86"
+type = "Game"
+
+[[rule]]
+name = "Sim Companies"
+type = "Game"
+
+[[rule]]
+name = "simutrans"
+type = "Game"
+
+[[rule]]
+name = "SiralimUltimate"
+type = "Game"
+
+[[rule]]
+name = "swhaop_demo.x86_64"
+type = "Game"
+
+[[rule]]
+name = "swhaop_playtest.x86_64"
+type = "Game"
+
+[[rule]]
+name = "sir"
+type = "Game"
+
+[[rule]]
+name = "SL"
+type = "Game"
+
+[[rule]]
+name = "SistersInSin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "sixtyfour"
+type = "Game"
+
+[[rule]]
+name = "skeleseller"
+type = "Game"
+
+[[rule]]
+name = "SkillshotCity"
+type = "Game"
+
+[[rule]]
+name = "Skullgirls.x86_64-pc-linux-gnu"
+type = "Game"
+
+[[rule]]
+name = "SkullHorde.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Skul.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Skyborn.amd64"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Anniversary.x86"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Anniversary.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Reloaded.x86"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Reloaded.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Skyhill.x86"
+type = "Game"
+
+[[rule]]
+name = "Skyhill.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SkyTime.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SkyTime.x86"
+type = "Game"
+
+[[rule]]
+name = "SlaythePrincess"
+type = "Game"
+
+[[rule]]
+name = "SlayTheSpire"
+type = "Game"
+
+[[rule]]
+name = "SlayTheSpire2"
+type = "Game"
+
+[[rule]]
+name = "SliceAndDice"
+type = "Game"
+
+[[rule]]
+name = "Slime3k.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SlimeRancher.x86"
+type = "Game"
+
+[[rule]]
+name = "SlimeRancher.x86_64"
+type = "Game"
+
+[[rule]]
+name = "slimevr"
+type = "Game"
+
+[[rule]]
+name = "Slots_Diapers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Linux Build.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Small World 2"
+type = "Game"
+
+[[rule]]
+name = "SmashingSimulatorIdle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Snakecremental.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SnowDaze"
+type = "Game"
+
+[[rule]]
+name = "sober"
+type = "Game"
+
+[[rule]]
+name = "sober_services"
+type = "Game"
+
+[[rule]]
+name = "Sodaman.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Software Inc.x86"
+type = "Game"
+
+[[rule]]
+name = "Software Inc.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Solar2"
+type = "Game"
+
+[[rule]]
+name = "SolCesto"
+type = "Game"
+
+[[rule]]
+name = "soldat2"
+type = "Game"
+
+[[rule]]
+name = "solforge_standalonelinux_Final_Live_0.x86"
+type = "Game"
+
+[[rule]]
+name = "solforge_standalonelinux_Final_Live_0.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Soma_NoSteam.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Soma.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Song of Farca"
+type = "Game"
+
+[[rule]]
+name = "DumaLegend.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "UnleashedRecomp"
+type = "Game"
+
+[[rule]]
+name = "SophieTheGirlFromTheZone"
+type = "Game"
+
+[[rule]]
+name = "Soulstone-Survivors.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Space"
+type = "Game"
+
+[[rule]]
+name = "SpaceChem"
+type = "Game"
+
+[[rule]]
+name = "SpaceCrew.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SpaceFarmers.x86"
+type = "Game"
+
+[[rule]]
+name = "spacehaven"
+type = "Game"
+
+[[rule]]
+name = "SPAZ"
+type = "Game"
+
+[[rule]]
+name = "SPAZ2_Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "oSpaceGameMerged"
+type = "Game"
+
+[[rule]]
+name = "SS14.Launcher"
+type = "Game"
+
+[[rule]]
+name = "sparkle2evo.x86"
+type = "Game"
+
+[[rule]]
+name = "specops"
+type = "Game"
+
+[[rule]]
+name = "SpeedRunners.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "spinrhythm.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Spiritfarer.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SpiritIsland.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Splatter_Linux"
+type = "Game"
+
+[[rule]]
+name = "PortalWars-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Square Brawl.x86"
+type = "Game"
+
+[[rule]]
+name = "stackflow.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Stack.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "starblast"
+type = "Game"
+
+[[rule]]
+name = "starbound"
+type = "Game"
+
+[[rule]]
+name = "mvmmoclient"
+type = "Game"
+
+[[rule]]
+name = "StarcomNexus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "StarcomNexus.x86"
+type = "Game"
+
+[[rule]]
+name = "StarConflict"
+type = "Game"
+
+[[rule]]
+name = "Stardeus"
+type = "Game"
+
+[[rule]]
+name = "Stardew Valley"
+type = "Game"
+
+[[rule]]
+name = "StardewModdingAPI"
+type = "Game"
+
+[[rule]]
+name = "SD2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "StarMade-Launcher"
+type = "Game"
+
+[[rule]]
+name = "Monolith"
+type = "Game"
+
+[[rule]]
+name = "monolith"
+type = "Game"
+
+[[rule]]
+name = "startraders2_mods"
+type = "Game"
+
+[[rule]]
+name = "startraders2"
+type = "Game"
+
+[[rule]]
+name = "StartupCompany"
+type = "Game"
+
+[[rule]]
+name = "StartupCompany.x86_64"
+type = "Game"
+
+[[rule]]
+name = "KOTOR2"
+type = "Game"
+
+[[rule]]
+name = "Stash.x86"
+type = "Game"
+
+[[rule]]
+name = "Stash.x86_64"
+type = "Game"
+
+[[rule]]
+name = "StaxelCE"
+type = "Game"
+
+[[rule]]
+name = "steamvr_tutorial.x86_64"
+type = "Game"
+
+[[rule]]
+name = "vrstartup"
+type = "Game"
+
+[[rule]]
+name = "SteamWorldDig"
+type = "Game"
+
+[[rule]]
+name = "Dig2"
+type = "Game"
+
+[[rule]]
+name = "Heist"
+type = "Game"
+
+[[rule]]
+name = "Quest"
+type = "Game"
+
+[[rule]]
+name = "SteelRats-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "steelstorm64"
+type = "Game"
+
+[[rule]]
+name = "SteelStrider.x86"
+type = "Game"
+
+[[rule]]
+name = "stellaris"
+type = "Game"
+
+[[rule]]
+name = "Sausage.x86"
+type = "Game"
+
+[[rule]]
+name = "Sausage.x86_64"
+type = "Game"
+
+[[rule]]
+name = "StepsofDebauchery"
+type = "Game"
+
+[[rule]]
+name = "stone_story_linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "STONKS_9800"
+type = "Game"
+
+[[rule]]
+name = "STRAFTAT.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Stranded_Deep"
+type = "Game"
+
+[[rule]]
+name = "StrandedInSpace"
+type = "Game"
+
+[[rule]]
+name = "StrandedInTime_Linux.x86"
+type = "Game"
+
+[[rule]]
+name = "SOR4"
+type = "Game"
+
+[[rule]]
+name = "StreetsOfRogueLinux.x86"
+type = "Game"
+
+[[rule]]
+name = "StreetsOfRogueLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "strife"
+type = "Game"
+
+[[rule]]
+name = "StrikeSuitZero"
+type = "Game"
+
+[[rule]]
+name = "stronghold3"
+type = "Game"
+
+[[rule]]
+name = "STUNTBOOST"
+type = "Game"
+
+[[rule]]
+name = "STYGIAN.x86_64"
+type = "Game"
+
+[[rule]]
+name = "sublight.x86_64"
+type = "Game"
+
+[[rule]]
+name = "subrosa.x64"
+type = "Game"
+
+[[rule]]
+name = "Adobe Substance 3D Painter Beta"
+type = "Game"
+
+[[rule]]
+name = "SuddenStrike4.x86_64"
+type = "Game"
+
+[[rule]]
+name = "sudocats.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sudoku Universe.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sudoku Universe.x86"
+type = "Game"
+
+[[rule]]
+name = "SuicideGuy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sultan's Game.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SummersGone_Season1_Steam"
+type = "Game"
+
+[[rule]]
+name = "Sundered.x86"
+type = "Game"
+
+[[rule]]
+name = "Sundered.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sunless Sea.x86"
+type = "Game"
+
+[[rule]]
+name = "Sunless Sea.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Sunless Skies.x86"
+type = "Game"
+
+[[rule]]
+name = "Sunless Skies.x86_64"
+type = "Game"
+
+[[rule]]
+name = "superautopets.x86_64"
+type = "Game"
+
+[[rule]]
+name = "swordandsworcery_pc"
+type = "Game"
+
+[[rule]]
+name = "SuperHexagon"
+type = "Game"
+
+[[rule]]
+name = "SUPERHOT.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SUPERHOTMCD.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Superliminal"
+type = "Game"
+
+[[rule]]
+name = "sm64coopdx"
+type = "Game"
+
+[[rule]]
+name = "SuperMeatBoy"
+type = "Game"
+
+[[rule]]
+name = "SuperTux.AppImage"
+type = "Game"
+
+[[rule]]
+name = "supertuxkart"
+type = "Game"
+
+[[rule]]
+name = "supertux2"
+type = "Game"
+
+[[rule]]
+name = "SurfsUp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ss2013.bin"
+type = "Game"
+
+[[rule]]
+name = "MarsSteam"
+type = "Game"
+
+[[rule]]
+name = "SomewhereIBelong"
+type = "Game"
+
+[[rule]]
+name = "svencoop_linux"
+type = "Game"
+
+[[rule]]
+name = "SweatShop.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SweatShop.x86"
+type = "Game"
+
+[[rule]]
+name = "Swordhaven.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ThePit"
+type = "Game"
+
+[[rule]]
+name = "Symphony.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Symphony.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "synergismofficial"
+type = "Game"

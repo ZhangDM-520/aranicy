@@ -1,0 +1,2091 @@
+[[rule]]
+name = "39steps.exe"
+type = "Game"
+
+[[rule]]
+name = "The7thGuestVR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The7thGuestVR-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "AoD.exe"
+type = "Game"
+
+[[rule]]
+name = "AoD64.exe"
+type = "Game"
+
+[[rule]]
+name = "TheAlters.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheAlters-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheAnomalyProject.exe"
+type = "Game"
+
+[[rule]]
+name = "TheAquaticAdventureOfTheLastHuman.exe"
+type = "Game"
+
+[[rule]]
+name = "The Detective Servant.exe"
+type = "Game"
+
+[[rule]]
+name = "TheAscent.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheAscent-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Awakener Battle Tendency.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheAwakener_FO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CaptainSpirit-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GameSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Deluxe2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Deluxe2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBackroomsWorld.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheBall.exe"
+type = "Game"
+
+[[rule]]
+name = "The Banner Saga.exe"
+type = "Game"
+
+[[rule]]
+name = "The Banner Saga 2.exe"
+type = "Game"
+
+[[rule]]
+name = "The Banner Saga 3.exe"
+type = "Game"
+
+[[rule]]
+name = "The Bard's Tale.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBardsTaleTrilogy.exe"
+type = "Game"
+
+[[rule]]
+name = "The Basement Collection.exe"
+type = "Game"
+
+[[rule]]
+name = "Polytopia.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBazaar.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBeastInside.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheBeastInside-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "beginnersguide.exe"
+type = "Game"
+
+[[rule]]
+name = "The Bibites.exe"
+type = "Game"
+
+[[rule]]
+name = "The Big Con.exe"
+type = "Game"
+
+[[rule]]
+name = "Isaac.exe"
+type = "Game"
+
+[[rule]]
+name = "Binding_of_Isaac.exe"
+type = "Game"
+
+[[rule]]
+name = "isaac-ng.exe"
+type = "Game"
+
+[[rule]]
+name = "Cursebreaker.exe"
+type = "Game"
+
+[[rule]]
+name = "Blackwell Legacy.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBloodline.exe"
+type = "Game"
+
+[[rule]]
+name = "Bonerooms.exe"
+type = "Game"
+
+[[rule]]
+name = "bout.exe"
+type = "Game"
+
+[[rule]]
+name = "The Bookwalker.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBossGangsters.exe"
+type = "Game"
+
+[[rule]]
+name = "The Braves.exe"
+type = "Game"
+
+[[rule]]
+name = "The Break In.exe"
+type = "Game"
+
+[[rule]]
+name = "The Brewline.exe"
+type = "Game"
+
+[[rule]]
+name = "The Bridge.exe"
+type = "Game"
+
+[[rule]]
+name = "TBC2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TBC-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "thebureau.exe"
+type = "Game"
+
+[[rule]]
+name = "TheBus.exe"
+type = "Game"
+
+[[rule]]
+name = "Fernbus.exe"
+type = "Game"
+
+[[rule]]
+name = "THE BUTTON.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCabinFactory.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCallistoProtocol-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCallistoProtocol.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fw_setup.exe"
+type = "Game"
+
+[[rule]]
+name = "fw.exe"
+type = "Game"
+
+[[rule]]
+name = "Caribou.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Caribou-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Case of the Golden Idol.exe"
+type = "Game"
+
+[[rule]]
+name = "CastingFrankStone.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CastingFrankStone-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCatAndTheCoup.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCatLady.exe"
+type = "Game"
+
+[[rule]]
+name = "Cave.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCensor.exe"
+type = "Game"
+
+[[rule]]
+name = "The Chef's Shift_First Course.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkAthena.exe"
+type = "Game"
+
+[[rule]]
+name = "SbzEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCircleMove.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheCircleMove-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "the_citadel.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "the_citadel-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Classrooms.exe"
+type = "Game"
+
+[[rule]]
+name = "TheClosingShift.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCoinGame.exe"
+type = "Game"
+
+[[rule]]
+name = "TheColonists.exe"
+type = "Game"
+
+[[rule]]
+name = "TheComa2ViciousSisters.exe"
+type = "Game"
+
+[[rule]]
+name = "TheComaRecut.exe"
+type = "Game"
+
+[[rule]]
+name = "TheComplexExpedition.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheComplexExpedition-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheComplexFF.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheComplexFF-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Convenience Store Yakin Jiken.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Cosmic_Wheel_Sisterhood.exe"
+type = "Game"
+
+[[rule]]
+name = "The Council.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCrew.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCrew2.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCrewMotorfest.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCrewMotorfest_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "TheCrust.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheCrust-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Launch_TheCulling.exe"
+type = "Game"
+
+[[rule]]
+name = "Culling Of The Cows.exe"
+type = "Game"
+
+[[rule]]
+name = "Prospect_BE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Prospect-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Darkest Files.exe"
+type = "Game"
+
+[[rule]]
+name = "satinav.exe"
+type = "Game"
+
+[[rule]]
+name = "satinav_64.exe"
+type = "Game"
+
+[[rule]]
+name = "memoria.exe"
+type = "Game"
+
+[[rule]]
+name = "DarknessII.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Dark_Occult.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The_Dark_Occult-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "HouseOfAshes.exe"
+type = "Game"
+
+[[rule]]
+name = "LittleHope.exe"
+type = "Game"
+
+[[rule]]
+name = "ManOfMedan.exe"
+type = "Game"
+
+[[rule]]
+name = "TheDevilInMe.exe"
+type = "Game"
+
+[[rule]]
+name = "The Dark Queen of Mortholme.exe"
+type = "Game"
+
+[[rule]]
+name = "thedarksidedetective.exe"
+type = "Game"
+
+[[rule]]
+name = "TheDeer.exe"
+type = "Game"
+
+[[rule]]
+name = "Descendant_Windows.exe"
+type = "Game"
+
+[[rule]]
+name = "The Dig.exe"
+type = "Game"
+
+[[rule]]
+name = "VampireSmile.exe"
+type = "Game"
+
+[[rule]]
+name = "capcom_disney_afternoon.exe"
+type = "Game"
+
+[[rule]]
+name = "DitzyDemons.exe"
+type = "Game"
+
+[[rule]]
+name = "DOT.exe"
+type = "Game"
+
+[[rule]]
+name = "DreamGlobe.exe"
+type = "Game"
+
+[[rule]]
+name = "_the_dream_machine.exe"
+type = "Game"
+
+[[rule]]
+name = "TheDrifter.exe"
+type = "Game"
+
+[[rule]]
+name = "DRL Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Naheulbeuk.exe"
+type = "Game"
+
+[[rule]]
+name = "ACD.EXE"
+type = "Game"
+
+[[rule]]
+name = "FALL.EXE"
+type = "Game"
+
+[[rule]]
+name = "DAGGER.EXE"
+type = "Game"
+
+[[rule]]
+name = "Morrowind.exe"
+type = "Game"
+
+[[rule]]
+name = "OblivionRemastered.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OblivionRemastered-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "zosSteamStarter.exe"
+type = "Game"
+
+[[rule]]
+name = "eso64.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyrimVR.exe"
+type = "Game"
+
+[[rule]]
+name = "The Ember Guardian.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEmperorAndState.exe"
+type = "Game"
+
+[[rule]]
+name = "modloader.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEndIsNigh.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Endless_Abyss.exe"
+type = "Game"
+
+[[rule]]
+name = "History_Game.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "History_Game-Win64-DebugGame.exe"
+type = "Game"
+
+[[rule]]
+name = "History_Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Enjenir.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The_Enjenir-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EntropyCentre.exe"
+type = "Game"
+
+[[rule]]
+name = "The Escape Together.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists_rus.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists_pol.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists_eur.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists2.exe"
+type = "Game"
+
+[[rule]]
+name = "ETERNAL.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEternalCylinder.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheEternalCylinder-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GoldmanDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "evilwithin.exe"
+type = "Game"
+
+[[rule]]
+name = "TEW2.exe"
+type = "Game"
+
+[[rule]]
+name = "The Executive.exe"
+type = "Game"
+
+[[rule]]
+name = "Exit8.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Artemis.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Artemis-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Expendabros.exe"
+type = "Game"
+
+[[rule]]
+name = "TheFall.exe"
+type = "Game"
+
+[[rule]]
+name = "TheFarmerWasReplaced.exe"
+type = "Game"
+
+[[rule]]
+name = "Discovery.exe"
+type = "Game"
+
+[[rule]]
+name = "TheFinalStation.exe"
+type = "Game"
+
+[[rule]]
+name = "KZ.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BBQ-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheFirstDescendant.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "M1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Fishing Club 3D.exe"
+type = "Game"
+
+[[rule]]
+name = "RiverGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RiverGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheForest.exe"
+type = "Game"
+
+[[rule]]
+name = "TheForest32.exe"
+type = "Game"
+
+[[rule]]
+name = "TheForestVR.exe"
+type = "Game"
+
+[[rule]]
+name = "ForeverWinter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ForeverWinter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ModernStoryteller01.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ModernStoryteller01-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Four Kings Casino and Slots.exe"
+type = "Game"
+
+[[rule]]
+name = "the friends of ringo ishikawa.exe"
+type = "Game"
+
+[[rule]]
+name = "StartTheFront.exe"
+type = "Game"
+
+[[rule]]
+name = "TheFrontServer.exe"
+type = "Service"
+
+[[rule]]
+name = "TheFront.exe"
+type = "Game"
+
+[[rule]]
+name = "GrisaiaLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Grisaia.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGallery_EP1.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGameOfLife.exe"
+type = "Game"
+
+[[rule]]
+name = "GameOfLife2.exe"
+type = "Game"
+
+[[rule]]
+name = "The Gate Must Stand.exe"
+type = "Game"
+
+[[rule]]
+name = "The Genesis Project.exe"
+type = "Game"
+
+[[rule]]
+name = "The Glitched Attraction.exe"
+type = "Game"
+
+[[rule]]
+name = "GoldRiver_V4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GoldRiver_V4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TGAAC.exe"
+type = "Game"
+
+[[rule]]
+name = "GreatVillainess.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGreenening.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGreyDream.exe"
+type = "Game"
+
+[[rule]]
+name = "TheGreyDream-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Guild3.exe"
+type = "Game"
+
+[[rule]]
+name = "Guild3Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "Guild3ModLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Europa1410.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Europa1410-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Europa1400Gold.exe"
+type = "Game"
+
+[[rule]]
+name = "Europa1400Gold_TL.exe"
+type = "Game"
+
+[[rule]]
+name = "GuildII.exe"
+type = "Game"
+
+[[rule]]
+name = "Dust.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dust-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheHappyHillsHomicide.exe"
+type = "Game"
+
+[[rule]]
+name = "The Hat Man.exe"
+type = "Game"
+
+[[rule]]
+name = "Headliners.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Headliners-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "HenryStickmin.exe"
+type = "Game"
+
+[[rule]]
+name = "TheHex.exe"
+type = "Game"
+
+[[rule]]
+name = "THKM.exe"
+type = "Game"
+
+[[rule]]
+name = "TS_CasinoRoyal.exe"
+type = "Game"
+
+[[rule]]
+name = "fata.exe"
+type = "Game"
+
+[[rule]]
+name = "The House of da Vinci.exe"
+type = "Game"
+
+[[rule]]
+name = "THODV2.exe"
+type = "Game"
+
+[[rule]]
+name = "The House of da Vinci 3.exe"
+type = "Game"
+
+[[rule]]
+name = "The House of Tesla.exe"
+type = "Game"
+
+[[rule]]
+name = "The House of the Dead Remake.exe"
+type = "Game"
+
+[[rule]]
+name = "HUNDRED_LINE.exe"
+type = "Game"
+
+[[rule]]
+name = "The Hungry Lamb.exe"
+type = "Game"
+
+[[rule]]
+name = "StarlitSeason.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StarlitSeason-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "second_year.exe"
+type = "Game"
+
+[[rule]]
+name = "ImpossibleGame.exe"
+type = "Game"
+
+[[rule]]
+name = "galleyhouse.exe"
+type = "Game"
+
+[[rule]]
+name = "TheInfected.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheInfected-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheInnerWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "TheInvincible.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheInvincible-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Iron Oath.exe"
+type = "Game"
+
+[[rule]]
+name = "TheIsle.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheIsleClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Megapicker.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Naughty Pack.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 10.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 11.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 2.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 3.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 4.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 5.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 6.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 7.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 8.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Pack 9.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Party Starter.exe"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Survey Scramble.exe"
+type = "Game"
+
+[[rule]]
+name = "JourneyDown1.exe"
+type = "Game"
+
+[[rule]]
+name = "JOY-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JOY.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheKarters2.exe"
+type = "Game"
+
+[[rule]]
+name = "TheKillingAntidote.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheKillingAntidote-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The King is Watching.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfFighters2002UM.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfFighters2002UM_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "KOF97.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfFighters98UM.exe"
+type = "Game"
+
+[[rule]]
+name = "kofxiii.exe"
+type = "Game"
+
+[[rule]]
+name = "kofxiv.exe"
+type = "Game"
+
+[[rule]]
+name = "KOFXV_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "TheKnightWitch.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLab.exe"
+type = "Game"
+
+[[rule]]
+name = "LamplightersLeague.exe"
+type = "Game"
+
+[[rule]]
+name = "LastBlade.exe"
+type = "Game"
+
+[[rule]]
+name = "LastBlade2App.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Campfire.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Cat In The Universe.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Door CE.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Faith.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Flame.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLastGasStation.exe"
+type = "Game"
+
+[[rule]]
+name = "TLHON.exe"
+type = "Game"
+
+[[rule]]
+name = "tlou-i-l.exe"
+type = "Game"
+
+[[rule]]
+name = "tlou-i.exe"
+type = "Game"
+
+[[rule]]
+name = "tlou-ii.exe"
+type = "Game"
+
+[[rule]]
+name = "tlou-ii-l.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLastPlague.exe"
+type = "Game"
+
+[[rule]]
+name = "TLR.exe"
+type = "Game"
+
+[[rule]]
+name = "tlsSQUAD.exe"
+type = "Game"
+
+[[rule]]
+name = "The Last Spell.exe"
+type = "Game"
+
+[[rule]]
+name = "TLSA.exe"
+type = "Game"
+
+[[rule]]
+name = "LastStarship64.exe"
+type = "Game"
+
+[[rule]]
+name = "the last tinker.exe"
+type = "Game"
+
+[[rule]]
+name = "the legend of bum-bo.exe"
+type = "Game"
+
+[[rule]]
+name = "The Legend of Bum-bo.exe"
+type = "Game"
+
+[[rule]]
+name = "Launcher_ED72.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ed72_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "game_64.exe"
+type = "Game"
+
+[[rule]]
+name = "launcher_64.exe"
+type = "Game"
+
+[[rule]]
+name = "ed8_4_PC.exe"
+type = "Game"
+
+[[rule]]
+name = "ed8_4_PC_KR.exe"
+type = "Game"
+
+[[rule]]
+name = "Sen4Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kai.exe"
+type = "Game"
+
+[[rule]]
+name = "zero.exe"
+type = "Game"
+
+[[rule]]
+name = "zero_debug.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ed6_win.exe"
+type = "Game"
+
+[[rule]]
+name = "ed6_win_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "ed6_win2.exe"
+type = "Game"
+
+[[rule]]
+name = "ed6_win2_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "ed6_win3.exe"
+type = "Game"
+
+[[rule]]
+name = "ed6_win3_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "hnk.exe"
+type = "Game"
+
+[[rule]]
+name = "hnk_debugopt.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ed8.exe"
+type = "Game"
+
+[[rule]]
+name = "ed8jp.exe"
+type = "Game"
+
+[[rule]]
+name = "Sen2Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ed8_2_PC_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "ed8_2_PC_US.exe"
+type = "Game"
+
+[[rule]]
+name = "ed8_4_PC_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "kuro.exe"
+type = "Game"
+
+[[rule]]
+name = "kuro2.exe"
+type = "Game"
+
+[[rule]]
+name = "ao.exe"
+type = "Game"
+
+[[rule]]
+name = "ed71_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Launcher_ED71.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendOfKhiimori.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LegendOfKhiimori-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Zebra.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGO The LEGO Movie 2_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGOEMMET.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGONINJAGO.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGONINJAGO_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "The Life and Suffering of Prince Jerian.exe"
+type = "Game"
+
+[[rule]]
+name = "The Life and Suffering of Sir Brante.exe"
+type = "Game"
+
+[[rule]]
+name = "brante-101xp-micro-launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Handyman.exe"
+type = "Game"
+
+[[rule]]
+name = "tld.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLongDrive.exe"
+type = "Game"
+
+[[rule]]
+name = "The Longing.exe"
+type = "Game"
+
+[[rule]]
+name = "The Looker.exe"
+type = "Game"
+
+[[rule]]
+name = "The Loopler Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Lord of the Rings - LCG.exe"
+type = "Game"
+
+[[rule]]
+name = "Gollum.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ToM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JiME.exe"
+type = "Game"
+
+[[rule]]
+name = "lotroclient.exe"
+type = "Game"
+
+[[rule]]
+name = "Moria-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Moria.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kinjo no Hitozuma.exe"
+type = "Game"
+
+[[rule]]
+name = "HMS_00.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "HMS_00-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMatriarch-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMatriarch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheMaw.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMeanGreens.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheMeanGreens-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMeanGreens-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMeanGreensServer.exe"
+type = "Service"
+
+[[rule]]
+name = "Medium.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Medium-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Mermaid Mask.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMessenger.exe"
+type = "Game"
+
+[[rule]]
+name = "TMiR.exe"
+type = "Game"
+
+[[rule]]
+name = "TheMidnightWalk.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheMidnightWalk-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectMW.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectMW-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Monster Breeder.exe"
+type = "Game"
+
+[[rule]]
+name = "Mooseman.exe"
+type = "Game"
+
+[[rule]]
+name = "The Mortuary Assistant.exe"
+type = "Game"
+
+[[rule]]
+name = "MosquitoGang-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "themrrabbitmagicshow.exe"
+type = "Game"
+
+[[rule]]
+name = "The Murder of Sonic The Hedgehog.exe"
+type = "Game"
+
+[[rule]]
+name = "TheNameLess.exe"
+type = "Game"
+
+[[rule]]
+name = "TheNecromancer.exe"
+type = "Game"
+
+[[rule]]
+name = "The Next Big Thing.exe"
+type = "Game"
+
+[[rule]]
+name = "rabbit.exe"
+type = "Game"
+
+[[rule]]
+name = "rabbit_64.exe"
+type = "Game"
+
+[[rule]]
+name = "Lilith.exe"
+type = "Game"
+
+[[rule]]
+name = "project_nonmp.exe"
+type = "Game"
+
+[[rule]]
+name = "TheNOexistenceNofyouANDme.exe"
+type = "Game"
+
+[[rule]]
+name = "The Novelist.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Occultist.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The_Occultist-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The one who pulls out the sword will be crowned king.exe"
+type = "Game"
+
+[[rule]]
+name = "TOAW Graphics.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOregonTrail.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOregonTrail_Win64_Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostRecon.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOtherSide.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheOtherSide-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOtherSideDemo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheOtherSideDemo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Indiana-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOuterWorlds.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheOuterWorlds2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheOuterWorlds2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheOuterWorldsSpacersChoiceEdition.exe"
+type = "Game"
+
+[[rule]]
+name = "TOTClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TOTClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Painscreek.exe"
+type = "Game"
+
+[[rule]]
+name = "The Past Within.exe"
+type = "Game"
+
+[[rule]]
+name = "ThePed_Win_64.exe"
+type = "Game"
+
+[[rule]]
+name = "The Perfect Tower II.exe"
+type = "Game"
+
+[[rule]]
+name = "ThePirate.exe"
+type = "Game"
+
+[[rule]]
+name = "The Plan.exe"
+type = "Game"
+
+[[rule]]
+name = "Storybook.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Storybook-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ThePoliticalProcess.exe"
+type = "Game"
+
+[[rule]]
+name = "The Posthumous Investigation.exe"
+type = "Game"
+
+[[rule]]
+name = "Precinct.exe"
+type = "Game"
+
+[[rule]]
+name = "ThePurgeDay.exe"
+type = "Game"
+
+[[rule]]
+name = "TheQuarry.exe"
+type = "Game"
+
+[[rule]]
+name = "TheQuinfall.exe"
+type = "Game"
+
+[[rule]]
+name = "TheRanchOfRivershine.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheRanchOfRivershine-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ratlines.exe"
+type = "Game"
+
+[[rule]]
+name = "TheRedLantern_sw.exe"
+type = "Game"
+
+[[rule]]
+name = "The Red Pearls of Borneo.exe"
+type = "Game"
+
+[[rule]]
+name = "TRSC2017.exe"
+type = "Game"
+
+[[rule]]
+name = "The Remake the End of the Greatest RPG of All Time.exe"
+type = "Game"
+
+[[rule]]
+name = "Utopia.Steam.Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "The Rogue Prince of Persia.exe"
+type = "Game"
+
+[[rule]]
+name = "TheRoom.exe"
+type = "Game"
+
+[[rule]]
+name = "OldSins.exe"
+type = "Game"
+
+[[rule]]
+name = "TheRoomThree.exe"
+type = "Game"
+
+[[rule]]
+name = "TheRoomTwo.exe"
+type = "Game"
+
+[[rule]]
+name = "roottrees.exe"
+type = "Game"
+
+[[rule]]
+name = "Saboteur.exe"
+type = "Game"
+
+[[rule]]
+name = "the_sapling.exe"
+type = "Game"
+
+[[rule]]
+name = "TheScourge.exe"
+type = "Game"
+
+[[rule]]
+name = "The Scroll of Taiwu.exe"
+type = "Game"
+
+[[rule]]
+name = "The Seance of Blake Manor.exe"
+type = "Game"
+
+[[rule]]
+name = "The Secret Atelier.exe"
+type = "Game"
+
+[[rule]]
+name = "MISE.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Seeker.exe"
+type = "Game"
+
+[[rule]]
+name = "Settlers7R.exe"
+type = "Game"
+
+[[rule]]
+name = "SettlersHoK.exe"
+type = "Game"
+
+[[rule]]
+name = "SHoKMapEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Settlers.exe"
+type = "Game"
+
+[[rule]]
+name = "Settlers6R.exe"
+type = "Game"
+
+[[rule]]
+name = "SevenDeadlySins_Origin-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SevenDeadlySins_Origin.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Shattering.exe"
+type = "Game"
+
+[[rule]]
+name = "TheShell.exe"
+type = "Game"
+
+[[rule]]
+name = "TheShell2.exe"
+type = "Game"
+
+[[rule]]
+name = "ship.exe"
+type = "Game"
+
+[[rule]]
+name = "Sandfox.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sandfox-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sims2EP9.exe"
+type = "Game"
+
+[[rule]]
+name = "TS3.exe"
+type = "Game"
+
+[[rule]]
+name = "TS3W.exe"
+type = "Game"
+
+[[rule]]
+name = "TS4_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "TS4_x64_fpb.exe"
+type = "Game"
+
+[[rule]]
+name = "TS4_DX9_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Sims.exe"
+type = "Game"
+
+[[rule]]
+name = "SimsMedievalLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TSM.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSinkingCity2Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSinkingCityRemastered.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TSCGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Wasteland Trucker.exe"
+type = "Game"
+
+[[rule]]
+name = "The Slormancer.exe"
+type = "Game"
+
+[[rule]]
+name = "Saya_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSpike-Cross.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Spotter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The_Spotter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Stanley Parable Ultra Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "Stone.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSurge.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSurge2.exe"
+type = "Game"
+
+[[rule]]
+name = "The Survivalists.exe"
+type = "Game"
+
+[[rule]]
+name = "TheSwapper.exe"
+type = "Game"
+
+[[rule]]
+name = "The TakeOver.exe"
+type = "Game"
+
+[[rule]]
+name = "Talos.exe"
+type = "Game"
+
+[[rule]]
+name = "Talos_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "Talos2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Talos2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Talos1.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Talos1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheTechnomancer.exe"
+type = "Game"
+
+[[rule]]
+name = "temple.exe"
+type = "Game"
+
+[[rule]]
+name = "The Tenants.exe"
+type = "Game"
+
+[[rule]]
+name = "BBQClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "BBQClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheThaumaturge.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheThaumaturge-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JianAnLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "The Thrill of the Fight.exe"
+type = "Game"
+
+[[rule]]
+name = "The Timeless Child Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "ttbs.exe"
+type = "Game"
+
+[[rule]]
+name = "The Troop.exe"
+type = "Game"
+
+[[rule]]
+name = "HOTD_NG.exe"
+type = "Game"
+
+[[rule]]
+name = "splash.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TUE1.exe"
+type = "Game"
+
+[[rule]]
+name = "The Universim.exe"
+type = "Game"
+
+[[rule]]
+name = "TheVagrant.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheVagrant-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "AstronautsGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "AstronautsGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Void Rains Upon Her Heart.exe"
+type = "Game"
+
+[[rule]]
+name = "WalkingDead101.exe"
+type = "Game"
+
+[[rule]]
+name = "WalkingDead3.exe"
+type = "Game"
+
+[[rule]]
+name = "The Walking Dead No Man's Land.exe"
+type = "Game"
+
+[[rule]]
+name = "TheWalkingDead2.exe"
+type = "Game"
+
+[[rule]]
+name = "WalkingDead4.exe"
+type = "Game"
+
+[[rule]]
+name = "WDC.exe"
+type = "Game"
+
+[[rule]]
+name = "The Walking Trade.exe"
+type = "Game"
+
+[[rule]]
+name = "WanderingVillage.exe"
+type = "Game"
+
+[[rule]]
+name = "wargame.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLamentingGeese.exe"
+type = "Game"
+
+[[rule]]
+name = "The WereCleaner.exe"
+type = "Game"
+
+[[rule]]
+name = "twwse.exe"
+type = "Game"
+
+[[rule]]
+name = "TheWhiteDoor.exe"
+type = "Game"
+
+[[rule]]
+name = "TheWifeNextDoor.exe"
+type = "Game"
+
+[[rule]]
+name = "twd.exe"
+type = "Game"
+
+[[rule]]
+name = "wildeight.exe"
+type = "Game"
+
+[[rule]]
+name = "witcher2.exe"
+type = "Game"
+
+[[rule]]
+name = "witcher3.exe"
+type = "Game"
+
+[[rule]]
+name = "witcher.exe"
+type = "Game"
+
+[[rule]]
+name = "WitchOfTheFernIsland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WitchOfTheFernIsland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "witness_d3d11.exe"
+type = "Game"
+
+[[rule]]
+name = "witness64_d3d11.exe"
+type = "Game"
+
+[[rule]]
+name = "TheWolfAmongUs.exe"
+type = "Game"
+
+[[rule]]
+name = "the yawhg.exe"
+type = "Game"
+
+[[rule]]
+name = "TheYouQuiz.exe"
+type = "Game"
+
+[[rule]]
+name = "The Zachtronics Solitaire Collection.exe"
+type = "Game"
+
+[[rule]]
+name = "thezone.exe"
+type = "Game"

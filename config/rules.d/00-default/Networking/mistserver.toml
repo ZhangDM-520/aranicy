@@ -1,0 +1,31 @@
+[[rule]]
+name = "MistController"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MistOutTSSRT"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutRTMP"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutRTSP"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutHTTP"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutWEBRTC"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutMP4"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "MistOutDTSC"
+type = "LowLatency_RT"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "syncthing"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "syncthing-gtk"
+type = "BG_CPUIO"

@@ -1,0 +1,411 @@
+[[rule]]
+name = "60Seconds.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Adobe Substance 3D Designer"
+type = "Game"
+
+[[rule]]
+name = "Adobe Substance 3D Painter"
+type = "Game"
+
+[[rule]]
+name = "Airfoil Maker-x86_64"
+type = "Game"
+
+[[rule]]
+name = "alabaster_dawn"
+type = "Game"
+
+[[rule]]
+name = "alephone"
+type = "Game"
+
+[[rule]]
+name = "amtrucks"
+type = "Game"
+
+[[rule]]
+name = "app.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BackpackBattles.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BALDI.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BaldursGate"
+type = "Game"
+
+[[rule]]
+name = "benchmark.sh"
+type = "Game"
+
+[[rule]]
+name = "berkelium"
+type = "Game"
+
+[[rule]]
+name = "cefsimple"
+type = "Game"
+
+[[rule]]
+name = "Chowdren"
+type = "Game"
+
+[[rule]]
+name = "DawnOfWar2"
+type = "Game"
+
+[[rule]]
+name = "DeadIslandGame"
+type = "Game"
+
+[[rule]]
+name = "Dimhaven Enigmas.x86_64"
+type = "Game"
+
+[[rule]]
+name = "domekeeper.x86_64"
+type = "Game"
+
+[[rule]]
+name = "dontstarve_steam"
+type = "Game"
+
+[[rule]]
+name = "dontstarve_steam_x64"
+type = "Game"
+
+[[rule]]
+name = "dosbox_i686"
+type = "Game"
+
+[[rule]]
+name = "dosbox_x86_64"
+type = "Game"
+
+[[rule]]
+name = "dowser"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DungeonDefenders"
+type = "Game"
+
+[[rule]]
+name = "eurotrucks2"
+type = "Game"
+
+[[rule]]
+name = "factorio"
+type = "Game"
+
+[[rule]]
+name = "FGUSteamLauncher"
+type = "Game"
+
+[[rule]]
+name = "fm"
+type = "Game"
+
+[[rule]]
+name = "FreshWomen"
+type = "Game"
+
+[[rule]]
+name = "gamblers-table.x86_64"
+type = "Game"
+
+[[rule]]
+name = "game"
+type = "Game"
+
+[[rule]]
+name = "Game"
+type = "Game"
+
+[[rule]]
+name = "game.x86"
+type = "Game"
+
+[[rule]]
+name = "game.x86_64"
+type = "Game"
+
+[[rule]]
+name = "happy-endings"
+type = "Game"
+
+[[rule]]
+name = "Haste.x86_64"
+type = "Game"
+
+[[rule]]
+name = "hl"
+type = "Game"
+
+[[rule]]
+name = "hl2_linux"
+type = "Game"
+
+[[rule]]
+name = "hl2_linux64"
+type = "Game"
+
+[[rule]]
+name = "hlds_linux"
+type = "Game"
+
+[[rule]]
+name = "hlds_run"
+type = "Game"
+
+[[rule]]
+name = "hl_linux"
+type = "Game"
+
+[[rule]]
+name = "hltv"
+type = "Game"
+
+[[rule]]
+name = "Horripilant.x86_64"
+type = "Game"
+
+[[rule]]
+name = "kicksalot.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Kindergarten.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Kingdom.x86"
+type = "Game"
+
+[[rule]]
+name = "Launcher"
+type = "Game"
+
+[[rule]]
+name = "linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "LookPilot"
+type = "Game"
+
+[[rule]]
+name = "love"
+type = "Game"
+
+[[rule]]
+name = "Lust-Academy"
+type = "Game"
+
+[[rule]]
+name = "metro"
+type = "Game"
+
+[[rule]]
+name = "MilkGame.x86_64"
+type = "Game"
+
+[[rule]]
+name = "MyDorm"
+type = "Game"
+
+[[rule]]
+name = "Neverway"
+type = "Game"
+
+[[rule]]
+name = "nw"
+type = "Game"
+
+[[rule]]
+name = "ootp_linux64r"
+type = "Game"
+
+[[rule]]
+name = "overlord"
+type = "Game"
+
+[[rule]]
+name = "PA"
+type = "Game"
+
+[[rule]]
+name = "pathogenic.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Plane Maker-x86_64"
+type = "Game"
+
+[[rule]]
+name = "portal2_linux"
+type = "Game"
+
+[[rule]]
+name = "ProjektPassion"
+type = "Game"
+
+[[rule]]
+name = "Pure Badminton.x86_64"
+type = "Game"
+
+[[rule]]
+name = "RunGame"
+type = "Game"
+
+[[rule]]
+name = "RunGameWithoutLauncher"
+type = "Game"
+
+[[rule]]
+name = "runner"
+type = "Game"
+
+[[rule]]
+name = "scapewatch"
+type = "Game"
+
+[[rule]]
+name = "Shadow Tactics"
+type = "Game"
+
+[[rule]]
+name = "shapez 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ShooterGame"
+type = "Game"
+
+[[rule]]
+name = "songsofsyx"
+type = "Game"
+
+[[rule]]
+name = "srcds_linux"
+type = "Service"
+
+[[rule]]
+name = "srcds_linux64"
+type = "Game"
+
+[[rule]]
+name = "srcds_run"
+type = "Service"
+
+[[rule]]
+name = "stanley"
+type = "Game"
+
+[[rule]]
+name = "start"
+type = "Game"
+
+[[rule]]
+name = "StoneShard"
+type = "Game"
+
+[[rule]]
+name = "Substance Painter"
+type = "Game"
+
+[[rule]]
+name = "testandlaunch"
+type = "Game"
+
+[[rule]]
+name = "TheFirstMillion.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheSevenRealms"
+type = "Game"
+
+[[rule]]
+name = "tiny-glade"
+type = "Game"
+
+[[rule]]
+name = "Turnbound.x86_64"
+type = "Game"
+
+[[rule]]
+name = "UDKGame-Linux"
+type = "Game"
+
+[[rule]]
+name = "UE4Game-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Wargame"
+type = "Game"
+
+[[rule]]
+name = "WL2"
+type = "Game"
+
+[[rule]]
+name = "wordle.x86"
+type = "Game"
+
+[[rule]]
+name = "WreckRunners.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WreckRunners-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WurmLauncher"
+type = "Game"
+
+[[rule]]
+name = "X3TC_main"
+type = "Game"
+
+[[rule]]
+name = "X-Plane-x86_64"
+type = "Game"
+
+[[rule]]
+name = "GodotWorkshopUtility.x86_64"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "srcds_i486"
+type = "Service"
+
+[[rule]]
+name = "CrashReportClient"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "crashwatcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ErrorReporter"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "createdump"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "crashpad_handler"
+type = "BG_CPUIO"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "kupfer"
+type = "BG_CPUIO"

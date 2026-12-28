@@ -1,0 +1,3 @@
+[[rule]]
+name = "auto-cpufreq"
+type = "BG_CPUIO"

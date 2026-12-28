@@ -1,0 +1,15 @@
+[package]
+name = "aranicy-events"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "eBPF exec-event stream for aranicy"
+
+[dependencies]
+anyhow.workspace = true
+# No default features: that is `libbpf-sys/vendored-libbpf`, which compiles a
+# static libbpf.a with ambient CFLAGS. Linking distro libbpf avoids LTO/ld.lld
+# failures and receives package-manager security updates.
+libbpf-rs = { version = "0.27", default-features = false }

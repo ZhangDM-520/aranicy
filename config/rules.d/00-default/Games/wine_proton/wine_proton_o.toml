@@ -1,0 +1,1011 @@
+[[rule]]
+name = "oakenTower.exe"
+type = "Game"
+
+[[rule]]
+name = "unlock_wmr.exe"
+type = "Game"
+
+[[rule]]
+name = "Obduction.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Obduction-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Obenseuer.exe"
+type = "Game"
+
+[[rule]]
+name = "ObeytheVoice.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ObeytheVoice-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Obliteracers.exe"
+type = "Game"
+
+[[rule]]
+name = "Oblivion Override.exe"
+type = "Game"
+
+[[rule]]
+name = "Oblivity.exe"
+type = "Game"
+
+[[rule]]
+name = "Obscure2.exe"
+type = "Game"
+
+[[rule]]
+name = "OCCT.exe"
+type = "Game"
+
+[[rule]]
+name = "OccupyMars.exe"
+type = "Game"
+
+[[rule]]
+name = "Oceaneers.exe"
+type = "Game"
+
+[[rule]]
+name = "OctodadDadliestCatch.exe"
+type = "Game"
+
+[[rule]]
+name = "OctodadEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "octogeddon.exe"
+type = "Game"
+
+[[rule]]
+name = "Octopath_Traveler-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Octopath_Traveler.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Octopath_Traveler2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ODDCORE.exe"
+type = "Game"
+
+[[rule]]
+name = "OddRealm.exe"
+type = "Game"
+
+[[rule]]
+name = "Oddsparks.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Loc-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Exoddus.exe"
+type = "Game"
+
+[[rule]]
+name = "AbeWin.exe"
+type = "Game"
+
+[[rule]]
+name = "Munch.exe"
+type = "Game"
+
+[[rule]]
+name = "NNT.exe"
+type = "Game"
+
+[[rule]]
+name = "stranger.exe"
+type = "Game"
+
+[[rule]]
+name = "Odysseus_S1E1_standalone.exe"
+type = "Game"
+
+[[rule]]
+name = "ofAshAndSteelGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ofAshAndSteelGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "OFF.exe"
+type = "Game"
+
+[[rule]]
+name = "OfficeLife.exe"
+type = "Game"
+
+[[rule]]
+name = "G01Client-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Offworld.exe"
+type = "Game"
+
+[[rule]]
+name = "OfLifeAndLand.exe"
+type = "Game"
+
+[[rule]]
+name = "OfOrcsAndMen_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "of the Devil.exe"
+type = "Game"
+
+[[rule]]
+name = "OguForest.exe"
+type = "Game"
+
+[[rule]]
+name = "Oh Baby Kart.exe"
+type = "Game"
+
+[[rule]]
+name = "OhDeer.exe"
+type = "Game"
+
+[[rule]]
+name = "oh honey anime clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "ohm_studio_net_mp_host.exe"
+type = "Game"
+
+[[rule]]
+name = "ohm_studio_reporter.exe"
+type = "Game"
+
+[[rule]]
+name = "ohm_studio_guest.exe"
+type = "Game"
+
+[[rule]]
+name = "OHV.exe"
+type = "Game"
+
+[[rule]]
+name = "okami.exe"
+type = "Game"
+
+[[rule]]
+name = "Old Market Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Old School Rally.exe"
+type = "Game"
+
+[[rule]]
+name = "osclient.exe"
+type = "Game"
+
+[[rule]]
+name = "OldWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "OmegaCrafter.exe"
+type = "Game"
+
+[[rule]]
+name = "OmegaStrikers.exe"
+type = "Game"
+
+[[rule]]
+name = "Omelet You Cook.exe"
+type = "Game"
+
+[[rule]]
+name = "OmertaSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "OMON Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "OMORI.exe"
+type = "Game"
+
+[[rule]]
+name = "Omsi.exe"
+type = "Game"
+
+[[rule]]
+name = "ONCE_HUMAN.exe"
+type = "Game"
+
+[[rule]]
+name = "OIY.exe"
+type = "Game"
+
+[[rule]]
+name = "Galaxy.exe"
+type = "Game"
+
+[[rule]]
+name = "OnceUponaKATAMARI.exe"
+type = "Game"
+
+[[rule]]
+name = "OAC.exe"
+type = "Game"
+
+[[rule]]
+name = "OAR.exe"
+type = "Game"
+
+[[rule]]
+name = "one_billion_ducks.exe"
+type = "Game"
+
+[[rule]]
+name = "ONE DAY for Ched.exe"
+type = "Game"
+
+[[rule]]
+name = "One Finger Death Punch.exe"
+type = "Game"
+
+[[rule]]
+name = "One Finger Death Punch 2.exe"
+type = "Game"
+
+[[rule]]
+name = "One Gun Guy.exe"
+type = "Game"
+
+[[rule]]
+name = "OneLife.exe"
+type = "Game"
+
+[[rule]]
+name = "OneLastHand.exe"
+type = "Game"
+
+[[rule]]
+name = "One Military Camp.exe"
+type = "Game"
+
+[[rule]]
+name = "One Move Away.exe"
+type = "Game"
+
+[[rule]]
+name = "BountyRush.exe"
+type = "Game"
+
+[[rule]]
+name = "OPBB.exe"
+type = "Game"
+
+[[rule]]
+name = "odyssey.exe"
+type = "Game"
+
+[[rule]]
+name = "oppw3.exe"
+type = "Game"
+
+[[rule]]
+name = "OPPW4.exe"
+type = "Game"
+
+[[rule]]
+name = "OPU3.exe"
+type = "Game"
+
+[[rule]]
+name = "OPWS.exe"
+type = "Game"
+
+[[rule]]
+name = "OnePotionPlease.exe"
+type = "Game"
+
+[[rule]]
+name = "ONE PUNCH MAN A HERO NOBODY KNOWS.exe"
+type = "Game"
+
+[[rule]]
+name = "OPM.exe"
+type = "Game"
+
+[[rule]]
+name = "oneshot.exe"
+type = "Game"
+
+[[rule]]
+name = "OneShotMG.exe"
+type = "Game"
+
+[[rule]]
+name = "OSFE.exe"
+type = "Game"
+
+[[rule]]
+name = "One Turn Kill.exe"
+type = "Game"
+
+[[rule]]
+name = "Game_Normal.exe"
+type = "Game"
+
+[[rule]]
+name = "onigiri.exe"
+type = "Game"
+
+[[rule]]
+name = "OnigiriShopSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "OniiKiss.exe"
+type = "Game"
+
+[[rule]]
+name = "Onimusha2.exe"
+type = "Game"
+
+[[rule]]
+name = "OnimushaWotS_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Onirism.exe"
+type = "Game"
+
+[[rule]]
+name = "Online404.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Online404-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ocbt.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "onlyclimbtogether-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Only fap Fitness Baby.exe"
+type = "Game"
+
+[[rule]]
+name = "OnlyFap.exe"
+type = "Game"
+
+[[rule]]
+name = "Only fap simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "OF-Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Onlyfap simulator 4.exe"
+type = "Game"
+
+[[rule]]
+name = "Onlyfap 6.exe"
+type = "Game"
+
+[[rule]]
+name = "Only Furry.exe"
+type = "Game"
+
+[[rule]]
+name = "OnlyUP.exe"
+type = "Game"
+
+[[rule]]
+name = "Only Whores Survive.exe"
+type = "Game"
+
+[[rule]]
+name = "onmyoji.exe"
+type = "Game"
+
+[[rule]]
+name = "OnTheRoad.exe"
+type = "Game"
+
+[[rule]]
+name = "OnTogether.exe"
+type = "Game"
+
+[[rule]]
+name = "Onward.exe"
+type = "Game"
+
+[[rule]]
+name = "ooblets.exe"
+type = "Game"
+
+[[rule]]
+name = "Ooo.exe"
+type = "Game"
+
+[[rule]]
+name = "Oozi.exe"
+type = "Game"
+
+[[rule]]
+name = "oC7.exe"
+type = "Game"
+
+[[rule]]
+name = "openttd.exe"
+type = "Game"
+
+[[rule]]
+name = "Seikaku.exe"
+type = "Game"
+
+[[rule]]
+name = "OFDR.exe"
+type = "Game"
+
+[[rule]]
+name = "RedRiver.exe"
+type = "Game"
+
+[[rule]]
+name = "HarshDoorstop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FallenDollLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Paralogue-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FallenDollVR.exe"
+type = "Game"
+
+[[rule]]
+name = "FallenDoll.exe"
+type = "Game"
+
+[[rule]]
+name = "OpNewEarth.exe"
+type = "Game"
+
+[[rule]]
+name = "heapps.exe"
+type = "Game"
+
+[[rule]]
+name = "hsuc.exe"
+type = "Game"
+
+[[rule]]
+name = "Oppidum.exe"
+type = "Game"
+
+[[rule]]
+name = "OPUS Echo of Starsong.exe"
+type = "Game"
+
+[[rule]]
+name = "Lightning.exe"
+type = "Game"
+
+[[rule]]
+name = "OPUS_ Prism Peak.exe"
+type = "Game"
+
+[[rule]]
+name = "Orange - The Annoying Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Orb Of Creation.exe"
+type = "Game"
+
+[[rule]]
+name = "Orc Incremental.exe"
+type = "Game"
+
+[[rule]]
+name = "OrcMassage.exe"
+type = "Game"
+
+[[rule]]
+name = "orcsmustdie.exe"
+type = "Game"
+
+[[rule]]
+name = "OrcsMustDie2.exe"
+type = "Game"
+
+[[rule]]
+name = "Orcs Must Die! 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Orcs Must Die! Deathtrap.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OMDDSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Order_of_Kings.exe"
+type = "Game"
+
+[[rule]]
+name = "sinking_star.exe"
+type = "Game"
+
+[[rule]]
+name = "OreBound.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OreBound-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ore Factory Squad.exe"
+type = "Game"
+
+[[rule]]
+name = "Organized Inside.exe"
+type = "Game"
+
+[[rule]]
+name = "OrganTrail.exe"
+type = "Game"
+
+[[rule]]
+name = "Ori.exe"
+type = "Game"
+
+[[rule]]
+name = "oriDE.exe"
+type = "Game"
+
+[[rule]]
+name = "oriwotw.exe"
+type = "Game"
+
+[[rule]]
+name = "Oriental Empires.exe"
+type = "Game"
+
+[[rule]]
+name = "owar.exe"
+type = "Game"
+
+[[rule]]
+name = "Owar.exe"
+type = "Game"
+
+[[rule]]
+name = "DinoHordeGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Orion Sandbox Enhanced.exe"
+type = "Game"
+
+[[rule]]
+name = "ORMOD Directive Playtest.exe"
+type = "Game"
+
+[[rule]]
+name = "Ignorance.exe"
+type = "Game"
+
+[[rule]]
+name = "Orwell.exe"
+type = "Game"
+
+[[rule]]
+name = "Osmos.exe"
+type = "Game"
+
+[[rule]]
+name = "Ostranauts.exe"
+type = "Game"
+
+[[rule]]
+name = "ostriv.exe"
+type = "Game"
+
+[[rule]]
+name = "ostriv_settings.exe"
+type = "Game"
+
+[[rule]]
+name = "osu!.exe"
+type = "Game"
+
+[[rule]]
+name = "play.exe"
+type = "Game"
+
+[[rule]]
+name = "Othercide.exe"
+type = "Game"
+
+[[rule]]
+name = "Otherworld Legends.exe"
+type = "Game"
+
+[[rule]]
+name = "otomeriron.exe"
+type = "Game"
+
+[[rule]]
+name = "OTXO_Release.exe"
+type = "Game"
+
+[[rule]]
+name = "Our Adventuring Guild.exe"
+type = "Game"
+
+[[rule]]
+name = "OurLife.exe"
+type = "Game"
+
+[[rule]]
+name = "OurLife-32.exe"
+type = "Game"
+
+[[rule]]
+name = "OurLifeNF.exe"
+type = "Game"
+
+[[rule]]
+name = "OurRedString.exe"
+type = "Game"
+
+[[rule]]
+name = "Outbound.exe"
+type = "Game"
+
+[[rule]]
+name = "OI_World.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OI_World-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Outbrk.exe"
+type = "Game"
+
+[[rule]]
+name = "O2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "O2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "outcast.exe"
+type = "Game"
+
+[[rule]]
+name = "Outcore.exe"
+type = "Game"
+
+[[rule]]
+name = "OuterWilds.exe"
+type = "Game"
+
+[[rule]]
+name = "outhold_windows.exe"
+type = "Game"
+
+[[rule]]
+name = "outhold_windows_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Outlanders.exe"
+type = "Game"
+
+[[rule]]
+name = "OutlastLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OLGame.exe"
+type = "Game"
+
+[[rule]]
+name = "OLGame_R.exe"
+type = "Game"
+
+[[rule]]
+name = "Outlast2.exe"
+type = "Game"
+
+[[rule]]
+name = "Outlive2025.exe"
+type = "Game"
+
+[[rule]]
+name = "OutOfAction.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OutOfAction-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "OutOfHands.exe"
+type = "Game"
+
+[[rule]]
+name = "OutOfOrbit.exe"
+type = "Game"
+
+[[rule]]
+name = "OutOfOre.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OutOfOre-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Out of Space.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp17.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp18.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp19.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp20.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp21.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp22.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp23_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp24.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp25.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp26.exe"
+type = "Game"
+
+[[rule]]
+name = "ootp27.exe"
+type = "Game"
+
+[[rule]]
+name = "U01.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "U01-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EAC_OUTRIDERS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ots.exe"
+type = "Game"
+
+[[rule]]
+name = "Out-to-Deliver.exe"
+type = "Game"
+
+[[rule]]
+name = "otw2_ue.exe"
+type = "Game"
+
+[[rule]]
+name = "Outward.exe"
+type = "Game"
+
+[[rule]]
+name = "OutworldStation.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OutworldStation-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ova Magica.exe"
+type = "Game"
+
+[[rule]]
+name = "Over9000Zombies.exe"
+type = "Game"
+
+[[rule]]
+name = "Overcast - Walden and the Werewolf.exe"
+type = "Game"
+
+[[rule]]
+name = "Overcome Your Fears.exe"
+type = "Game"
+
+[[rule]]
+name = "Overcooked.exe"
+type = "Game"
+
+[[rule]]
+name = "Overcooked2.exe"
+type = "Game"
+
+[[rule]]
+name = "Overcooked All You Can Eat.exe"
+type = "Game"
+
+[[rule]]
+name = "Windows-64bit.exe"
+type = "Game"
+
+[[rule]]
+name = "Windows-32bit.exe"
+type = "Game"
+
+[[rule]]
+name = "PCSDKUI.exe"
+type = "Game"
+
+[[rule]]
+name = "Overgrowth.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamWindows.exe"
+type = "Game"
+
+[[rule]]
+name = "Overload.exe"
+type = "Game"
+
+[[rule]]
+name = "Overlooting.exe"
+type = "Game"
+
+[[rule]]
+name = "Overlord2.exe"
+type = "Game"
+
+[[rule]]
+name = "overpass.exe"
+type = "Game"
+
+[[rule]]
+name = "Buggy2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Buggy2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "over the hill.exe"
+type = "Game"
+
+[[rule]]
+name = "Over_The_Top_WWI.exe"
+type = "Game"
+
+[[rule]]
+name = "Over the Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "Overwatch.exe"
+type = "Game"
+
+[[rule]]
+name = "OVIS LOOP.exe"
+type = "Game"
+
+[[rule]]
+name = "AdvancedSettings.exe"
+type = "Game"
+
+[[rule]]
+name = "OVR-Dynamic-Resolution.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OVRToolkit-Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "OVR Toolkit.exe"
+type = "Game"
+
+[[rule]]
+name = "Owlboy.exe"
+type = "Game"
+
+[[rule]]
+name = "Oxenfree.exe"
+type = "Game"
+
+[[rule]]
+name = "OXENFREE.exe"
+type = "Game"
+
+[[rule]]
+name = "OxygenNotIncluded.exe"
+type = "Game"
+
+[[rule]]
+name = "Oxygen Train.exe"
+type = "Game"
+
+[[rule]]
+name = "OyasumiVR.exe"
+type = "Game"
+
+[[rule]]
+name = "Ozymandias.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ozymandias-Win64-Shipping.exe"
+type = "Game"

@@ -1,0 +1,279 @@
+[[rule]]
+name = "Wagotabi.x86_64"
+type = "Game"
+
+[[rule]]
+name = "wakingmars"
+type = "Game"
+
+[[rule]]
+name = "AppRun"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "war_brokers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "wflc-linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "warfork.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WFTOGame.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WarGame3"
+type = "Game"
+
+[[rule]]
+name = "DawnOfWar3"
+type = "Game"
+
+[[rule]]
+name = "DawnOfWar2Retribution"
+type = "Game"
+
+[[rule]]
+name = "Gladius"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Mechanicus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Warplanes.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SteamLauncher"
+type = "Game"
+
+[[rule]]
+name = "GlyphEngine"
+type = "Game"
+
+[[rule]]
+name = "Warside.x86_64"
+type = "Game"
+
+[[rule]]
+name = "warspear_32"
+type = "Game"
+
+[[rule]]
+name = "warspear_64"
+type = "Game"
+
+[[rule]]
+name = "aces"
+type = "Game"
+
+[[rule]]
+name = "launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "warzone2100"
+type = "Game"
+
+[[rule]]
+name = "wasteland"
+type = "Game"
+
+[[rule]]
+name = "Wasteland 3.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Waveform"
+type = "Game"
+
+[[rule]]
+name = "wax_heads.x86_64"
+type = "Game"
+
+[[rule]]
+name = "wayward"
+type = "Game"
+
+[[rule]]
+name = "WeaponShopFantasy.x86"
+type = "Game"
+
+[[rule]]
+name = "WeaponShopFantasy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Wedding Witch.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GlimpseGame"
+type = "Game"
+
+[[rule]]
+name = "WelcometoFreeWill"
+type = "Game"
+
+[[rule]]
+name = "WeNeedToGoDeeper"
+type = "Game"
+
+[[rule]]
+name = "West of Loathing.x86"
+type = "Game"
+
+[[rule]]
+name = "West of Loathing.x86_64"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution.x86_64"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution.x86"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution.x86_64elf"
+type = "Game"
+
+[[rule]]
+name = "We.TheRevolution.x86elf"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Too.x86"
+type = "Game"
+
+[[rule]]
+name = "We Were Here Too.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WHAT THE GOLF"
+type = "Game"
+
+[[rule]]
+name = "WTHI_Season1"
+type = "Game"
+
+[[rule]]
+name = "wtl.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WhisperingLedger"
+type = "Game"
+
+[[rule]]
+name = "WhisperingWillows.x86"
+type = "Game"
+
+[[rule]]
+name = "WhisperingWillows.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WickedWays"
+type = "Game"
+
+[[rule]]
+name = "wildermyth"
+type = "Game"
+
+[[rule]]
+name = "wildwest.x86"
+type = "Game"
+
+[[rule]]
+name = "windowkill-linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "godotworkshoputility.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Windward Horizon.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Wireworks.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WithEyesClosed"
+type = "Game"
+
+[[rule]]
+name = "without_within"
+type = "Game"
+
+[[rule]]
+name = "WizardOfLegend.x86"
+type = "Game"
+
+[[rule]]
+name = "WizardOfLegend.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WizUp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WolfQuestAE.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WonderBoy"
+type = "Game"
+
+[[rule]]
+name = "worldbox"
+type = "Game"
+
+[[rule]]
+name = "WorldOfGoo.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "disasm.x86"
+type = "Game"
+
+[[rule]]
+name = "WorldsOfMagic"
+type = "Game"
+
+[[rule]]
+name = "WorldWarLegion.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WormsClanWars.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "WormsReloaded.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Worms W.M.Dx64"
+type = "Game"
+
+[[rule]]
+name = "wrath-steam"
+type = "Game"
+
+[[rule]]
+name = "WreckRunners-Linux-Shipping"
+type = "Game"

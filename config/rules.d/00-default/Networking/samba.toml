@@ -1,0 +1,7 @@
+[[rule]]
+name = "smbd"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "nmbd"
+type = "LowLatency_RT"

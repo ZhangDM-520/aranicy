@@ -1,0 +1,7 @@
+[[rule]]
+name = "audacity"
+type = "Player-Audio"
+
+[[rule]]
+name = "tenacity"
+type = "Player-Audio"

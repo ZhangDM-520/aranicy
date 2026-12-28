@@ -1,0 +1,151 @@
+[[rule]]
+name = "u4ia"
+type = "Game"
+
+[[rule]]
+name = "UltimateChickenHorse.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Ultimate_Racing_2D_2"
+type = "Game"
+
+[[rule]]
+name = "UltimateZombieDefense"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Zombie Defense 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Umineko5to8"
+type = "Game"
+
+[[rule]]
+name = "Umineko1to4"
+type = "Game"
+
+[[rule]]
+name = "UiTC.x86_64"
+type = "Game"
+
+[[rule]]
+name = "UnderMine"
+type = "Game"
+
+[[rule]]
+name = "unepic32s"
+type = "Game"
+
+[[rule]]
+name = "unepic64s"
+type = "Game"
+
+[[rule]]
+name = "uoc2-exe"
+type = "Game"
+
+[[rule]]
+name = "Universe"
+type = "Game"
+
+[[rule]]
+name = "unlight-revive"
+type = "Game"
+
+[[rule]]
+name = "SpaceIdle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "unpacking.x86_64"
+type = "Game"
+
+[[rule]]
+name = "UnrailedGame"
+type = "Game"
+
+[[rule]]
+name = "UnrealLinux.bin"
+type = "Game"
+
+[[rule]]
+name = "unreal-bin-x86"
+type = "Game"
+
+[[rule]]
+name = "unreal-bin-amd64"
+type = "Game"
+
+[[rule]]
+name = "ut2004-bin"
+type = "Game"
+
+[[rule]]
+name = "ut2004-bin-linux-amd64"
+type = "Game"
+
+[[rule]]
+name = "ut-bin-x86"
+type = "Game"
+
+[[rule]]
+name = "ut-bin-amd64"
+type = "Game"
+
+[[rule]]
+name = "ut-bin"
+type = "Game"
+
+[[rule]]
+name = "urw3-bin"
+type = "Game"
+
+[[rule]]
+name = "Unspottable"
+type = "Game"
+
+[[rule]]
+name = "UntilThen.x86_64"
+type = "Game"
+
+[[rule]]
+name = "untrusted.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Unturned.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Unturned_Headless.x86_64"
+type = "Service"
+
+[[rule]]
+name = "uplink.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "uplink.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Upload Labs.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Urban Rivals.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Quake3-UrT.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Quake3-UrT.i386"
+type = "Game"
+
+[[rule]]
+name = "urtuk"
+type = "Game"

@@ -1,0 +1,37 @@
+# aranicy-collector — scheduler-agnostic BPF per-task statistics collector.
+#
+# GPL-2.0-only: links scx_stats and ships a GPL-2.0-only BPF object.
+[package]
+name = "aranicy-collector"
+version = "1.0.1"
+edition = "2024"
+license = "GPL-2.0-only"
+rust-version = "1.91"
+description = "Scheduler-agnostic BPF per-task statistics collector for aranicy"
+
+# Standalone workspace: excluded from the aranicy root workspace to keep its
+# GPL-2.0-only license and scx_stats dependency isolated from the daemon.
+[workspace]
+
+[[bin]]
+name = "aranicy-collectord"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+aranicy-wire = { path = "../crates/aranicy-wire" }
+clap = { version = "4", features = ["derive"] }
+# No default features: that is `libbpf-sys/vendored-libbpf`, which compiles a
+# static libbpf.a with the ambient CFLAGS. Under makepkg those carry
+# `-flto=auto`, and the resulting LTO archive cannot be consumed by the final
+# `ld.lld` link (every bpf_* symbol comes out undefined). Linking the distro
+# `libbpf` avoids that class of failure entirely and gets security updates from
+# the package manager.
+libbpf-rs = { version = "0.27", default-features = false }
+libc = "0.2"
+scx_stats = "1.1.4"
+scx_stats_derive = "1.1.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

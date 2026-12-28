@@ -1,0 +1,7 @@
+[[rule]]
+name = "noctalia"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "noctalia-qs"
+type = "LowLatency_RT"

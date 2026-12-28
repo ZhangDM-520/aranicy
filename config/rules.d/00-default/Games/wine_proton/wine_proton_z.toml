@@ -1,0 +1,359 @@
+[[rule]]
+name = "Z.exe"
+type = "Game"
+
+[[rule]]
+name = "H1Z1_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "H1Z1.exe"
+type = "Game"
+
+[[rule]]
+name = "ZaccariaPinball.exe"
+type = "Game"
+
+[[rule]]
+name = "ZATO.exe"
+type = "Game"
+
+[[rule]]
+name = "ZDLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "ZDSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "ZEDZONE.exe"
+type = "Game"
+
+[[rule]]
+name = "Zeepkist.exe"
+type = "Game"
+
+[[rule]]
+name = "Zengeon.exe"
+type = "Game"
+
+[[rule]]
+name = "ZenkcraftRemastered.exe"
+type = "Game"
+
+[[rule]]
+name = "ZenkCraft.exe"
+type = "Game"
+
+[[rule]]
+name = "HYP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "zenoclash.exe"
+type = "Game"
+
+[[rule]]
+name = "ZenoClash.exe"
+type = "Game"
+
+[[rule]]
+name = "ZC2.exe"
+type = "Game"
+
+[[rule]]
+name = "Zephon.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroCaliber_2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ZeroCaliber_2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroCaliber.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ZeroCaliber-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ze1.exe"
+type = "Game"
+
+[[rule]]
+name = "ze2.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroEscape-Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Zero Escape.exe"
+type = "Game"
+
+[[rule]]
+name = "Zero Hour.exe"
+type = "Game"
+
+[[rule]]
+name = "Zero-K.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroParades.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroRanger.exe"
+type = "Game"
+
+[[rule]]
+name = "ZERO Sievert.exe"
+type = "Game"
+
+[[rule]]
+name = "RTS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RTS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeroStressKing.exe"
+type = "Game"
+
+[[rule]]
+name = "ZerowakeGATES.exe"
+type = "Game"
+
+[[rule]]
+name = "Zetria.exe"
+type = "Game"
+
+[[rule]]
+name = "Zet Zillions.exe"
+type = "Game"
+
+[[rule]]
+name = "zeus.exe"
+type = "Game"
+
+[[rule]]
+name = "zgame.exe"
+type = "Game"
+
+[[rule]]
+name = "Ziggurat2.exe"
+type = "Game"
+
+[[rule]]
+name = "ZNK Poslední exekuce.exe"
+type = "Game"
+
+[[rule]]
+name = "ZMDesktopElfLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "zmzmjl.exe"
+type = "Game"
+
+[[rule]]
+name = "ZMDesktopElf.exe"
+type = "Game"
+
+[[rule]]
+name = "ZOMBI.exe"
+type = "Game"
+
+[[rule]]
+name = "Zombidle.exe"
+type = "Game"
+
+[[rule]]
+name = "za4_vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "za4_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "ZAT.exe"
+type = "Game"
+
+[[rule]]
+name = "Zombie Army VR.exe"
+type = "Game"
+
+[[rule]]
+name = "ZombieDefense.exe"
+type = "Game"
+
+[[rule]]
+name = "ZombieDriverHD.exe"
+type = "Game"
+
+[[rule]]
+name = "zgi_steam_win_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "znt.exe"
+type = "Game"
+
+[[rule]]
+name = "zps.exe"
+type = "Game"
+
+[[rule]]
+name = "ZombieShooter.exe"
+type = "Game"
+
+[[rule]]
+name = "Exodus-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Exodus.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ZombieWarsInvasion.exe"
+type = "Game"
+
+[[rule]]
+name = "Zomborg.exe"
+type = "Game"
+
+[[rule]]
+name = "Zombotron.exe"
+type = "Game"
+
+[[rule]]
+name = "Zombutcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Zombutcher-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Zomcats Invasion.exe"
+type = "Game"
+
+[[rule]]
+name = "Zompiercer.exe"
+type = "Game"
+
+[[rule]]
+name = "Zoe2Mars.exe"
+type = "Game"
+
+[[rule]]
+name = "zoo2.exe"
+type = "Game"
+
+[[rule]]
+name = "Zoochosis.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Zoo_Single-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Zoombinis.exe"
+type = "Game"
+
+[[rule]]
+name = "Zoonomaly.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Zoonomaly-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ZooTycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "Zorro_The_Chronicles.exe"
+type = "Game"
+
+[[rule]]
+name = "Zort.exe"
+type = "Game"
+
+[[rule]]
+name = "Z2.exe"
+type = "Game"
+
+[[rule]]
+name = "zula_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "zula_starter.exe"
+type = "Game"
+
+[[rule]]
+name = "Zuma.exe"
+type = "Game"
+
+[[rule]]
+name = "ZumasRevenge.exe"
+type = "Game"
+
+[[rule]]
+name = "ZumbiBlocks2.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup!.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! 4.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! 5.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! 8.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! F.exe"
+type = "Game"
+
+[[rule]]
+name = "Zup! S.exe"
+type = "Game"
+
+[[rule]]
+name = "ZusiSim.64.exe"
+type = "Game"
+
+[[rule]]
+name = "ZyngaPoker.exe"
+type = "Game"

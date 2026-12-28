@@ -1,0 +1,3 @@
+[[rule]]
+name = "watchman"
+type = "Service"

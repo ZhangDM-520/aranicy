@@ -1,0 +1,3 @@
+[[rule]]
+name = "mednaffe"
+type = "BG_CPUIO"

@@ -1,0 +1,2175 @@
+[[rule]]
+name = "RabbitSteel.exe"
+type = "Game"
+
+[[rule]]
+name = "rabiribi.exe"
+type = "Game"
+
+[[rule]]
+name = "RACCOIN.exe"
+type = "Game"
+
+[[rule]]
+name = "Race_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "RaceMaxPro.exe"
+type = "Game"
+
+[[rule]]
+name = "RaceOfLife.exe"
+type = "Game"
+
+[[rule]]
+name = "RaceOn_Demo_Dedicated_Steam.exe"
+type = "Service"
+
+[[rule]]
+name = "RaceOn_Demo_Steam.exe"
+type = "Service"
+
+[[rule]]
+name = "Racer8.exe"
+type = "Game"
+
+[[rule]]
+name = "RRRE_dedicated.exe"
+type = "Service"
+
+[[rule]]
+name = "RRRE64.exe"
+type = "Game"
+
+[[rule]]
+name = "RRREWebBrowser.exe"
+type = "Game"
+
+[[rule]]
+name = "RaceTheSun.exe"
+type = "Game"
+
+[[rule]]
+name = "Mutant.exe"
+type = "Game"
+
+[[rule]]
+name = "RAD.exe"
+type = "Game"
+
+[[rule]]
+name = "RC.exe"
+type = "Game"
+
+[[rule]]
+name = "Raft.exe"
+type = "Game"
+
+[[rule]]
+name = "rage.exe"
+type = "Game"
+
+[[rule]]
+name = "Rage.exe"
+type = "Game"
+
+[[rule]]
+name = "Rage64.exe"
+type = "Game"
+
+[[rule]]
+name = "RAGE2.exe"
+type = "Game"
+
+[[rule]]
+name = "RagingJustice.exe"
+type = "Game"
+
+[[rule]]
+name = "ragingloop.exe"
+type = "Game"
+
+[[rule]]
+name = "Ragnarock.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ragnarock-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ragnarok Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Ragexe.exe"
+type = "Game"
+
+[[rule]]
+name = "Ragnarok.exe"
+type = "Game"
+
+[[rule]]
+name = "cabarc.exe"
+type = "Game"
+
+[[rule]]
+name = "Rag2.exe"
+type = "Game"
+
+[[rule]]
+name = "RO2Client.exe"
+type = "Game"
+
+[[rule]]
+name = "RooSEALauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "ro.exe"
+type = "Game"
+
+[[rule]]
+name = "Raidborn.exe"
+type = "Game"
+
+[[rule]]
+name = "Raiders.exe"
+type = "Game"
+
+[[rule]]
+name = "RoB.exe"
+type = "Game"
+
+[[rule]]
+name = "Raidou TMOTSA.exe"
+type = "Game"
+
+[[rule]]
+name = "Raid.exe"
+type = "Game"
+
+[[rule]]
+name = "Railbound.exe"
+type = "Game"
+
+[[rule]]
+name = "Railgrade.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Railgrade-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RailroadCorporationSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "RailroadCorporation2.exe"
+type = "Game"
+
+[[rule]]
+name = "Railroader.exe"
+type = "Game"
+
+[[rule]]
+name = "arr.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "arr-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RT3.exe"
+type = "Game"
+
+[[rule]]
+name = "RT2_PLAT.EXE"
+type = "Game"
+
+[[rule]]
+name = "Rail Route.exe"
+type = "Game"
+
+[[rule]]
+name = "RailwayEmpire.exe"
+type = "Game"
+
+[[rule]]
+name = "RailwayEmpire2.exe"
+type = "Game"
+
+[[rule]]
+name = "Railway Islands.exe"
+type = "Game"
+
+[[rule]]
+name = "RainWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "Raji.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Raji-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NyxLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "xldr_Rakion_ST_loader_win32.exe"
+type = "Game"
+
+[[rule]]
+name = "rakuen.exe"
+type = "Game"
+
+[[rule]]
+name = "rampage_knights.exe"
+type = "Game"
+
+[[rule]]
+name = "REMProject.exe"
+type = "Game"
+
+[[rule]]
+name = "RanaCard.exe"
+type = "Game"
+
+[[rule]]
+name = "Rance01.exe"
+type = "Game"
+
+[[rule]]
+name = "Rance02.exe"
+type = "Game"
+
+[[rule]]
+name = "Rance03.exe"
+type = "Game"
+
+[[rule]]
+name = "Rance03D3D9.exe"
+type = "Game"
+
+[[rule]]
+name = "Ranch Farm and Store Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Ranch_Simulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ranch_Simulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Randals.exe"
+type = "Game"
+
+[[rule]]
+name = "Bear.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Bear-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RiftApart.exe"
+type = "Game"
+
+[[rule]]
+name = "Ratopia.exe"
+type = "Game"
+
+[[rule]]
+name = "Ratropolis.exe"
+type = "Game"
+
+[[rule]]
+name = "Ratshaker.exe"
+type = "Game"
+
+[[rule]]
+name = "RatzInstagib.exe"
+type = "Game"
+
+[[rule]]
+name = "Ravager.exe"
+type = "Game"
+
+[[rule]]
+name = "ravenfield.exe"
+type = "Game"
+
+[[rule]]
+name = "Ravenous_Devils.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ravenous_Devils-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ravenswatch.exe"
+type = "Game"
+
+[[rule]]
+name = "Realms Of Ancient War.exe"
+type = "Game"
+
+[[rule]]
+name = "rayman30th.exe"
+type = "Game"
+
+[[rule]]
+name = "Rayman Legends.exe"
+type = "Game"
+
+[[rule]]
+name = "Rayman Origins.exe"
+type = "Game"
+
+[[rule]]
+name = "checkapplication.exe"
+type = "Game"
+
+[[rule]]
+name = "Jade_enr.exe"
+type = "Game"
+
+[[rule]]
+name = "Razortron 2000 - Original.exe"
+type = "Game"
+
+[[rule]]
+name = "Razortron 2000.exe"
+type = "Game"
+
+[[rule]]
+name = "ReadyOrNot.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ReadyOrNotSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RealFlight.exe"
+type = "Game"
+
+[[rule]]
+name = "RealFlight64.exe"
+type = "Game"
+
+[[rule]]
+name = "RealFlightTrainer64.exe"
+type = "Game"
+
+[[rule]]
+name = "RealFlightTrainer.exe"
+type = "Game"
+
+[[rule]]
+name = "Real Horror Stories.exe"
+type = "Game"
+
+[[rule]]
+name = "Really Big Sky.exe"
+type = "Game"
+
+[[rule]]
+name = "RealmGrinderDesktop.exe"
+type = "Game"
+
+[[rule]]
+name = "Realm of Ink.exe"
+type = "Game"
+
+[[rule]]
+name = "RotMG Exalt Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "realMyst.exe"
+type = "Game"
+
+[[rule]]
+name = "RTCWCoop.x64.exe"
+type = "Game"
+
+[[rule]]
+name = "ioWolfMP.x86.exe"
+type = "Game"
+
+[[rule]]
+name = "RealRTCW.x64.exe"
+type = "Game"
+
+[[rule]]
+name = "RTCWCoopDED.x64.exe"
+type = "Game"
+
+[[rule]]
+name = "ReassemblyRelease.exe"
+type = "Game"
+
+[[rule]]
+name = "Rebel Cops.exe"
+type = "Game"
+
+[[rule]]
+name = "RebelGalaxySteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Rebel Inc. Escalation.exe"
+type = "Game"
+
+[[rule]]
+name = "GodSoul.exe"
+type = "Game"
+
+[[rule]]
+name = "Rebirth Mr Wang.exe"
+type = "Game"
+
+[[rule]]
+name = "Rebuild3.exe"
+type = "Game"
+
+[[rule]]
+name = "Receiver.exe"
+type = "Game"
+
+[[rule]]
+name = "Receiver2.exe"
+type = "Game"
+
+[[rule]]
+name = "recettear.exe"
+type = "Game"
+
+[[rule]]
+name = "ReclaimingtheLost.exe"
+type = "Game"
+
+[[rule]]
+name = "Deedlit in Wonder Labyrinth.exe"
+type = "Game"
+
+[[rule]]
+name = "ReCore.exe"
+type = "Game"
+
+[[rule]]
+name = "Recroom_Release.exe"
+type = "Game"
+
+[[rule]]
+name = "RecRoom.exe"
+type = "Game"
+
+[[rule]]
+name = "rcsim.exe"
+type = "Game"
+
+[[rule]]
+name = "Redacted.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Redacted-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayRDR2.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayRDR.exe"
+type = "Game"
+
+[[rule]]
+name = "RDR.exe"
+type = "Game"
+
+[[rule]]
+name = "RF.exe"
+type = "Game"
+
+[[rule]]
+name = "RF_120na.exe"
+type = "Game"
+
+[[rule]]
+name = "RedFaction.exe"
+type = "Game"
+
+[[rule]]
+name = "RED.exe"
+type = "Game"
+
+[[rule]]
+name = "RedFactionArmageddon.exe"
+type = "Game"
+
+[[rule]]
+name = "RedFactionArmageddon_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "rfg.exe"
+type = "Game"
+
+[[rule]]
+name = "RFG.exe"
+type = "Game"
+
+[[rule]]
+name = "rf2.exe"
+type = "Game"
+
+[[rule]]
+name = "Redfall.exe"
+type = "Game"
+
+[[rule]]
+name = "RedFlag.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RedFlag-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Redmatch 2.exe"
+type = "Game"
+
+[[rule]]
+name = "ROGame.exe"
+type = "Game"
+
+[[rule]]
+name = "RedOrchestra.exe"
+type = "Game"
+
+[[rule]]
+name = "redout2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Redout2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "redout.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "redout-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "survivors.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TwinStick-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ReEntry.exe"
+type = "Game"
+
+[[rule]]
+name = "Refence.exe"
+type = "Game"
+
+[[rule]]
+name = "RefindSelf.exe"
+type = "Game"
+
+[[rule]]
+name = "Refunct-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Regiments.exe"
+type = "Game"
+
+[[rule]]
+name = "Regions of Ruin.exe"
+type = "Game"
+
+[[rule]]
+name = "Regions of Ruin Runegate.exe"
+type = "Game"
+
+[[rule]]
+name = "SiLClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SiLClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Reign of Kings.exe"
+type = "Game"
+
+[[rule]]
+name = "Reigns.exe"
+type = "Game"
+
+[[rule]]
+name = "ReignsGoT.exe"
+type = "Game"
+
+[[rule]]
+name = "Reigns2.exe"
+type = "Game"
+
+[[rule]]
+name = "ReignsWitcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Rejected Draft Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Reka.exe"
+type = "Game"
+
+[[rule]]
+name = "Relic Arena.exe"
+type = "Game"
+
+[[rule]]
+name = "RelicGuardian.exe"
+type = "Game"
+
+[[rule]]
+name = "RelicHuntersZero.exe"
+type = "Game"
+
+[[rule]]
+name = "Relooted-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "adl64.exe"
+type = "Game"
+
+[[rule]]
+name = "RuntimeClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RuntimeClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RememberMe.exe"
+type = "Game"
+
+[[rule]]
+name = "Remnant-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Remnant.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Remnant2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Remnant2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Remothered2.exe"
+type = "Game"
+
+[[rule]]
+name = "Remothered.exe"
+type = "Game"
+
+[[rule]]
+name = "RenegadeOps.exe"
+type = "Game"
+
+[[rule]]
+name = "Rennsport.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rennsport-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "MapEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "Rento.exe"
+type = "Game"
+
+[[rule]]
+name = "Repair, This!.exe"
+type = "Game"
+
+[[rule]]
+name = "Replicube.exe"
+type = "Game"
+
+[[rule]]
+name = "REPO.exe"
+type = "Game"
+
+[[rule]]
+name = "Republic of Pirates.exe"
+type = "Game"
+
+[[rule]]
+name = "RHQ.exe"
+type = "Game"
+
+[[rule]]
+name = "bhd.exe"
+type = "Game"
+
+[[rule]]
+name = "re0hd.exe"
+type = "Game"
+
+[[rule]]
+name = "4249100_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "4249110_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "re3.exe"
+type = "Game"
+
+[[rule]]
+name = "4249120_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "re3demo.exe"
+type = "Game"
+
+[[rule]]
+name = "re4.exe"
+type = "Game"
+
+[[rule]]
+name = "bio4.exe"
+type = "Game"
+
+[[rule]]
+name = "re4demo.exe"
+type = "Game"
+
+[[rule]]
+name = "re5dx9.exe"
+type = "Game"
+
+[[rule]]
+name = "BH6.exe"
+type = "Game"
+
+[[rule]]
+name = "re7trial.exe"
+type = "Game"
+
+[[rule]]
+name = "RaccoonCity.exe"
+type = "Game"
+
+[[rule]]
+name = "re9.exe"
+type = "Game"
+
+[[rule]]
+name = "re9demo.exe"
+type = "Game"
+
+[[rule]]
+name = "REResistance.exe"
+type = "Game"
+
+[[rule]]
+name = "rerev.exe"
+type = "Game"
+
+[[rule]]
+name = "rerev2.exe"
+type = "Game"
+
+[[rule]]
+name = "Reverse.exe"
+type = "Game"
+
+[[rule]]
+name = "Resolutiion.exe"
+type = "Game"
+
+[[rule]]
+name = "Resonance of Fate.exe"
+type = "Game"
+
+[[rule]]
+name = "Resonance of FateD.exe"
+type = "Game"
+
+[[rule]]
+name = "Resonance.exe"
+type = "Game"
+
+[[rule]]
+name = "Resonite.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Renderite.Renderer.exe"
+type = "Game"
+
+[[rule]]
+name = "RestAreaSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RestAreaSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Restaurant Owner - A Restaurant Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Restaurats.exe"
+type = "Game"
+
+[[rule]]
+name = "Restitched Wardrobe Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "RestoreYourIsland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RestoreYourIsland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RetailCompanySim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RetailCompanySim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RetailHell.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "HorrorMarket-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Retention.exe"
+type = "Game"
+
+[[rule]]
+name = "retroarch.exe"
+type = "Game"
+
+[[rule]]
+name = "retrocityrampage.exe"
+type = "Game"
+
+[[rule]]
+name = "Retrocycles.exe"
+type = "Game"
+
+[[rule]]
+name = "Retrocycles_Dedicated.exe"
+type = "Service"
+
+[[rule]]
+name = "Retrowave.exe"
+type = "Game"
+
+[[rule]]
+name = "Returnal.exe"
+type = "Game"
+
+[[rule]]
+name = "ObraDinn.exe"
+type = "Game"
+
+[[rule]]
+name = "Returns Outlet Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "BackToSchool.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BackToSchool-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WolfMP.exe"
+type = "Game"
+
+[[rule]]
+name = "WolfSP.exe"
+type = "Game"
+
+[[rule]]
+name = "Return to Monkey Island.exe"
+type = "Game"
+
+[[rule]]
+name = "Shironagasu.exe"
+type = "Game"
+
+[[rule]]
+name = "Reus.exe"
+type = "Game"
+
+[[rule]]
+name = "Reus 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Reussir  Code de la route.exe"
+type = "Game"
+
+[[rule]]
+name = "RevelationOfDecay.exe"
+type = "Game"
+
+[[rule]]
+name = "RevengeOfTheTitans.exe"
+type = "Game"
+
+[[rule]]
+name = "Reventure.exe"
+type = "Game"
+
+[[rule]]
+name = "reverse1999.exe"
+type = "Game"
+
+[[rule]]
+name = "ReverseCollapse.exe"
+type = "Game"
+
+[[rule]]
+name = "Reversion.exe"
+type = "Game"
+
+[[rule]]
+name = "Revita.exe"
+type = "Game"
+
+[[rule]]
+name = "revolt.exe"
+type = "Game"
+
+[[rule]]
+name = "ShmupGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Revolution Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "Rewind.exe"
+type = "Game"
+
+[[rule]]
+name = "BusterBlock.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BusterBlock-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SiglusEngine_SteamEN.exe"
+type = "Game"
+
+[[rule]]
+name = "SiglusEngineEN.exe"
+type = "Game"
+
+[[rule]]
+name = "ReZERO-TPT.exe"
+type = "Game"
+
+[[rule]]
+name = "ReZERO-TPT-Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "rFactor Dedicated.exe"
+type = "Game"
+
+[[rule]]
+name = "rFactor.exe"
+type = "Game"
+
+[[rule]]
+name = "Launch rFactor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "rFactor2 Mod Mode.exe"
+type = "Game"
+
+[[rule]]
+name = "rFactor2.exe"
+type = "Game"
+
+[[rule]]
+name = "rFactor2 Dedicated.exe"
+type = "Game"
+
+[[rule]]
+name = "rhythia.exe"
+type = "Game"
+
+[[rule]]
+name = "Rhythm Doctor.exe"
+type = "Game"
+
+[[rule]]
+name = "Rhythm Witch.exe"
+type = "Game"
+
+[[rule]]
+name = "richman10.exe"
+type = "Game"
+
+[[rule]]
+name = "richman11.exe"
+type = "Game"
+
+[[rule]]
+name = "rich4.exe"
+type = "Game"
+
+[[rule]]
+name = "Richman8.exe"
+type = "Game"
+
+[[rule]]
+name = "RickAndMortyVR.exe"
+type = "Game"
+
+[[rule]]
+name = "RiddleJoker.exe"
+type = "Game"
+
+[[rule]]
+name = "RideX64.exe"
+type = "Game"
+
+[[rule]]
+name = "Ride2.exe"
+type = "Game"
+
+[[rule]]
+name = "Ride2X64.exe"
+type = "Game"
+
+[[rule]]
+name = "ride3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ride3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ride4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ride4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ride5.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ride5-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ride6.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ride6-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RidersRepublic.exe"
+type = "Game"
+
+[[rule]]
+name = "RidersRepublic_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "RRU.exe"
+type = "Game"
+
+[[rule]]
+name = "rift_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "rift.exe"
+type = "Game"
+
+[[rule]]
+name = "riftpatchlive.exe"
+type = "Game"
+
+[[rule]]
+name = "RiftOfTheNecroDancer.exe"
+type = "Game"
+
+[[rule]]
+name = "RiftWizard2.exe"
+type = "Game"
+
+[[rule]]
+name = "RiftWizard3.exe"
+type = "Game"
+
+[[rule]]
+name = "Mahjong-JP.exe"
+type = "Game"
+
+[[rule]]
+name = "RiMS.exe"
+type = "Game"
+
+[[rule]]
+name = "RimWorldWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "RimWorldWin.exe"
+type = "Game"
+
+[[rule]]
+name = "Ring Of Pain.exe"
+type = "Game"
+
+[[rule]]
+name = "Riot Control Simulator Rookie Day.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceMyths.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpaceMyths-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "AKA_RIP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AKA_RIP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Risen.exe"
+type = "Game"
+
+[[rule]]
+name = "risen2.exe"
+type = "Game"
+
+[[rule]]
+name = "Risen3.exe"
+type = "Game"
+
+[[rule]]
+name = "RiseOfEros.exe"
+type = "Game"
+
+[[rule]]
+name = "rof.exe"
+type = "Game"
+
+[[rule]]
+name = "RiseOfGun.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RiseOfGun-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Rise of Industry.exe"
+type = "Game"
+
+[[rule]]
+name = "ROI2.exe"
+type = "Game"
+
+[[rule]]
+name = "riseofnations.exe"
+type = "Game"
+
+[[rule]]
+name = "Rise of Piracy.exe"
+type = "Game"
+
+[[rule]]
+name = "ROTTR.exe"
+type = "Game"
+
+[[rule]]
+name = "ROTT.exe"
+type = "Game"
+
+[[rule]]
+name = "LDKDedicatedServer.exe"
+type = "Service"
+
+[[rule]]
+name = "ROTTLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Rise of the White Sun.exe"
+type = "Game"
+
+[[rule]]
+name = "RtR64.exe"
+type = "Game"
+
+[[rule]]
+name = "RtR32.exe"
+type = "Game"
+
+[[rule]]
+name = "Rising Front.exe"
+type = "Game"
+
+[[rule]]
+name = "RisingLords.exe"
+type = "Game"
+
+[[rule]]
+name = "RS2.exe"
+type = "Game"
+
+[[rule]]
+name = "RisingStorm2.exe"
+type = "Game"
+
+[[rule]]
+name = "VNGame.exe"
+type = "Game"
+
+[[rule]]
+name = "RisingWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "risingworldx64.exe"
+type = "Game"
+
+[[rule]]
+name = "Risk Factions.exe"
+type = "Game"
+
+[[rule]]
+name = "RISK.exe"
+type = "Game"
+
+[[rule]]
+name = "Risk of Rain 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Risk of Rain.exe"
+type = "Game"
+
+[[rule]]
+name = "Risk of Rain Returns.exe"
+type = "Game"
+
+[[rule]]
+name = "RitualofRaven.exe"
+type = "Game"
+
+[[rule]]
+name = "Rivage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rivage-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RivalsofAether.exe"
+type = "Game"
+
+[[rule]]
+name = "Rivals2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rivals2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RivalStarsHorseRacing.exe"
+type = "Game"
+
+[[rule]]
+name = "Riven.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Riven-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "riven.exe"
+type = "Game"
+
+[[rule]]
+name = "RiverCityGirls.exe"
+type = "Game"
+
+[[rule]]
+name = "RCG2.exe"
+type = "Game"
+
+[[rule]]
+name = "RCRU.exe"
+type = "Game"
+
+[[rule]]
+name = "Road 96.exe"
+type = "Game"
+
+[[rule]]
+name = "Roadcraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Roadcraft - Retail.exe"
+type = "Game"
+
+[[rule]]
+name = "RoadRedemption.exe"
+type = "Game"
+
+[[rule]]
+name = "Roadside Research.exe"
+type = "Game"
+
+[[rule]]
+name = "sstx2.exe"
+type = "Game"
+
+[[rule]]
+name = "sstx.exe"
+type = "Game"
+
+[[rule]]
+name = "Roadwarden.exe"
+type = "Game"
+
+[[rule]]
+name = "Roadwarden-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Robin Hood.exe"
+type = "Game"
+
+[[rule]]
+name = "Robin Morningwood Adventure.exe"
+type = "Game"
+
+[[rule]]
+name = "ROBOBEAT.exe"
+type = "Game"
+
+[[rule]]
+name = "RoboCop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RoboCop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RoboCopUnfinishedBusiness.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RoboCopUnfinishedBusiness-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Robocraft.exe"
+type = "Game"
+
+[[rule]]
+name = "RobocraftClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RoboQuest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RoboQuest-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "rrumble.exe"
+type = "Game"
+
+[[rule]]
+name = "Robothorium.exe"
+type = "Game"
+
+[[rule]]
+name = "Disco Dodgeball.exe"
+type = "Game"
+
+[[rule]]
+name = "rbz.exe"
+type = "Game"
+
+[[rule]]
+name = "RoboWars.exe"
+type = "Game"
+
+[[rule]]
+name = "Rochard.exe"
+type = "Game"
+
+[[rule]]
+name = "RockBottom.exe"
+type = "Game"
+
+[[rule]]
+name = "Rocket Boots Mania.exe"
+type = "Game"
+
+[[rule]]
+name = "RocketLeague.exe"
+type = "Game"
+
+[[rule]]
+name = "RockIslandGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Rock 'N' Roll Defense.exe"
+type = "Game"
+
+[[rule]]
+name = "RoA.exe"
+type = "Game"
+
+[[rule]]
+name = "ROA2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ROA2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ROA3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ROA3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RockSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RockSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RockSimulator2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RockSimulator2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Rocksmith.exe"
+type = "Game"
+
+[[rule]]
+name = "Rocksmith2014.exe"
+type = "Game"
+
+[[rule]]
+name = "Rocksmith+.exe"
+type = "Game"
+
+[[rule]]
+name = "RockTheIslands.exe"
+type = "Game"
+
+[[rule]]
+name = "Rocky Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "Rod Roll.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Agent.exe"
+type = "Game"
+
+[[rule]]
+name = "WCM.exe"
+type = "Game"
+
+[[rule]]
+name = "Roguebook.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Command.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueCompany.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueFableIV.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Genesia.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Heroes.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueLegacy.exe"
+type = "Game"
+
+[[rule]]
+name = "ZorsLegacy.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Legacy 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Lords.exe"
+type = "Game"
+
+[[rule]]
+name = "Tango.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Tango-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Rogue Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueTrooper.exe"
+type = "Game"
+
+[[rule]]
+name = "RTR_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueVoltage.exe"
+type = "Game"
+
+[[rule]]
+name = "RW.exe"
+type = "Game"
+
+[[rule]]
+name = "Odysseus.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueWaters.exe"
+type = "Game"
+
+[[rule]]
+name = "Röki.exe"
+type = "Game"
+
+[[rule]]
+name = "RCT2.EXE"
+type = "Game"
+
+[[rule]]
+name = "RCT3.exe"
+type = "Game"
+
+[[rule]]
+name = "RCT3plus.exe"
+type = "Game"
+
+[[rule]]
+name = "RCTClassic.exe"
+type = "Game"
+
+[[rule]]
+name = "RCT.EXE"
+type = "Game"
+
+[[rule]]
+name = "RollerCoaster Tycoon World.exe"
+type = "Game"
+
+[[rule]]
+name = "RollingLine.exe"
+type = "Game"
+
+[[rule]]
+name = "Romance Club.exe"
+type = "Game"
+
+[[rule]]
+name = "SAN8R.exe"
+type = "Game"
+
+[[rule]]
+name = "San8rWER.exe"
+type = "Game"
+
+[[rule]]
+name = "San9WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "San9WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "San8WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "San8WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "San5WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "San5WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "San.exe"
+type = "Game"
+
+[[rule]]
+name = "San13_en.exe"
+type = "Game"
+
+[[rule]]
+name = "San13_jp.exe"
+type = "Game"
+
+[[rule]]
+name = "San13_kr.exe"
+type = "Game"
+
+[[rule]]
+name = "San13_tc.exe"
+type = "Game"
+
+[[rule]]
+name = "San12WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "San12WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "SAN14.exe"
+type = "Game"
+
+[[rule]]
+name = "SAN14_KO.exe"
+type = "Game"
+
+[[rule]]
+name = "SAN14_SC.exe"
+type = "Game"
+
+[[rule]]
+name = "SAN14_TC.exe"
+type = "Game"
+
+[[rule]]
+name = "San11WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "San10WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "San10WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "rs2.exe"
+type = "Game"
+
+[[rule]]
+name = "Romancing SaGa 2 RotS-Win64.exe"
+type = "Game"
+
+[[rule]]
+name = "rs3.exe"
+type = "Game"
+
+[[rule]]
+name = "Romancing SaGa -Minstrel Song- Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "RomansAOC.exe"
+type = "Game"
+
+[[rule]]
+name = "Roman Triumph Survival City Builder.exe"
+type = "Game"
+
+[[rule]]
+name = "SevGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SevGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Romestead.exe"
+type = "Game"
+
+[[rule]]
+name = "testappa.exe"
+type = "Game"
+
+[[rule]]
+name = "RomeTW-ALX.exe"
+type = "Game"
+
+[[rule]]
+name = "RomeTW-BI.exe"
+type = "Game"
+
+[[rule]]
+name = "RomeTW.exe"
+type = "Game"
+
+[[rule]]
+name = "RooftopsandAlleys.exe"
+type = "Game"
+
+[[rule]]
+name = "RoomPlanner64.exe"
+type = "Game"
+
+[[rule]]
+name = "Root.exe"
+type = "Game"
+
+[[rule]]
+name = "Roots of Pacha.exe"
+type = "Game"
+
+[[rule]]
+name = "RopukaIdleIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "Rosalie.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rosalie-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Rotastic.exe"
+type = "Game"
+
+[[rule]]
+name = "rotwood.exe"
+type = "Game"
+
+[[rule]]
+name = "ROUNDS.exe"
+type = "Game"
+
+[[rule]]
+name = "Routine-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Routine.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RowDivers.exe"
+type = "Game"
+
+[[rule]]
+name = "basesl.exe"
+type = "Game"
+
+[[rule]]
+name = "rqmain.exe"
+type = "Game"
+
+[[rule]]
+name = "rr-tournament.exe"
+type = "Game"
+
+[[rule]]
+name = "bakin.exe"
+type = "Game"
+
+[[rule]]
+name = "rpg2003.exe"
+type = "Game"
+
+[[rule]]
+name = "RPGMV.exe"
+type = "Game"
+
+[[rule]]
+name = "RPGMZ.exe"
+type = "Game"
+
+[[rule]]
+name = "RPGVXAce.exe"
+type = "Game"
+
+[[rule]]
+name = "RPGXP.exe"
+type = "Game"
+
+[[rule]]
+name = "R-Type_Dimensions.exe"
+type = "Game"
+
+[[rule]]
+name = "RTypeFinal2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RTypeFinal2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RTypeTacticsCosmos.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RTypeTacticsCosmosSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RUBATO.exe"
+type = "Game"
+
+[[rule]]
+name = "RubberBandits.exe"
+type = "Game"
+
+[[rule]]
+name = "Rue Valley.exe"
+type = "Game"
+
+[[rule]]
+name = "rugbyleague1.exe"
+type = "Game"
+
+[[rule]]
+name = "RuinedKing.exe"
+type = "Game"
+
+[[rule]]
+name = "Ruiner.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ruiner-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RTW3.exe"
+type = "Game"
+
+[[rule]]
+name = "RUMBLE.exe"
+type = "Game"
+
+[[rule]]
+name = "Rumble Club.exe"
+type = "Game"
+
+[[rule]]
+name = "Runaway.exe"
+type = "Game"
+
+[[rule]]
+name = "RATOF.exe"
+type = "Game"
+
+[[rule]]
+name = "RunawayTDOTT.exe"
+type = "Game"
+
+[[rule]]
+name = "Runeborn.exe"
+type = "Game"
+
+[[rule]]
+name = "Rune.exe"
+type = "Game"
+
+[[rule]]
+name = "RuneCollseum.exe"
+type = "Game"
+
+[[rule]]
+name = "Rune Dice.exe"
+type = "Game"
+
+[[rule]]
+name = "Rune Dice Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "RF3S_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rune Factory 3 Special.exe"
+type = "Game"
+
+[[rule]]
+name = "RF4S.exe"
+type = "Game"
+
+[[rule]]
+name = "RF4SLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RuneFactory5Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rune Factory 5.exe"
+type = "Game"
+
+[[rule]]
+name = "RuneFencerIllyia.exe"
+type = "Game"
+
+[[rule]]
+name = "RuneScape.exe"
+type = "Game"
+
+[[rule]]
+name = "RSDragonwilds.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RSDragonwilds-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RoMLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Runes of Magic.exe"
+type = "Game"
+
+[[rule]]
+name = "RunningTrain.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RunningTrain-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "rwr_config.exe"
+type = "Game"
+
+[[rule]]
+name = "rwr_game.exe"
+type = "Game"
+
+[[rule]]
+name = "ZeusRunner.exe"
+type = "Game"
+
+[[rule]]
+name = "RUSE.exe"
+type = "Game"
+
+[[rule]]
+name = "rush.exe"
+type = "Game"
+
+[[rule]]
+name = "Rushx64.exe"
+type = "Game"
+
+[[rule]]
+name = "RushRally3.exe"
+type = "Game"
+
+[[rule]]
+name = "RUSSIA BATTLEGROUNDS.exe"
+type = "Game"
+
+[[rule]]
+name = "rf4_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Russian Life Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "RUSSIAPHOBIA.exe"
+type = "Game"
+
+[[rule]]
+name = "Rust.exe"
+type = "Game"
+
+[[rule]]
+name = "RustClient.exe"
+type = "Game"
+
+[[rule]]
+name = "Rusted_Moss.exe"
+type = "Game"
+
+[[rule]]
+name = "Rusted Warfare - 64.exe"
+type = "Game"
+
+[[rule]]
+name = "Rusted Warfare.exe"
+type = "Game"
+
+[[rule]]
+name = "Rustler.exe"
+type = "Game"
+
+[[rule]]
+name = "RustyLakeHotel.exe"
+type = "Game"
+
+[[rule]]
+name = "RustyLakeParadise.exe"
+type = "Game"
+
+[[rule]]
+name = "RustyLakeRoots.exe"
+type = "Game"
+
+[[rule]]
+name = "RustyRabbit.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rabbit-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Rusty's Retirement.exe"
+type = "Game"
+
+[[rule]]
+name = "RutonyChat.exe"
+type = "Game"
+
+[[rule]]
+name = "Ride-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "rwby-ge.exe"
+type = "Game"
+
+[[rule]]
+name = "Ryse.exe"
+type = "Game"

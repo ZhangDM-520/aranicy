@@ -1,0 +1,35 @@
+[[rule]]
+name = "thunar"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfwm4"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfsettingsd"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfce4-session"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfconfd"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfce4-appfinder"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfce4-notifyd"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfce4-panel"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "xfdesktop"
+type = "LowLatency_RT"

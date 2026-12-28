@@ -1,0 +1,3 @@
+[[rule]]
+name = "boinc"
+type = "Heavy_CPU"

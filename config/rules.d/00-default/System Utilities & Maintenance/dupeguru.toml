@@ -1,0 +1,3 @@
+[[rule]]
+name = "dupeguru"
+type = "Heavy_CPU"

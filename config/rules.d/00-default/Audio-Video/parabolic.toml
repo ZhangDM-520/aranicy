@@ -1,0 +1,3 @@
+[[rule]]
+name = "Nickvision.Parabolic.GNOME"
+type = "BG_CPUIO"

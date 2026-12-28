@@ -1,0 +1,3 @@
+[[rule]]
+name = "Grabber"
+type = "BG_CPUIO"

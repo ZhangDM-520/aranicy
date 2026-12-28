@@ -1,0 +1,407 @@
+[[rule]]
+name = "Packing Life.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN256.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN256.x86"
+type = "Game"
+
+[[rule]]
+name = "PKHDGame"
+type = "Game"
+
+[[rule]]
+name = "PaintTheTownRed.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Paleo Pines.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PalServer-Linux-Shipping"
+type = "Service"
+
+[[rule]]
+name = "pankapu.x86"
+type = "Game"
+
+[[rule]]
+name = "PapersPlease"
+type = "Game"
+
+[[rule]]
+name = "PYGame-Linux"
+type = "Game"
+
+[[rule]]
+name = "paradise_lust.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Paragnosia.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Paranautical Activity.x86"
+type = "Game"
+
+[[rule]]
+name = "ParasiteBlack"
+type = "Game"
+
+[[rule]]
+name = "garagerally.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Parkitect.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ParticleFleet.x86"
+type = "Game"
+
+[[rule]]
+name = "ParticleFleet.x86_64"
+type = "Game"
+
+[[rule]]
+name = "particul"
+type = "Game"
+
+[[rule]]
+name = "PartyHardGame.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PartyPanic.x86"
+type = "Game"
+
+[[rule]]
+name = "PartyPanic.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Party Quiz.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Passpartout.x86"
+type = "Game"
+
+[[rule]]
+name = "Passpartout.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Patrick's Parabox.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CoherentUI_Host"
+type = "Game"
+
+[[rule]]
+name = "payday2_release"
+type = "Game"
+
+[[rule]]
+name = "Peach.x86_64"
+type = "Game"
+
+[[rule]]
+name = "blackplague"
+type = "Game"
+
+[[rule]]
+name = "penumbra"
+type = "Game"
+
+[[rule]]
+name = "requiem"
+type = "Game"
+
+[[rule]]
+name = "Perfect Golf.x86"
+type = "Game"
+
+[[rule]]
+name = "Perfect Golf.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PerfectHeist2-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "picross.x86"
+type = "Game"
+
+[[rule]]
+name = "Pictopix.x86_64"
+type = "Game"
+
+[[rule]]
+name = "pshd"
+type = "Game"
+
+[[rule]]
+name = "Pikuniku.x86"
+type = "Game"
+
+[[rule]]
+name = "Pikuniku.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Pilgrims.x86"
+type = "Game"
+
+[[rule]]
+name = "PillarsOfEternity"
+type = "Game"
+
+[[rule]]
+name = "PillarsOfEternityII"
+type = "Game"
+
+[[rule]]
+name = "Pineapple on pizza.x86_64"
+type = "Game"
+
+[[rule]]
+name = "vtf2tga_linux32"
+type = "Game"
+
+[[rule]]
+name = "vtf2tga_linux64"
+type = "Game"
+
+[[rule]]
+name = "pvkii_linux"
+type = "Game"
+
+[[rule]]
+name = "pvkii_linux32"
+type = "Game"
+
+[[rule]]
+name = "pvkii_linux64"
+type = "Game"
+
+[[rule]]
+name = "pixelcupsoccer.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Monsters"
+type = "Game"
+
+[[rule]]
+name = "PixelPiracy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PixelStarships.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PixtheCat"
+type = "Game"
+
+[[rule]]
+name = "Pizzeria"
+type = "Game"
+
+[[rule]]
+name = "PlagueIncEvolved.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PlanarConquest.x86"
+type = "Game"
+
+[[rule]]
+name = "PlanarConquest.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Torment"
+type = "Game"
+
+[[rule]]
+name = "PlanetCentauri"
+type = "Game"
+
+[[rule]]
+name = "PE_Launcher"
+type = "Game"
+
+[[rule]]
+name = "PlanS"
+type = "Game"
+
+[[rule]]
+name = "DontTouchAnything"
+type = "Game"
+
+[[rule]]
+name = "pluto.x86_64"
+type = "Game"
+
+[[rule]]
+name = "plutocracy"
+type = "Game"
+
+[[rule]]
+name = "PokerMaster"
+type = "Game"
+
+[[rule]]
+name = "PoliceStoriesRelease"
+type = "Game"
+
+[[rule]]
+name = "polybridge.x86"
+type = "Game"
+
+[[rule]]
+name = "polybridge.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Poly Bridge 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Poly Bridge 3.x86_64"
+type = "Game"
+
+[[rule]]
+name = "PonyIsland.x86"
+type = "Game"
+
+[[rule]]
+name = "POOLS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "POOP.x86_64"
+type = "Game"
+
+[[rule]]
+name = "postal1"
+type = "Game"
+
+[[rule]]
+name = "postal2-bin"
+type = "Game"
+
+[[rule]]
+name = "paradiselost-bin"
+type = "Game"
+
+[[rule]]
+name = "PostalREDUX-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Preserve.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Primordia"
+type = "Game"
+
+[[rule]]
+name = "PrinceOfSuburbiaRewrite"
+type = "Game"
+
+[[rule]]
+name = "PrisonArchitect"
+type = "Game"
+
+[[rule]]
+name = "Procelio.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Prodeus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ProjectGorgon"
+type = "Game"
+
+[[rule]]
+name = "Game.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ProjectHospital.x86_64"
+type = "Game"
+
+[[rule]]
+name = "projectMSDL"
+type = "Game"
+
+[[rule]]
+name = "n.e.k.o"
+type = "Game"
+
+[[rule]]
+name = "N.E.K.O.AppImage"
+type = "Game"
+
+[[rule]]
+name = "ProjectZomboid64"
+type = "Game"
+
+[[rule]]
+name = "pronoun_palace.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Proteus"
+type = "Game"
+
+[[rule]]
+name = "prowrestlingsim"
+type = "Game"
+
+[[rule]]
+name = "PsychEngine"
+type = "Game"
+
+[[rule]]
+name = "Psychonauts"
+type = "Game"
+
+[[rule]]
+name = "Psychonauts2-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Puck"
+type = "Game"
+
+[[rule]]
+name = "PULSAR_LostColony.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Punch Club.x86"
+type = "Game"
+
+[[rule]]
+name = "pyramidlauncher"
+type = "Game"
+
+[[rule]]
+name = "Pyre"
+type = "Game"

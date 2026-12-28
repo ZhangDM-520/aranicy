@@ -1,0 +1,13 @@
+/target
+collector/target
+**/*.rs.bk
+*.swp
+/.idea
+/.vscode
+# benchmark generator (built by `gcc -O2 -o tools/storm/storm …`, see BENCHMARKS)
+tools/storm/storm
+__pycache__/
+.pytest_cache/
+
+# crate-local test scratch (scratch_dir fallback when CARGO_TARGET_TMPDIR is unset)
+crates/*/target/

@@ -1,0 +1,7 @@
+[[rule]]
+name = "mpd"
+type = "Player-Audio"
+
+[[rule]]
+name = "mpd-mpris"
+type = "Service"

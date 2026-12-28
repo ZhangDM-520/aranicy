@@ -1,0 +1,9 @@
+[[rule]]
+name = "wg"
+type = "LowLatency_RT"
+ionice = 1
+
+[[rule]]
+name = "wg-quick"
+type = "LowLatency_RT"
+ionice = 1

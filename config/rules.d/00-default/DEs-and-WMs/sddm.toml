@@ -1,0 +1,7 @@
+[[rule]]
+name = "sddm"
+type = "Launcher"
+
+[[rule]]
+name = "sddm-helper"
+type = "Launcher"

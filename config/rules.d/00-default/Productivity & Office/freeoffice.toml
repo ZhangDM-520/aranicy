@@ -1,0 +1,11 @@
+[[rule]]
+name = "freeoffice-planmaker"
+type = "Doc-View"
+
+[[rule]]
+name = "freeoffice-presentations"
+type = "Doc-View"
+
+[[rule]]
+name = "freeoffice-textmaker"
+type = "Doc-View"

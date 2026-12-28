@@ -1,0 +1,11 @@
+[[rule]]
+name = "gamescope"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "gamescope-wl"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "gamescopereaper"
+type = "LowLatency_RT"

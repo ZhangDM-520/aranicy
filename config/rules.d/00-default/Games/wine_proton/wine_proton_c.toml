@@ -1,0 +1,3003 @@
+[[rule]]
+name = "cabal.exe"
+type = "Game"
+
+[[rule]]
+name = "Cabernet.exe"
+type = "Game"
+
+[[rule]]
+name = "CableGuardian.exe"
+type = "Game"
+
+[[rule]]
+name = "Cadria.exe"
+type = "Game"
+
+[[rule]]
+name = "c3.exe"
+type = "Game"
+
+[[rule]]
+name = "C4Exec.exe"
+type = "Game"
+
+[[rule]]
+name = "CaesarIV.exe"
+type = "Game"
+
+[[rule]]
+name = "CafeBusinessManager.exe"
+type = "Game"
+
+[[rule]]
+name = "Cafemart Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Cafe Owner Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "CafeStella.exe"
+type = "Game"
+
+[[rule]]
+name = "Cakey's Twisted Bakery.exe"
+type = "Game"
+
+[[rule]]
+name = "calamity.exe"
+type = "Game"
+
+[[rule]]
+name = "SARDRunner.exe"
+type = "Game"
+
+[[rule]]
+name = "CaliberStart.exe"
+type = "Game"
+
+[[rule]]
+name = "Caliber.exe"
+type = "Game"
+
+[[rule]]
+name = "Calico.exe"
+type = "Game"
+
+[[rule]]
+name = "California Escapades.exe"
+type = "Game"
+
+[[rule]]
+name = "Caliper_launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "CallOfCthulhu.exe"
+type = "Game"
+
+[[rule]]
+name = "CoCMainWin32.exe"
+type = "Game"
+
+[[rule]]
+name = "Cthulhu.exe"
+type = "Game"
+
+[[rule]]
+name = "cod.exe"
+type = "Game"
+
+[[rule]]
+name = "CoD2MP_s.exe"
+type = "Game"
+
+[[rule]]
+name = "CoD2SP_s.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDMP.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDSP.exe"
+type = "Game"
+
+[[rule]]
+name = "iw3sp.exe"
+type = "Game"
+
+[[rule]]
+name = "iw3mp.exe"
+type = "Game"
+
+[[rule]]
+name = "s1_sp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "s1_mp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "BlackOps.exe"
+type = "Game"
+
+[[rule]]
+name = "BlackOps4.exe"
+type = "Game"
+
+[[rule]]
+name = "cod24-cod.exe"
+type = "Game"
+
+[[rule]]
+name = "BlackOpsColdWar.exe"
+type = "Game"
+
+[[rule]]
+name = "t6sp.exe"
+type = "Game"
+
+[[rule]]
+name = "BlackOps3.exe"
+type = "Game"
+
+[[rule]]
+name = "GdtDBTrayLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Radiant_modtools.exe"
+type = "Game"
+
+[[rule]]
+name = "cod2map64.exe"
+type = "Game"
+
+[[rule]]
+name = "iw6sp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "iw6mp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "iw7_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "ModernWarfare.exe"
+type = "Game"
+
+[[rule]]
+name = "iw4sp.exe"
+type = "Game"
+
+[[rule]]
+name = "MW2CR.exe"
+type = "Game"
+
+[[rule]]
+name = "iw5mp.exe"
+type = "Game"
+
+[[rule]]
+name = "iw5mp_server.exe"
+type = "Service"
+
+[[rule]]
+name = "cod22-cod.exe"
+type = "Game"
+
+[[rule]]
+name = "cod23-cod.exe"
+type = "Game"
+
+[[rule]]
+name = "h1_sp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "h1_mp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDUOMP.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDUOSP.exe"
+type = "Game"
+
+[[rule]]
+name = "Vanguard.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDWaW.exe"
+type = "Game"
+
+[[rule]]
+name = "CoDWaWmp.exe"
+type = "Game"
+
+[[rule]]
+name = "s2_sp64_ship.exe"
+type = "Game"
+
+[[rule]]
+name = "CoJ.exe"
+type = "Game"
+
+[[rule]]
+name = "CoJ_DX10.exe"
+type = "Game"
+
+[[rule]]
+name = "chromEd.exe"
+type = "Game"
+
+[[rule]]
+name = "cojdx10_benchmark.exe"
+type = "Game"
+
+[[rule]]
+name = "CoJBiBGame_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "CoJGunslinger.exe"
+type = "Game"
+
+[[rule]]
+name = "COTEG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "COTEG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "COTS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BlueCode-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CotWTheAngler_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "CotWTheAngler_Steam_P.exe"
+type = "Game"
+
+[[rule]]
+name = "CotWTheAngler_Steam_R.exe"
+type = "Game"
+
+[[rule]]
+name = "Call of War.exe"
+type = "Game"
+
+[[rule]]
+name = "call_to_arms_pe.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "call_to_arms_pe-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Calyx.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Calyx-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CamperVanMakeItHome.exe"
+type = "Game"
+
+[[rule]]
+name = "Campfire_with_Cat.exe"
+type = "Game"
+
+[[rule]]
+name = "Campsite Hustle.exe"
+type = "Game"
+
+[[rule]]
+name = "CLCB.exe"
+type = "Game"
+
+[[rule]]
+name = "Candy Smash VR.exe"
+type = "Game"
+
+[[rule]]
+name = "Cannons-defenders.exe"
+type = "Game"
+
+[[rule]]
+name = "Cannons-Defenders.exe"
+type = "Game"
+
+[[rule]]
+name = "CanvasOfKings.exe"
+type = "Game"
+
+[[rule]]
+name = "CanyonCapers.exe"
+type = "Game"
+
+[[rule]]
+name = "CapcomArcade2ndStadium.exe"
+type = "Game"
+
+[[rule]]
+name = "CapcomArcadeStadium.exe"
+type = "Game"
+
+[[rule]]
+name = "CBEUB.exe"
+type = "Game"
+
+[[rule]]
+name = "CapcomFightingCollection.exe"
+type = "Game"
+
+[[rule]]
+name = "CapcomFightingCollection2.exe"
+type = "Game"
+
+[[rule]]
+name = "Capsized.exe"
+type = "Game"
+
+[[rule]]
+name = "CapsuleLover.exe"
+type = "Game"
+
+[[rule]]
+name = "Captain Hardcore.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FluidGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Captain of Industry.exe"
+type = "Game"
+
+[[rule]]
+name = "CAPTAIN TSUBASA RISE OF NEW CHAMPIONS.exe"
+type = "Game"
+
+[[rule]]
+name = "CaptainWayne.exe"
+type = "Game"
+
+[[rule]]
+name = "wad_runner.exe"
+type = "Game"
+
+[[rule]]
+name = "CapybaraStorySishyphus.exe"
+type = "Game"
+
+[[rule]]
+name = "Caravaneer2.exe"
+type = "Game"
+
+[[rule]]
+name = "CaravanSandWitch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CaravanSandWitch-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Carcassonne.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "card-board-town.exe"
+type = "Game"
+
+[[rule]]
+name = "CardCreator.exe"
+type = "Game"
+
+[[rule]]
+name = "CardCultivation.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Dealership Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "CarDealerSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CarDealerSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Card-en-Ciel.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Detailing Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "playway-launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "VG2.exe"
+type = "Game"
+
+[[rule]]
+name = "CardHunter.exe"
+type = "Game"
+
+[[rule]]
+name = "CardRogue.exe"
+type = "Game"
+
+[[rule]]
+name = "Card_shark.exe"
+type = "Game"
+
+[[rule]]
+name = "Peak.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Peak-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Card Survival - Fantasy Forest.exe"
+type = "Game"
+
+[[rule]]
+name = "Card Survival - Tropical Island.exe"
+type = "Game"
+
+[[rule]]
+name = "Car For Sale Simulator 2023.exe"
+type = "Game"
+
+[[rule]]
+name = "CargoHunters.exe"
+type = "Game"
+
+[[rule]]
+name = "Carmageddon_Max_Damage.exe"
+type = "Game"
+
+[[rule]]
+name = "Carma-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Carma.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CarManufacture.exe"
+type = "Game"
+
+[[rule]]
+name = "cms.exe"
+type = "Game"
+
+[[rule]]
+name = "cms2015.exe"
+type = "Game"
+
+[[rule]]
+name = "cms2018.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Mechanic Simulator 2021.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Mechanic Simulator 2021 Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Car Mechanic Simulator 2026 Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Carnal_Instinct.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Carnal_Instinct_UE5-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CarnivalVR.exe"
+type = "Game"
+
+[[rule]]
+name = "carrier_command_vr.exe"
+type = "Game"
+
+[[rule]]
+name = "carrier_command.exe"
+type = "Game"
+
+[[rule]]
+name = "carrier.exe"
+type = "Game"
+
+[[rule]]
+name = "CD.exe"
+type = "Game"
+
+[[rule]]
+name = "Carrion.exe"
+type = "Game"
+
+[[rule]]
+name = "GlassCarriers.exe"
+type = "Game"
+
+[[rule]]
+name = "Carry The Pack Rack Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "CarServiceTogether.exe"
+type = "Game"
+
+[[rule]]
+name = "CartelTycoon.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CartelTycoon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Cartel Tycoon Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Carto.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift Racing Online.exe"
+type = "Game"
+
+[[rule]]
+name = "CarX Drift Racing Online 2.exe"
+type = "Game"
+
+[[rule]]
+name = "CarX Street Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CarX Street.exe"
+type = "Game"
+
+[[rule]]
+name = "Case2.exe"
+type = "Game"
+
+[[rule]]
+name = "case32.exe"
+type = "Game"
+
+[[rule]]
+name = "case64.exe"
+type = "Game"
+
+[[rule]]
+name = "CaseCracker.exe"
+type = "Game"
+
+[[rule]]
+name = "CaseCracker2.exe"
+type = "Game"
+
+[[rule]]
+name = "CaseCracker3.exe"
+type = "Game"
+
+[[rule]]
+name = "CashCleanerSim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CashCleanerSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CassetteBeasts.exe"
+type = "Game"
+
+[[rule]]
+name = "Caster.exe"
+type = "Game"
+
+[[rule]]
+name = "Castleborne Survivors Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "CastleClicker.exe"
+type = "Game"
+
+[[rule]]
+name = "CastleCraft.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CastleCraft-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "castle.exe"
+type = "Game"
+
+[[rule]]
+name = "castle idler.exe"
+type = "Game"
+
+[[rule]]
+name = "CastleInTheDarkness.exe"
+type = "Game"
+
+[[rule]]
+name = "CastleMinerZ.exe"
+type = "Game"
+
+[[rule]]
+name = "COI.exe"
+type = "Game"
+
+[[rule]]
+name = "CastleStorm.exe"
+type = "Game"
+
+[[rule]]
+name = "Castle Story.exe"
+type = "Game"
+
+[[rule]]
+name = "castlestory-launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CastlevaniaAnniversaryCollection.exe"
+type = "Game"
+
+[[rule]]
+name = "CLOS2.exe"
+type = "Game"
+
+[[rule]]
+name = "CMOF.exe"
+type = "Game"
+
+[[rule]]
+name = "CastlevaniaLoSUE.exe"
+type = "Game"
+
+[[rule]]
+name = "castnchill.exe"
+type = "Game"
+
+[[rule]]
+name = "CasualtiesUnknown.exe"
+type = "Game"
+
+[[rule]]
+name = "CAT.exe"
+type = "Game"
+
+[[rule]]
+name = "Cataclismo.exe"
+type = "Game"
+
+[[rule]]
+name = "cataclysm-tiles.exe"
+type = "Game"
+
+[[rule]]
+name = "CatanUniverse.exe"
+type = "Game"
+
+[[rule]]
+name = "CatBait.exe"
+type = "Game"
+
+[[rule]]
+name = "CatBait_x32.exe"
+type = "Game"
+
+[[rule]]
+name = "catcafe.exe"
+type = "Game"
+
+[[rule]]
+name = "CatChess.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CatChess-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CatchMe.exe"
+type = "Game"
+
+[[rule]]
+name = "catfarmpals.exe"
+type = "Game"
+
+[[rule]]
+name = "CatGodRanch.exe"
+type = "Game"
+
+[[rule]]
+name = "Cat Goes Fishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Catherine.exe"
+type = "Game"
+
+[[rule]]
+name = "CATO.exe"
+type = "Game"
+
+[[rule]]
+name = "Cat Quest.exe"
+type = "Game"
+
+[[rule]]
+name = "Cat Quest II.exe"
+type = "Game"
+
+[[rule]]
+name = "Cat Quest III.exe"
+type = "Game"
+
+[[rule]]
+name = "Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "Cats And Cups.exe"
+type = "Game"
+
+[[rule]]
+name = "Cats Organized Neatly.exe"
+type = "Game"
+
+[[rule]]
+name = "Cats-Shaped.exe"
+type = "Game"
+
+[[rule]]
+name = "Cattails - Wildwood Story.exe"
+type = "Game"
+
+[[rule]]
+name = "Cattle Country.exe"
+type = "Game"
+
+[[rule]]
+name = "CatTuber.exe"
+type = "Game"
+
+[[rule]]
+name = "Catwifhat.exe"
+type = "Game"
+
+[[rule]]
+name = "Cauldron.exe"
+type = "Game"
+
+[[rule]]
+name = "Cave Crawlers.exe"
+type = "Game"
+
+[[rule]]
+name = "Caveman World.exe"
+type = "Game"
+
+[[rule]]
+name = "CoQ.exe"
+type = "Game"
+
+[[rule]]
+name = "CaveStory+.exe"
+type = "Game"
+
+[[rule]]
+name = "CelebrityKombat.exe"
+type = "Game"
+
+[[rule]]
+name = "Celeste.exe"
+type = "Game"
+
+[[rule]]
+name = "China_Builder_06.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "China_Builder_06-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CellToSingularity.exe"
+type = "Game"
+
+[[rule]]
+name = "CenterStationV1.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CenterStationV1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Century-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CepheusProtocol.exe"
+type = "Game"
+
+[[rule]]
+name = "Chained Echoes.exe"
+type = "Game"
+
+[[rule]]
+name = "Chained in the Backrooms.exe"
+type = "Game"
+
+[[rule]]
+name = "ChainedTogether.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChainedTogether-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ChainedVehiclesSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChainedVehiclesSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CM2008.exe"
+type = "Game"
+
+[[rule]]
+name = "CMLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "rolaunchersteam.exe"
+type = "Game"
+
+[[rule]]
+name = "ROLauncherSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Champions Online.exe"
+type = "Game"
+
+[[rule]]
+name = "CHANGE.exe"
+type = "Game"
+
+[[rule]]
+name = "Chants Of Sennaar.exe"
+type = "Game"
+
+[[rule]]
+name = "Game_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Deponia2.exe"
+type = "Game"
+
+[[rule]]
+name = "CharlieMurder.exe"
+type = "Game"
+
+[[rule]]
+name = "Chaser.exe"
+type = "Game"
+
+[[rule]]
+name = "CS.exe"
+type = "Game"
+
+[[rule]]
+name = "ChasingTails.exe"
+type = "Game"
+
+[[rule]]
+name = "Chasm.exe"
+type = "Game"
+
+[[rule]]
+name = "Fuszerka.exe"
+type = "Game"
+
+[[rule]]
+name = "Auto_Fuszerka_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "CarRepair_Welcome.exe"
+type = "Game"
+
+[[rule]]
+name = "CheeseRolling.exe"
+type = "Game"
+
+[[rule]]
+name = "Chef Knight.exe"
+type = "Game"
+
+[[rule]]
+name = "Chef Life  A Restaurant Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Chef RPG.exe"
+type = "Game"
+
+[[rule]]
+name = "Chernobylite2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Chernobylite2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ChernobylGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChernobylGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CBase16.exe"
+type = "Game"
+
+[[rule]]
+name = "CEO.exe"
+type = "Game"
+
+[[rule]]
+name = "Chess for idiots.exe"
+type = "Game"
+
+[[rule]]
+name = "Chess2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Chess2-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Chess2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Chest Buster.exe"
+type = "Game"
+
+[[rule]]
+name = "ChickenClicker.exe"
+type = "Game"
+
+[[rule]]
+name = "CIU.exe"
+type = "Game"
+
+[[rule]]
+name = "Chicory.exe"
+type = "Game"
+
+[[rule]]
+name = "ChildofLight.exe"
+type = "Game"
+
+[[rule]]
+name = "CDE.exe"
+type = "Game"
+
+[[rule]]
+name = "ChildrenOfMorta.exe"
+type = "Game"
+
+[[rule]]
+name = "ChildrenOfSilentown.exe"
+type = "Game"
+
+[[rule]]
+name = "Chill Corner.exe"
+type = "Game"
+
+[[rule]]
+name = "ChilloutVR.exe"
+type = "Game"
+
+[[rule]]
+name = "ChillPulse.exe"
+type = "Game"
+
+[[rule]]
+name = "Chillquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "Chill With You.exe"
+type = "Game"
+
+[[rule]]
+name = "ChineseFrontiers.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChineseFrontiers-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "MMOSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "NewPAL_Release.exe"
+type = "Game"
+
+[[rule]]
+name = "chip.win32.exe"
+type = "Game"
+
+[[rule]]
+name = "Chips1.exe"
+type = "Game"
+
+[[rule]]
+name = "chips1.exe"
+type = "Game"
+
+[[rule]]
+name = "Chivalry2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CDW.exe"
+type = "Game"
+
+[[rule]]
+name = "CMW.exe"
+type = "Game"
+
+[[rule]]
+name = "Chivalry_Quest_Sword_and_Flame_CE.exe"
+type = "Game"
+
+[[rule]]
+name = "The Choice of Life - Middle Ages.exe"
+type = "Game"
+
+[[rule]]
+name = "chonkers.exe"
+type = "Game"
+
+[[rule]]
+name = "Obscure-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Chop Chains.exe"
+type = "Game"
+
+[[rule]]
+name = "ChopChopIncDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "Chorus-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Chorus.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChristianMother.exe"
+type = "Game"
+
+[[rule]]
+name = "ChromaGun2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChromaGun2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "chromasquad.exe"
+type = "Game"
+
+[[rule]]
+name = "Chronicon.exe"
+type = "Game"
+
+[[rule]]
+name = "ChronoArk.exe"
+type = "Game"
+
+[[rule]]
+name = "ChronoCCG.exe"
+type = "Game"
+
+[[rule]]
+name = "CHRONOCROSS_LAUNCHER.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CHRONOCROSS.exe"
+type = "Game"
+
+[[rule]]
+name = "RADICALDREAMERS.exe"
+type = "Game"
+
+[[rule]]
+name = "Chrono Trigger.exe"
+type = "Game"
+
+[[rule]]
+name = "Chuchel.exe"
+type = "Game"
+
+[[rule]]
+name = "ChushpanSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ChushpanSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Chuzzle.exe"
+type = "Game"
+
+[[rule]]
+name = "Cinderia.exe"
+type = "Game"
+
+[[rule]]
+name = "Cinema Simulator 2025.exe"
+type = "Game"
+
+[[rule]]
+name = "Cineris Somnia.exe"
+type = "Game"
+
+[[rule]]
+name = "CiniCross.exe"
+type = "Game"
+
+[[rule]]
+name = "Circle Empires.exe"
+type = "Game"
+
+[[rule]]
+name = "Circle Empires 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Circle Empires Rivals.exe"
+type = "Game"
+
+[[rule]]
+name = "Circuits.exe"
+type = "Game"
+
+[[rule]]
+name = "circuit-superstars.exe"
+type = "Game"
+
+[[rule]]
+name = "Citadelum.exe"
+type = "Game"
+
+[[rule]]
+name = "Citalis.exe"
+type = "Game"
+
+[[rule]]
+name = "Cities In Motion.exe"
+type = "Game"
+
+[[rule]]
+name = "CIM2.exe"
+type = "Game"
+
+[[rule]]
+name = "Cities.exe"
+type = "Game"
+
+[[rule]]
+name = "Cities2.exe"
+type = "Game"
+
+[[rule]]
+name = "CitiesXL_2011.exe"
+type = "Game"
+
+[[rule]]
+name = "CitiesXL_Platinum.exe"
+type = "Game"
+
+[[rule]]
+name = "CitiesXXL.exe"
+type = "Game"
+
+[[rule]]
+name = "Citizen Sleeper.exe"
+type = "Game"
+
+[[rule]]
+name = "Citizen Sleeper 2.exe"
+type = "Game"
+
+[[rule]]
+name = "CBM.exe"
+type = "Game"
+
+[[rule]]
+name = "Starter.exe"
+type = "Game"
+
+[[rule]]
+name = "CityCarDriving2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CityCarDriving2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CityDriver.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CityDriver-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CityGameStudio64.exe"
+type = "Game"
+
+[[rule]]
+name = "CityGameStudio32.exe"
+type = "Game"
+
+[[rule]]
+name = "cld.exe"
+type = "Game"
+
+[[rule]]
+name = "CityLightsandLoveBites.exe"
+type = "Game"
+
+[[rule]]
+name = "CityLightsandLoveBitesSeason1.exe"
+type = "Game"
+
+[[rule]]
+name = "BrokenDreamers.exe"
+type = "Game"
+
+[[rule]]
+name = "CoG.exe"
+type = "Game"
+
+[[rule]]
+name = "CitySiegeFactionIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "Citystate II.exe"
+type = "Game"
+
+[[rule]]
+name = "City Tales.exe"
+type = "Game"
+
+[[rule]]
+name = "TramSimNext.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TramSimNext-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CityTransportSim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CityTransportSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CivCity Rome.exe"
+type = "Game"
+
+[[rule]]
+name = "cividle.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ4BeyondSword.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ4BeyondSword_PitBoss.exe"
+type = "Game"
+
+[[rule]]
+name = "CLADUN_X3.exe"
+type = "Game"
+
+[[rule]]
+name = "Expedition33_Steam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SandFall-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Clanfolk.exe"
+type = "Game"
+
+[[rule]]
+name = "Clank.exe"
+type = "Game"
+
+[[rule]]
+name = "Clash.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clash-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Classic Marathon Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Classic Marathon Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "ClassiCube.exe"
+type = "Game"
+
+[[rule]]
+name = "ClassifiedFrance44.exe"
+type = "Game"
+
+[[rule]]
+name = "Class_Of_09.exe"
+type = "Game"
+
+[[rule]]
+name = "Class_Of_09-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Class of '09 Puzzle Showdown.exe"
+type = "Game"
+
+[[rule]]
+name = "C09FS.exe"
+type = "Game"
+
+[[rule]]
+name = "C09RU.exe"
+type = "Game"
+
+[[rule]]
+name = "Cleaning Up.exe"
+type = "Game"
+
+[[rule]]
+name = "Clean Up Earth.exe"
+type = "Game"
+
+[[rule]]
+name = "ClearedHot.exe"
+type = "Game"
+
+[[rule]]
+name = "ClearMem.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Click & Cum 💘💦.exe"
+type = "Game"
+
+[[rule]]
+name = "Clicker Clicker Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Clicker Heroes.exe"
+type = "Game"
+
+[[rule]]
+name = "ClickerHeroes2.exe"
+type = "Game"
+
+[[rule]]
+name = "Clicker Kids.exe"
+type = "Game"
+
+[[rule]]
+name = "ClickMage.exe"
+type = "Game"
+
+[[rule]]
+name = "Clickold.exe"
+type = "Game"
+
+[[rule]]
+name = "mmf2u.exe"
+type = "Game"
+
+[[rule]]
+name = "clickthechick.exe"
+type = "Game"
+
+[[rule]]
+name = "PaperclipFactory.exe"
+type = "Game"
+
+[[rule]]
+name = "click to ten.exe"
+type = "Game"
+
+[[rule]]
+name = "Cliff Empire.exe"
+type = "Game"
+
+[[rule]]
+name = "Climber Animals Together.exe"
+type = "Game"
+
+[[rule]]
+name = "ClimbTheBackrooms.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ClimbTheBackrooms-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ClockTower.exe"
+type = "Game"
+
+[[rule]]
+name = "Ambrosia.exe"
+type = "Game"
+
+[[rule]]
+name = "AmbrosiaD.exe"
+type = "Game"
+
+[[rule]]
+name = "ClockworkTales_OfGlassAndInk.exe"
+type = "Game"
+
+[[rule]]
+name = "Clone Drone in the Danger Zone.exe"
+type = "Game"
+
+[[rule]]
+name = "LAUNCHER.exe"
+type = "Game"
+
+[[rule]]
+name = "Clothing.exe"
+type = "Game"
+
+[[rule]]
+name = "Clothing Store Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Cloud Gardens.exe"
+type = "Game"
+
+[[rule]]
+name = "CloudheimSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CloudheimSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CloudheimSteamDemo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CloudheimSteamDemo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Cloud Meadow.exe"
+type = "Game"
+
+[[rule]]
+name = "Cloudpunk - City of Ghosts.exe"
+type = "Game"
+
+[[rule]]
+name = "Cloudpunk.exe"
+type = "Game"
+
+[[rule]]
+name = "Cluckmech Oasis.exe"
+type = "Game"
+
+[[rule]]
+name = "ClueCluedo.exe"
+type = "Game"
+
+[[rule]]
+name = "Cluedo.exe"
+type = "Game"
+
+[[rule]]
+name = "Clustertruck.exe"
+type = "Game"
+
+[[rule]]
+name = "CM_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Coal LLC.exe"
+type = "Game"
+
+[[rule]]
+name = "CobaltCore.exe"
+type = "Game"
+
+[[rule]]
+name = "Cock.exe"
+type = "Game"
+
+[[rule]]
+name = "CoconutSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CoconutSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CoconutSimulator2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CoconutSimulator2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "universe.exe"
+type = "Game"
+
+[[rule]]
+name = "cure.exe"
+type = "Game"
+
+[[rule]]
+name = "CodenameEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "cg.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Rapid.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_Rapid-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CodeVein.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CodeVein-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CodeVein2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CodeVein2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Coffee Caravan.exe"
+type = "Game"
+
+[[rule]]
+name = "CoffeeTalk.exe"
+type = "Game"
+
+[[rule]]
+name = "CTHB.exe"
+type = "Game"
+
+[[rule]]
+name = "CTT.exe"
+type = "Game"
+
+[[rule]]
+name = "COGMIND.exe"
+type = "Game"
+
+[[rule]]
+name = "Coin.exe"
+type = "Game"
+
+[[rule]]
+name = "Coin Flipper.exe"
+type = "Game"
+
+[[rule]]
+name = "CoinForge.exe"
+type = "Game"
+
+[[rule]]
+name = "Coin Pusher Casino.exe"
+type = "Game"
+
+[[rule]]
+name = "CoinPusherWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "Coins.exe"
+type = "Game"
+
+[[rule]]
+name = "Coin Tavern.exe"
+type = "Game"
+
+[[rule]]
+name = "coldfear_retail.exe"
+type = "Game"
+
+[[rule]]
+name = "ColdWaters.exe"
+type = "Game"
+
+[[rule]]
+name = "CMR.exe"
+type = "Game"
+
+[[rule]]
+name = "Collectibles.exe"
+type = "Game"
+
+[[rule]]
+name = "CollectorsCove.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CollectorsCove-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CollegeBound.exe"
+type = "Game"
+
+[[rule]]
+name = "CollegeKings2.exe"
+type = "Game"
+
+[[rule]]
+name = "CollegeKings.exe"
+type = "Game"
+
+[[rule]]
+name = "Colony 37.exe"
+type = "Game"
+
+[[rule]]
+name = "ColonyShipGame.exe"
+type = "Game"
+
+[[rule]]
+name = "colonyclient.exe"
+type = "Game"
+
+[[rule]]
+name = "ColoringPixels.exe"
+type = "Game"
+
+[[rule]]
+name = "ColoringVoxels.exe"
+type = "Game"
+
+[[rule]]
+name = "ColtCanyon.exe"
+type = "Game"
+
+[[rule]]
+name = "Engine_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "VLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "CombatArms.exe"
+type = "Game"
+
+[[rule]]
+name = "CombatArmsLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Engine_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "Engine2.exe"
+type = "Game"
+
+[[rule]]
+name = "CombatMaster.exe"
+type = "Game"
+
+[[rule]]
+name = "CM Normandy.exe"
+type = "Game"
+
+[[rule]]
+name = "CM Black Sea.exe"
+type = "Game"
+
+[[rule]]
+name = "CM Shock Force 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Comedy Night.exe"
+type = "Game"
+
+[[rule]]
+name = "ComeHome.exe"
+type = "Game"
+
+[[rule]]
+name = "ComeHome-32.exe"
+type = "Game"
+
+[[rule]]
+name = "CNC3EP1.exe"
+type = "Game"
+
+[[rule]]
+name = "CNC3.exe"
+type = "Game"
+
+[[rule]]
+name = "CNC4.exe"
+type = "Game"
+
+[[rule]]
+name = "RA2MD.exe"
+type = "Game"
+
+[[rule]]
+name = "Ra2.exe"
+type = "Game"
+
+[[rule]]
+name = "FinalAlert2YR.exe"
+type = "Game"
+
+[[rule]]
+name = "gamemd.exe"
+type = "Game"
+
+[[rule]]
+name = "RA3.exe"
+type = "Game"
+
+[[rule]]
+name = "Red Alert 3_code.exe"
+type = "Game"
+
+[[rule]]
+name = "RA3EP1.exe"
+type = "Game"
+
+[[rule]]
+name = "RASETUP.EXE"
+type = "Game"
+
+[[rule]]
+name = "RA95.EXE"
+type = "Game"
+
+[[rule]]
+name = "EDWIN.EXE"
+type = "Game"
+
+[[rule]]
+name = "RUNGAME.EXE"
+type = "Game"
+
+[[rule]]
+name = "ClientG.exe"
+type = "Game"
+
+[[rule]]
+name = "Renegade.exe"
+type = "Game"
+
+[[rule]]
+name = "SUN.EXE"
+type = "Game"
+
+[[rule]]
+name = "FinalSun.exe"
+type = "Game"
+
+[[rule]]
+name = "TiberiumAlliances.exe"
+type = "Game"
+
+[[rule]]
+name = "KEEN1.EXE"
+type = "Game"
+
+[[rule]]
+name = "KEEN2.EXE"
+type = "Game"
+
+[[rule]]
+name = "KEEN3.EXE"
+type = "Game"
+
+[[rule]]
+name = "Keen4e.exe"
+type = "Game"
+
+[[rule]]
+name = "Keen5e.exe"
+type = "Game"
+
+[[rule]]
+name = "CommanderGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Commandos HD.exe"
+type = "Game"
+
+[[rule]]
+name = "comm2.exe"
+type = "Game"
+
+[[rule]]
+name = "commandos3.exe"
+type = "Game"
+
+[[rule]]
+name = "Comandos.exe"
+type = "Game"
+
+[[rule]]
+name = "coman_mp.exe"
+type = "Game"
+
+[[rule]]
+name = "Commandos.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Commandos-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Community Button.exe"
+type = "Game"
+
+[[rule]]
+name = "RelicCoH2.exe"
+type = "Game"
+
+[[rule]]
+name = "RelicCoH3.exe"
+type = "Game"
+
+[[rule]]
+name = "Blitzkrieg Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "CoHEF.exe"
+type = "Game"
+
+[[rule]]
+name = "EFDaemon.exe"
+type = "Game"
+
+[[rule]]
+name = "compound.exe"
+type = "Game"
+
+[[rule]]
+name = "COMPOUND.exe"
+type = "Game"
+
+[[rule]]
+name = "ConanSandboxServer.exe"
+type = "Service"
+
+[[rule]]
+name = "ConanSandboxServer-Win64-Shipping.exe"
+type = "Service"
+
+[[rule]]
+name = "ConanSandbox-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ConanSandbox.exe"
+type = "Game"
+
+[[rule]]
+name = "Concubine.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Concubine-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Condemned.exe"
+type = "Game"
+
+[[rule]]
+name = "CONERU -DIMENSION GIRL-.exe"
+type = "Game"
+
+[[rule]]
+name = "DesertStorm.exe"
+type = "Game"
+
+[[rule]]
+name = "Conflict of Nations.exe"
+type = "Game"
+
+[[rule]]
+name = "GameGuard.exe"
+type = "Game"
+
+[[rule]]
+name = "Conquest Dark.exe"
+type = "Game"
+
+[[rule]]
+name = "CoE5.exe"
+type = "Game"
+
+[[rule]]
+name = "Conquest of Empires 2.exe"
+type = "Game"
+
+[[rule]]
+name = "CONSCRIPT.exe"
+type = "Game"
+
+[[rule]]
+name = "Console Shop Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "consortium.exe"
+type = "Game"
+
+[[rule]]
+name = "CONSTANCE.exe"
+type = "Game"
+
+[[rule]]
+name = "ConSim.exe"
+type = "Game"
+
+[[rule]]
+name = "ConSim2015.exe"
+type = "Game"
+
+[[rule]]
+name = "contagion.exe"
+type = "Game"
+
+[[rule]]
+name = "Content Warning.exe"
+type = "Game"
+
+[[rule]]
+name = "C9.exe"
+type = "Game"
+
+[[rule]]
+name = "Contractors.exe"
+type = "Game"
+
+[[rule]]
+name = "ContractorsShowdown.exe"
+type = "Game"
+
+[[rule]]
+name = "ContractVille.exe"
+type = "Game"
+
+[[rule]]
+name = "ContraOG.exe"
+type = "Game"
+
+[[rule]]
+name = "ContraptionMaker.exe"
+type = "Game"
+
+[[rule]]
+name = "ContrastGame.exe"
+type = "Game"
+
+[[rule]]
+name = "ControlCraft2.exe"
+type = "Game"
+
+[[rule]]
+name = "ControlCraft3.exe"
+type = "Game"
+
+[[rule]]
+name = "HOPECORE.exe"
+type = "Game"
+
+[[rule]]
+name = "ControllerCompanion.exe"
+type = "Game"
+
+[[rule]]
+name = "Control.exe"
+type = "Game"
+
+[[rule]]
+name = "Control_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "Control_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "CONVRGENCE.exe"
+type = "Game"
+
+[[rule]]
+name = "Cookard.exe"
+type = "Game"
+
+[[rule]]
+name = "Cookie Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "cc.exe"
+type = "Game"
+
+[[rule]]
+name = "cl.exe"
+type = "Game"
+
+[[rule]]
+name = "CookingSim.exe"
+type = "Game"
+
+[[rule]]
+name = "烹饪模拟器.exe"
+type = "Game"
+
+[[rule]]
+name = "Cooking Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "CookingSimulatorVR.exe"
+type = "Game"
+
+[[rule]]
+name = "CSDSteamBuild.exe"
+type = "Game"
+
+[[rule]]
+name = "CSD2.exe"
+type = "Game"
+
+[[rule]]
+name = "CSD3.exe"
+type = "Game"
+
+[[rule]]
+name = "CoopRooms.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CoopRooms-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Marcas.exe"
+type = "Game"
+
+[[rule]]
+name = "Copycat.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectCoral-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectCoral.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CoreKeeper.exe"
+type = "Game"
+
+[[rule]]
+name = "Core Keeper Patcher.exe"
+type = "Service"
+
+[[rule]]
+name = "CoreKeeperServer.exe"
+type = "Service"
+
+[[rule]]
+name = "CWLH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CWLH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Street Food Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Cornerpond.exe"
+type = "Game"
+
+[[rule]]
+name = "coromon.exe"
+type = "Game"
+
+[[rule]]
+name = "CorpseParty.exe"
+type = "Game"
+
+[[rule]]
+name = "CoC II.exe"
+type = "Game"
+
+[[rule]]
+name = "CorruptionTown.exe"
+type = "Game"
+
+[[rule]]
+name = "CorsairCoveDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "Cortex Command.exe"
+type = "Game"
+
+[[rule]]
+name = "CosmicBreak.exe"
+type = "Game"
+
+[[rule]]
+name = "Cosmoteer.exe"
+type = "Game"
+
+[[rule]]
+name = "cossacks.exe"
+type = "Game"
+
+[[rule]]
+name = "HView.exe"
+type = "Game"
+
+[[rule]]
+name = "ScenarioEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "csbtw.exe"
+type = "Game"
+
+[[rule]]
+name = "cshlp.exe"
+type = "Game"
+
+[[rule]]
+name = "Cq.exe"
+type = "Game"
+
+[[rule]]
+name = "CounterSide.exe"
+type = "Game"
+
+[[rule]]
+name = "csgo.exe"
+type = "Game"
+
+[[rule]]
+name = "csgo_legacy_app.exe"
+type = "Game"
+
+[[rule]]
+name = "csgocfg.exe"
+type = "Game"
+
+[[rule]]
+name = "cstrike-online.exe"
+type = "Game"
+
+[[rule]]
+name = "cstrike.exe"
+type = "Game"
+
+[[rule]]
+name = "cstrike_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "CountyOfFortune.exe"
+type = "Game"
+
+[[rule]]
+name = "CowBoyBeta.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CowBoyBeta-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyCaravan.exe"
+type = "Game"
+
+[[rule]]
+name = "Cozy Cleaner.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyGameRestoration.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyGrove.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyGrove_CampSpirit.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "CozyMining.exe"
+type = "Game"
+
+[[rule]]
+name = "cpucores.exe"
+type = "Game"
+
+[[rule]]
+name = "CrabChampions.exe"
+type = "Game"
+
+[[rule]]
+name = "CrabDub.exe"
+type = "Game"
+
+[[rule]]
+name = "Crab Game.exe"
+type = "Game"
+
+[[rule]]
+name = "CRACKED.exe"
+type = "Game"
+
+[[rule]]
+name = "CraftCraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Crafting Idle Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Craftopia.exe"
+type = "Game"
+
+[[rule]]
+name = "CraftWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "CraftySurvivors.exe"
+type = "Game"
+
+[[rule]]
+name = "Cralon.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Cralon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Cranked.exe"
+type = "Game"
+
+[[rule]]
+name = "CrashBandicoot4.exe"
+type = "Game"
+
+[[rule]]
+name = "CrashBandicootNSaneTrilogy.exe"
+type = "Game"
+
+[[rule]]
+name = "Crashlands.exe"
+type = "Game"
+
+[[rule]]
+name = "Crashlands2.exe"
+type = "Game"
+
+[[rule]]
+name = "CrashoutCrew.exe"
+type = "Game"
+
+[[rule]]
+name = "Crashphalt.exe"
+type = "Game"
+
+[[rule]]
+name = "BurningWheels.exe"
+type = "Game"
+
+[[rule]]
+name = "Crawl.exe"
+type = "Game"
+
+[[rule]]
+name = "Crazy Corn.exe"
+type = "Game"
+
+[[rule]]
+name = "CRAZY FLASHER SERIES 2021.exe"
+type = "Game"
+
+[[rule]]
+name = "cm3.exe"
+type = "Game"
+
+[[rule]]
+name = "lycq_eng.exe"
+type = "Game"
+
+[[rule]]
+name = "Crazy Sapper 3D.exe"
+type = "Game"
+
+[[rule]]
+name = "AppLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "crea.exe"
+type = "Game"
+
+[[rule]]
+name = "Creaks.exe"
+type = "Game"
+
+[[rule]]
+name = "Creativerse.exe"
+type = "Game"
+
+[[rule]]
+name = "Creature Kitchen.exe"
+type = "Game"
+
+[[rule]]
+name = "CreaturesOfAva.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CreaturesOfAva-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CreeperWorld2.exe"
+type = "Game"
+
+[[rule]]
+name = "CW3.exe"
+type = "Game"
+
+[[rule]]
+name = "CW4.exe"
+type = "Game"
+
+[[rule]]
+name = "CreeperWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "IXE.exe"
+type = "Game"
+
+[[rule]]
+name = "CreepyTale.exe"
+type = "Game"
+
+[[rule]]
+name = "CreepyTale2.exe"
+type = "Game"
+
+[[rule]]
+name = "CreepyTale5.exe"
+type = "Game"
+
+[[rule]]
+name = "ashes.exe"
+type = "Game"
+
+[[rule]]
+name = "cricket22.exe"
+type = "Game"
+
+[[rule]]
+name = "cricket24.exe"
+type = "Game"
+
+[[rule]]
+name = "cricket26.exe"
+type = "Game"
+
+[[rule]]
+name = "CrimeBoss.exe"
+type = "Game"
+
+[[rule]]
+name = "Crime Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Crime Simulator Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Crime Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "Crimson Capes.exe"
+type = "Game"
+
+[[rule]]
+name = "CrimsonDesert.exe"
+type = "Game"
+
+[[rule]]
+name = "Crimsonland-D3D11.exe"
+type = "Game"
+
+[[rule]]
+name = "Crimsonland.exe"
+type = "Game"
+
+[[rule]]
+name = "old-crimsonland.exe"
+type = "Game"
+
+[[rule]]
+name = "CrimzonClover_WI.exe"
+type = "Game"
+
+[[rule]]
+name = "CCFF7R.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CCFF7R-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CrisisintheKremlin.exe"
+type = "Game"
+
+[[rule]]
+name = "CrisisInTheKremlin2.exe"
+type = "Game"
+
+[[rule]]
+name = "CrisolTheaterOfIdols.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CRToiPrototype-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Critter Cove.exe"
+type = "Game"
+
+[[rule]]
+name = "crocotile3d.exe"
+type = "Game"
+
+[[rule]]
+name = "Cronos-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Cropdeck.exe"
+type = "Game"
+
+[[rule]]
+name = "Cross Blitz.exe"
+type = "Game"
+
+[[rule]]
+name = "CrossCode.exe"
+type = "Game"
+
+[[rule]]
+name = "Crosshair.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CrosshairX.exe"
+type = "Game"
+
+[[rule]]
+name = "CrosshairZero.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Crossout_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "Crossout-D3D12.exe"
+type = "Game"
+
+[[rule]]
+name = "Crowalt Traces of the Lost Colony.exe"
+type = "Game"
+
+[[rule]]
+name = "Crow Country.exe"
+type = "Game"
+
+[[rule]]
+name = "CrownAndAdventure.exe"
+type = "Game"
+
+[[rule]]
+name = "Crownhold_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Crown Of Greed.exe"
+type = "Game"
+
+[[rule]]
+name = "CrownTrick.exe"
+type = "Game"
+
+[[rule]]
+name = "CrownWars.exe"
+type = "Game"
+
+[[rule]]
+name = "cuisine_royale_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "Cruel.exe"
+type = "Game"
+
+[[rule]]
+name = "crueltysquad.exe"
+type = "Game"
+
+[[rule]]
+name = "crueltysquad32.exe"
+type = "Game"
+
+[[rule]]
+name = "CRUMB.exe"
+type = "Game"
+
+[[rule]]
+name = "Crusaders.exe"
+type = "Game"
+
+[[rule]]
+name = "ck2.exe"
+type = "Game"
+
+[[rule]]
+name = "ck3.exe"
+type = "Game"
+
+[[rule]]
+name = "Crusaders of the Lost Idols.exe"
+type = "Game"
+
+[[rule]]
+name = "CrusadersSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "CQ Hero Town.exe"
+type = "Game"
+
+[[rule]]
+name = "CQ MINI.exe"
+type = "Game"
+
+[[rule]]
+name = "CrushCrush.exe"
+type = "Game"
+
+[[rule]]
+name = "CrushedInTime.exe"
+type = "Game"
+
+[[rule]]
+name = "Cryo.exe"
+type = "Game"
+
+[[rule]]
+name = "CryoFall_Client.exe"
+type = "Game"
+
+[[rule]]
+name = "CryoFall Client.exe"
+type = "Game"
+
+[[rule]]
+name = "CoFLaunchApp.exe"
+type = "Game"
+
+[[rule]]
+name = "CryptCustodian.exe"
+type = "Game"
+
+[[rule]]
+name = "CryptMaster.exe"
+type = "Game"
+
+[[rule]]
+name = "NecroDancer.exe"
+type = "Game"
+
+[[rule]]
+name = "CryptoScoofTycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "Crysis2.exe"
+type = "Game"
+
+[[rule]]
+name = "Crysis2Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Crysis3Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "CrysisRemastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Crystalfall.exe"
+type = "Game"
+
+[[rule]]
+name = "GSDKCnDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "Seria.exe"
+type = "Game"
+
+[[rule]]
+name = "Crystal Project.exe"
+type = "Game"
+
+[[rule]]
+name = "Crystals of Time.exe"
+type = "Game"
+
+[[rule]]
+name = "CRYSTAR.exe"
+type = "Game"
+
+[[rule]]
+name = "CS2D.exe"
+type = "Game"
+
+[[rule]]
+name = "CSTW.exe"
+type = "Game"
+
+[[rule]]
+name = "CthulhuTCA.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CthulhuTCA-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CubeEscapeCollection.exe"
+type = "Game"
+
+[[rule]]
+name = "CubeEscapeParadox.exe"
+type = "Game"
+
+[[rule]]
+name = "CubeRacer.exe"
+type = "Game"
+
+[[rule]]
+name = "CubeRacerServer.exe"
+type = "Service"
+
+[[rule]]
+name = "cubeworld.exe"
+type = "Game"
+
+[[rule]]
+name = "Cubic.exe"
+type = "Game"
+
+[[rule]]
+name = "CubicCosmos.exe"
+type = "Game"
+
+[[rule]]
+name = "CubicOdysseySteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Banana and Cucumber.exe"
+type = "Game"
+
+[[rule]]
+name = "cueclub2.exe"
+type = "Game"
+
+[[rule]]
+name = "Cuisineer.exe"
+type = "Game"
+
+[[rule]]
+name = "CULTIC.exe"
+type = "Game"
+
+[[rule]]
+name = "cultistsimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "CultivationMagicWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "CultivationStoryReincarnation.exe"
+type = "Game"
+
+[[rule]]
+name = "Cult Of The Lamb.exe"
+type = "Game"
+
+[[rule]]
+name = "GameMp.exe"
+type = "Game"
+
+[[rule]]
+name = "CUM Queens.exe"
+type = "Game"
+
+[[rule]]
+name = "Cuphead.exe"
+type = "Game"
+
+[[rule]]
+name = "Cure.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Cure-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Curious Expedition.exe"
+type = "Game"
+
+[[rule]]
+name = "CE2.exe"
+type = "Game"
+
+[[rule]]
+name = "cursedcompanions.exe"
+type = "Game"
+
+[[rule]]
+name = "Cursed Words.exe"
+type = "Game"
+
+[[rule]]
+name = "Curse of the Dead Gods.exe"
+type = "Game"
+
+[[rule]]
+name = "CustomCursor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "COM3D2x64.exe"
+type = "Game"
+
+[[rule]]
+name = "COM3D2.exe"
+type = "Game"
+
+[[rule]]
+name = "Cute Cute Cuties.exe"
+type = "Game"
+
+[[rule]]
+name = "CuteDogs.exe"
+type = "Game"
+
+[[rule]]
+name = "CYANBRAIN.exe"
+type = "Game"
+
+[[rule]]
+name = "Cybarian.exe"
+type = "Game"
+
+[[rule]]
+name = "CyberHook.exe"
+type = "Game"
+
+[[rule]]
+name = "Cyberhunt - Original.exe"
+type = "Game"
+
+[[rule]]
+name = "Cyberhunt.exe"
+type = "Game"
+
+[[rule]]
+name = "CyberKnights.exe"
+type = "Game"
+
+[[rule]]
+name = "Cyber Lady.exe"
+type = "Game"
+
+[[rule]]
+name = "CyberManhunt.exe"
+type = "Game"
+
+[[rule]]
+name = "CyberManhunt2.exe"
+type = "Game"
+
+[[rule]]
+name = "CyberParanoia demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Cyberpunk2077.exe"
+type = "Game"
+
+[[rule]]
+name = "cyberpunkdreams.exe"
+type = "Game"
+
+[[rule]]
+name = "Cycle Idle RPG.exe"
+type = "Game"

@@ -1,0 +1,435 @@
+[[rule]]
+name = "39stepslinux.x86"
+type = "Game"
+
+[[rule]]
+name = "TheAquaticAdventureOfTheLastHuman"
+type = "Game"
+
+[[rule]]
+name = "BardTale"
+type = "Game"
+
+[[rule]]
+name = "Polytopia.x86_64"
+type = "Game"
+
+[[rule]]
+name = "beginnersguide.bin"
+type = "Game"
+
+[[rule]]
+name = "The Bibites.x86_64"
+type = "Game"
+
+[[rule]]
+name = "isaac.i386"
+type = "Game"
+
+[[rule]]
+name = "isaac.x64"
+type = "Game"
+
+[[rule]]
+name = "startgame"
+type = "Game"
+
+[[rule]]
+name = "kAGEd"
+type = "Game"
+
+[[rule]]
+name = "kAGE"
+type = "Game"
+
+[[rule]]
+name = "thebridge.x86_64"
+type = "Game"
+
+[[rule]]
+name = "THE BUTTON.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Cave.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "TheColonists.x86"
+type = "Game"
+
+[[rule]]
+name = "TheComa2ViciousSisters.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheComaRecut.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Victory"
+type = "Game"
+
+[[rule]]
+name = "satinav"
+type = "Game"
+
+[[rule]]
+name = "The Dark Queen of Mortholme.x86_64"
+type = "Game"
+
+[[rule]]
+name = "thedarksidedetective.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheDeer.x86"
+type = "Game"
+
+[[rule]]
+name = "TheDeer.x86_64"
+type = "Game"
+
+[[rule]]
+name = "VampireSmile"
+type = "Game"
+
+[[rule]]
+name = "DOT"
+type = "Game"
+
+[[rule]]
+name = "TheDrifter.x64"
+type = "Game"
+
+[[rule]]
+name = "TheEndIsNigh"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists2.x86"
+type = "Game"
+
+[[rule]]
+name = "TheEscapists2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheEternalCastle"
+type = "Game"
+
+[[rule]]
+name = "The Executive.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheFall.x86"
+type = "Game"
+
+[[rule]]
+name = "TheFarmerWasReplaced.x86_64"
+type = "Game"
+
+[[rule]]
+name = "tfs.x86"
+type = "Game"
+
+[[rule]]
+name = "tfs.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Genesis Project"
+type = "Game"
+
+[[rule]]
+name = "The Genesis Project.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheGreyDream"
+type = "Game"
+
+[[rule]]
+name = "TheHex.x86"
+type = "Game"
+
+[[rule]]
+name = "The House of Tesla.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ImpossibleGame"
+type = "Game"
+
+[[rule]]
+name = "galleyhouse"
+type = "Game"
+
+[[rule]]
+name = "The Jackbox Megapicker"
+type = "Game"
+
+[[rule]]
+name = "TJNP_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJNP_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP1_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP1_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP10_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP10_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP11_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP11_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP2_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP2_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP3_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP3_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP4_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP4_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP5_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP5_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP6_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP6_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP7_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP7_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP8_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP8_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPP9_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPP9_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJPS_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJPS_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "TJSS_Vulkan"
+type = "Game"
+
+[[rule]]
+name = "TJSS_OpenGL"
+type = "Game"
+
+[[rule]]
+name = "JourneyDown1"
+type = "Game"
+
+[[rule]]
+name = "The Last Door CE"
+type = "Game"
+
+[[rule]]
+name = "TheLastPlague.x86_64"
+type = "Game"
+
+[[rule]]
+name = "the last tinker.x86"
+type = "Game"
+
+[[rule]]
+name = "Zelda64Recompiled"
+type = "Game"
+
+[[rule]]
+name = "tld.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Longing.x86"
+type = "Game"
+
+[[rule]]
+name = "TheMeanGreens-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "TMiR"
+type = "Game"
+
+[[rule]]
+name = "Mooseman.x86"
+type = "Game"
+
+[[rule]]
+name = "MosquitoGang-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "rabbit"
+type = "Game"
+
+[[rule]]
+name = "The Novelist.x86"
+type = "Game"
+
+[[rule]]
+name = "The Novelist.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The one who pulls out the sword will be crowned king.x86_64"
+type = "Game"
+
+[[rule]]
+name = "OPERATOR"
+type = "Game"
+
+[[rule]]
+name = "ThePed_Linux_64.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ThePirate.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Plan.x86"
+type = "Game"
+
+[[rule]]
+name = "powder"
+type = "Game"
+
+[[rule]]
+name = "the-red-pearls-of-borneo"
+type = "Game"
+
+[[rule]]
+name = "roottrees"
+type = "Game"
+
+[[rule]]
+name = "the_sapling.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Seance of Blake Manor.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheSpellBrigade.x86_64"
+type = "Game"
+
+[[rule]]
+name = "stanley_linux"
+type = "Game"
+
+[[rule]]
+name = "The Stanley Parable Ultra Deluxe.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheSwapper.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "TheSwapper.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Talos"
+type = "Game"
+
+[[rule]]
+name = "Talos_Unrestricted"
+type = "Game"
+
+[[rule]]
+name = "TTBS"
+type = "Game"
+
+[[rule]]
+name = "TUE1.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Universim.x86_64"
+type = "Game"
+
+[[rule]]
+name = "WanderingVillage.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TWWSE"
+type = "Game"
+
+[[rule]]
+name = "witcher2"
+type = "Game"
+
+[[rule]]
+name = "TheZachtronicsSolitaireCollection"
+type = "Game"

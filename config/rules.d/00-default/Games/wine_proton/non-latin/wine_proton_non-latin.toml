@@ -1,0 +1,43 @@
+[[rule]]
+name = "Altushka_dlya_skufa.exe"
+type = "Game"
+
+[[rule]]
+name = "Есть Два Стула.exe"
+type = "Game"
+
+[[rule]]
+name = "Crisis_ the third way.exe"
+type = "Game"
+
+[[rule]]
+name = "Crisis_ the third way-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Korabli.exe"
+type = "Game"
+
+[[rule]]
+name = "Korabli64.exe"
+type = "Game"
+
+[[rule]]
+name = "SKUFFISHING.exe"
+type = "Game"
+
+[[rule]]
+name = "Pregnantat16.exe"
+type = "Game"
+
+[[rule]]
+name = "Delta-V.exe"
+type = "Game"
+
+[[rule]]
+name = "Garisani.exe"
+type = "Game"
+
+[[rule]]
+name = "PrincessMakerKaren.exe"
+type = "Game"

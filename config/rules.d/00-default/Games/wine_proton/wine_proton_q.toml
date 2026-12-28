@@ -1,0 +1,119 @@
+[[rule]]
+name = "QPet.exe"
+type = "Game"
+
+[[rule]]
+name = "Quake_x64_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "glquake.exe"
+type = "Game"
+
+[[rule]]
+name = "quake.exe"
+type = "Game"
+
+[[rule]]
+name = "glqwcl.exe"
+type = "Game"
+
+[[rule]]
+name = "qwcl.exe"
+type = "Game"
+
+[[rule]]
+name = "Winquake.exe"
+type = "Game"
+
+[[rule]]
+name = "Quake4.exe"
+type = "Game"
+
+[[rule]]
+name = "Quake4Ded.exe"
+type = "Game"
+
+[[rule]]
+name = "QuakeChampions.exe"
+type = "Game"
+
+[[rule]]
+name = "quake2.exe"
+type = "Game"
+
+[[rule]]
+name = "quake2ex_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "quake3.exe"
+type = "Game"
+
+[[rule]]
+name = "q2rtx.exe"
+type = "Game"
+
+[[rule]]
+name = "quakelive_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "QuantumBreak.exe"
+type = "Game"
+
+[[rule]]
+name = "TryGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CookerSync.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "QZSim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "QZSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Quasimorph.exe"
+type = "Game"
+
+[[rule]]
+name = "Quaver.exe"
+type = "Game"
+
+[[rule]]
+name = "QUBEGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Quern.exe"
+type = "Game"
+
+[[rule]]
+name = "QUICKERFLAK.exe"
+type = "Game"
+
+[[rule]]
+name = "Quickie A Love Hotel Story.exe"
+type = "Game"
+
+[[rule]]
+name = "QuickieMassage.exe"
+type = "Game"
+
+[[rule]]
+name = "Quiplash.exe"
+type = "Game"
+
+[[rule]]
+name = "Quiplash 2 InterLASHional.exe"
+type = "Game"
+
+[[rule]]
+name = "Q-UP.exe"
+type = "Game"

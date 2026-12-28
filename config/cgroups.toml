@@ -1,0 +1,8 @@
+[cgroups.cpu80]
+cpu_quota = 80
+
+[cgroups.cpu85]
+cpu_quota = 85
+
+[cgroups.cpu90]
+cpu_quota = 90

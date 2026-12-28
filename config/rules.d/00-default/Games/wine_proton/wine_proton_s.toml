@@ -1,0 +1,5431 @@
+[[rule]]
+name = "Seble.exe"
+type = "Game"
+
+[[rule]]
+name = "Sackboy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sackboy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "s2gs.exe"
+type = "Game"
+
+[[rule]]
+name = "sacred3.exe"
+type = "Game"
+
+[[rule]]
+name = "sacredcitadel.exe"
+type = "Game"
+
+[[rule]]
+name = "Sacred.exe"
+type = "Game"
+
+[[rule]]
+name = "saeko_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "SAELIG.exe"
+type = "Game"
+
+[[rule]]
+name = "Saga and Seeker.exe"
+type = "Game"
+
+[[rule]]
+name = "SaGaEmeraldBeyond.exe"
+type = "Game"
+
+[[rule]]
+name = "SaGa Frontier 2 Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "SaGa Frontier Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Saiko no sutoka.exe"
+type = "Game"
+
+[[rule]]
+name = "Sailaway III Windows desktop 64-bit.exe"
+type = "Game"
+
+[[rule]]
+name = "SailingEra.exe"
+type = "Game"
+
+[[rule]]
+name = "Sailwind.exe"
+type = "Game"
+
+[[rule]]
+name = "SRLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SaintsRow.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRow_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRow_Vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "SR2_pc.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRowGatOutOfHell.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRowIV_InaugurationStation.exe"
+type = "Game"
+
+[[rule]]
+name = "sr_hv.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRowIV.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRowTheThird.exe"
+type = "Game"
+
+[[rule]]
+name = "SaintsRowTheThird_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "SRTTR.exe"
+type = "Game"
+
+[[rule]]
+name = "Sakuna.exe"
+type = "Game"
+
+[[rule]]
+name = "furuyoni_digital.exe"
+type = "Game"
+
+[[rule]]
+name = "Sakura Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "sakura_dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "Saleblazers.exe"
+type = "Game"
+
+[[rule]]
+name = "Sally Face.exe"
+type = "Game"
+
+[[rule]]
+name = "SaloonSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SaloonSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Salt.exe"
+type = "Game"
+
+[[rule]]
+name = "Salt2.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectMage.exe"
+type = "Game"
+
+[[rule]]
+name = "salt.exe"
+type = "Game"
+
+[[rule]]
+name = "Salt Player for Windows.exe"
+type = "Game"
+
+[[rule]]
+name = "salty-dogs.exe"
+type = "Game"
+
+[[rule]]
+name = "Babylon.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Babylon-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "Samawa Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "SamMax200.exe"
+type = "Game"
+
+[[rule]]
+name = "SamMax100.exe"
+type = "Game"
+
+[[rule]]
+name = "SamMax300.exe"
+type = "Game"
+
+[[rule]]
+name = "Samorost2.exe"
+type = "Game"
+
+[[rule]]
+name = "Samorost3.exe"
+type = "Game"
+
+[[rule]]
+name = "SamsaraRoom.exe"
+type = "Game"
+
+[[rule]]
+name = "CJSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CJSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SamuraiBringer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Samurai-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SamuraiShodown.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SamuraiShodown-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Samurai Shodown Collection.exe"
+type = "Game"
+
+[[rule]]
+name = "SSVS.exe"
+type = "Game"
+
+[[rule]]
+name = "SamuraiWarriors4DX.exe"
+type = "Game"
+
+[[rule]]
+name = "SW4II.exe"
+type = "Game"
+
+[[rule]]
+name = "SW5.exe"
+type = "Game"
+
+[[rule]]
+name = "SNB.exe"
+type = "Game"
+
+[[rule]]
+name = "Sand_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "sandbox.exe"
+type = "Game"
+
+[[rule]]
+name = "Sandboxels.exe"
+type = "Game"
+
+[[rule]]
+name = "SANDLAND.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SANDLAND-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DesertLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "sandustrydemo.exe"
+type = "Game"
+
+[[rule]]
+name = "SandwichSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SandwichSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SangFroid.exe"
+type = "Game"
+
+[[rule]]
+name = "Asylum.exe"
+type = "Game"
+
+[[rule]]
+name = "sanyPlus.exe"
+type = "Game"
+
+[[rule]]
+name = "NERvSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "SAO Utils.exe"
+type = "Game"
+
+[[rule]]
+name = "Sapiens.exe"
+type = "Game"
+
+[[rule]]
+name = "Sapphire.exe"
+type = "Game"
+
+[[rule]]
+name = "Sapphire_Safari.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sapphire_Safari-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sarah's Adventure Time Travel.exe"
+type = "Game"
+
+[[rule]]
+name = "SAS4-Win.exe"
+type = "Game"
+
+[[rule]]
+name = "SatelliteReignWindows.exe"
+type = "Game"
+
+[[rule]]
+name = "FactoryServer.exe"
+type = "Service"
+
+[[rule]]
+name = "FactoryServer-Win64-Shipping-Cmd.exe"
+type = "Service"
+
+[[rule]]
+name = "FactoryServer-Win64-Shipping.exe"
+type = "Service"
+
+[[rule]]
+name = "FactoryGameEGS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FactoryGameEGS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "satisfactory_modeler.exe"
+type = "Game"
+
+[[rule]]
+name = "FactoryGameSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FactoryGameSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "satomi-chat.exe"
+type = "Game"
+
+[[rule]]
+name = "Savant_Ascent.exe"
+type = "Game"
+
+[[rule]]
+name = "Save Jesus.exe"
+type = "Game"
+
+[[rule]]
+name = "SaveSync.exe"
+type = "Game"
+
+[[rule]]
+name = "ludusavi.exe"
+type = "Game"
+
+[[rule]]
+name = "SNM.exe"
+type = "Game"
+
+[[rule]]
+name = "Sayonara Wild Hearts.exe"
+type = "Game"
+
+[[rule]]
+name = "SLR.exe"
+type = "Game"
+
+[[rule]]
+name = "SLRX64.exe"
+type = "Game"
+
+[[rule]]
+name = "sbox.exe"
+type = "Game"
+
+[[rule]]
+name = "sbox-standalone.exe"
+type = "Game"
+
+[[rule]]
+name = "sbox-launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "sbox-server.exe"
+type = "Service"
+
+[[rule]]
+name = "Scam Center SImulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "Scam Line.exe"
+type = "Game"
+
+[[rule]]
+name = "scania_truck_driving_simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "ScarletHollow.exe"
+type = "Game"
+
+[[rule]]
+name = "ScarletMaiden.exe"
+type = "Game"
+
+[[rule]]
+name = "ScarletNexus.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ScarletNexus-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Scarlet Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "ScarsAbove.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Scary Game 2 The Mad Shepherd.exe"
+type = "Game"
+
+[[rule]]
+name = "Schedule I.exe"
+type = "Game"
+
+[[rule]]
+name = "Schedule I Free Sample.exe"
+type = "Game"
+
+[[rule]]
+name = "Scheming Through Ep1.exe"
+type = "Game"
+
+[[rule]]
+name = "SchoolBoy Runaway.exe"
+type = "Game"
+
+[[rule]]
+name = "StudentAge.exe"
+type = "Game"
+
+[[rule]]
+name = "UI_Test.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UI_Test-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SchrodingersCallAdv.exe"
+type = "Game"
+
+[[rule]]
+name = "SCB.exe"
+type = "Game"
+
+[[rule]]
+name = "YGOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "CartoonUniverse.exe"
+type = "Game"
+
+[[rule]]
+name = "Scoot.exe"
+type = "Game"
+
+[[rule]]
+name = "ScooterFlow.exe"
+type = "Game"
+
+[[rule]]
+name = "ScootX.exe"
+type = "Game"
+
+[[rule]]
+name = "ScopeX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Scorn.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Scorn-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Scott.exe"
+type = "Game"
+
+[[rule]]
+name = "ScourgeBringer.exe"
+type = "Game"
+
+[[rule]]
+name = "Pandemic.exe"
+type = "Game"
+
+[[rule]]
+name = "SCP - Containment Breach.exe"
+type = "Game"
+
+[[rule]]
+name = "uerm.exe"
+type = "Game"
+
+[[rule]]
+name = "uermdx9.exe"
+type = "Game"
+
+[[rule]]
+name = "SCPFragmentedMinds.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SCPFragmentedMinds-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SCP Labrat.exe"
+type = "Game"
+
+[[rule]]
+name = "SCP Nine-Tailed Fox.exe"
+type = "Game"
+
+[[rule]]
+name = "LocalAdmin.exe"
+type = "Service"
+
+[[rule]]
+name = "ScrapMechanic.exe"
+type = "Game"
+
+[[rule]]
+name = "ScratchInc.exe"
+type = "Game"
+
+[[rule]]
+name = "LotteryTicket.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LotteryTicket-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ScreamCollector.exe"
+type = "Game"
+
+[[rule]]
+name = "screamer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "screamer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Screenbits.exe"
+type = "Game"
+
+[[rule]]
+name = "ScreenCat.exe"
+type = "Game"
+
+[[rule]]
+name = "ScreenPlayApp.exe"
+type = "Game"
+
+[[rule]]
+name = "ScreenPlayWallpaper.exe"
+type = "Game"
+
+[[rule]]
+name = "ScreenPlay.exe"
+type = "Game"
+
+[[rule]]
+name = "screeps_server.exe"
+type = "Service"
+
+[[rule]]
+name = "Screw Drivers.exe"
+type = "Game"
+
+[[rule]]
+name = "ScribbleIt.exe"
+type = "Game"
+
+[[rule]]
+name = "Scriptorium.exe"
+type = "Game"
+
+[[rule]]
+name = "ScritchyScratchy.exe"
+type = "Game"
+
+[[rule]]
+name = "Scritchy Scratchy.exe"
+type = "Game"
+
+[[rule]]
+name = "SCUM.exe"
+type = "Game"
+
+[[rule]]
+name = "SCUMServer.exe"
+type = "Service"
+
+[[rule]]
+name = "Scythe.exe"
+type = "Game"
+
+[[rule]]
+name = "SDGundamBA.exe"
+type = "Game"
+
+[[rule]]
+name = "togg.exe"
+type = "Game"
+
+[[rule]]
+name = "Seablip.exe"
+type = "Game"
+
+[[rule]]
+name = "ENGINE.exe"
+type = "Game"
+
+[[rule]]
+name = "Seafarer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Orca-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sealchain.exe"
+type = "Game"
+
+[[rule]]
+name = "SeaOfStars.exe"
+type = "Game"
+
+[[rule]]
+name = "SeaOfThieves.exe"
+type = "Game"
+
+[[rule]]
+name = "SoTGame.exe"
+type = "Game"
+
+[[rule]]
+name = "SeaOrama.exe"
+type = "Game"
+
+[[rule]]
+name = "Sea Power.exe"
+type = "Game"
+
+[[rule]]
+name = "Seasons after Fall.exe"
+type = "Game"
+
+[[rule]]
+name = "sbk1.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "sbk1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Secret Neighbour.exe"
+type = "Game"
+
+[[rule]]
+name = "Secret_of_Mana.exe"
+type = "Game"
+
+[[rule]]
+name = "Secret of the Magic Crystal.exe"
+type = "Game"
+
+[[rule]]
+name = "SecretPie.exe"
+type = "Game"
+
+[[rule]]
+name = "secretponchosd3d11.exe"
+type = "Game"
+
+[[rule]]
+name = "Secrets Of Grindea.exe"
+type = "Game"
+
+[[rule]]
+name = "SecretWorldLegends.exe"
+type = "Game"
+
+[[rule]]
+name = "SecretWorldLegendsDX11.exe"
+type = "Game"
+
+[[rule]]
+name = "Section13.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Section13-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "S9.exe"
+type = "Game"
+
+[[rule]]
+name = "S9-Win32-F.exe"
+type = "Game"
+
+[[rule]]
+name = "Sector Space.exe"
+type = "Game"
+
+[[rule]]
+name = "Sector Unknown.exe"
+type = "Game"
+
+[[rule]]
+name = "Security51.exe"
+type = "Game"
+
+[[rule]]
+name = "SEDAP! A Culinary Adventure.exe"
+type = "Game"
+
+[[rule]]
+name = "SoD_SH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SoD2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Seeds_of_Calamity_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "seeds-of-chaos.exe"
+type = "Game"
+
+[[rule]]
+name = "SeekGirl.exe"
+type = "Game"
+
+[[rule]]
+name = "SeekGirlFogOne.exe"
+type = "Game"
+
+[[rule]]
+name = "SeersGambit.exe"
+type = "Game"
+
+[[rule]]
+name = "SEGA Bass Fishing.exe"
+type = "Game"
+
+[[rule]]
+name = "FootballClubChampions.exe"
+type = "Game"
+
+[[rule]]
+name = "SEGAGameRoom.exe"
+type = "Game"
+
+[[rule]]
+name = "SEGAGenesisClassics.exe"
+type = "Game"
+
+[[rule]]
+name = "sekiro.exe"
+type = "Game"
+
+[[rule]]
+name = "Sektori.exe"
+type = "Game"
+
+[[rule]]
+name = "SELACO.exe"
+type = "Game"
+
+[[rule]]
+name = "Selene.exe"
+type = "Game"
+
+[[rule]]
+name = "Dojo NTR.exe"
+type = "Game"
+
+[[rule]]
+name = "SELINI.exe"
+type = "Game"
+
+[[rule]]
+name = "SengokuDynasty.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SengokuDynasty-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SKBurstReNewal.exe"
+type = "Game"
+
+[[rule]]
+name = "SKEstivalVersus.exe"
+type = "Game"
+
+[[rule]]
+name = "SKPeachBeachSplash.exe"
+type = "Game"
+
+[[rule]]
+name = "SKShinoviVersus.exe"
+type = "Game"
+
+[[rule]]
+name = "SenSuki.exe"
+type = "Game"
+
+[[rule]]
+name = "TreasureIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "Sentinels.exe"
+type = "Game"
+
+[[rule]]
+name = "Hellblade2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Hellblade2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Separated.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Separated-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "septerra.exe"
+type = "Game"
+
+[[rule]]
+name = "Seraph's Last Stand.exe"
+type = "Game"
+
+[[rule]]
+name = "Dagon64.exe"
+type = "Game"
+
+[[rule]]
+name = "Cleaner.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam3.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam3_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam4.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam4_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "SeriousEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "SeriousModeler.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam2017.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_Unrestricted_VR.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam2017_VR.exe"
+type = "Game"
+
+[[rule]]
+name = "SamHD.exe"
+type = "Game"
+
+[[rule]]
+name = "SamHD_TSE_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "SamHD_TSE.exe"
+type = "Game"
+
+[[rule]]
+name = "Sam2.exe"
+type = "Game"
+
+[[rule]]
+name = "SamSM.exe"
+type = "Game"
+
+[[rule]]
+name = "SamSM_Unrestricted.exe"
+type = "Game"
+
+[[rule]]
+name = "SamTLH.exe"
+type = "Game"
+
+[[rule]]
+name = "NinjaGarden.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NinjaGarden-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ServantOfTheLakeDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "SymulatorIT.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SymulatorIT-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SessionGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SessionGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Settlement Survival.exe"
+type = "Game"
+
+[[rule]]
+name = "Settlement SurvivalURP.exe"
+type = "Game"
+
+[[rule]]
+name = "Seum.exe"
+type = "Game"
+
+[[rule]]
+name = "Seven.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Seven-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SevenHearts.exe"
+type = "Game"
+
+[[rule]]
+name = "SEVERANCE.exe"
+type = "Game"
+
+[[rule]]
+name = "SeveredSteel.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex & Blood Vampires.exe"
+type = "Game"
+
+[[rule]]
+name = "SexBot.exe"
+type = "Game"
+
+[[rule]]
+name = "SexBot-32.exe"
+type = "Game"
+
+[[rule]]
+name = "性轉契約與痴漢少女.exe"
+type = "Game"
+
+[[rule]]
+name = "BattleChess-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "BattleChess.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SEX CLUB Simulator.exe"
+type = "Game"
+
+[[rule]]
+name_regex = '^Sex Detective \[18\+\]\.exe$'
+type = "Game"
+
+[[rule]]
+name = "SEX Doll Simulator🔞.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex Formula.exe"
+type = "Game"
+
+[[rule]]
+name = "SEX Massage.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex Massage 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex of Thrones.exe"
+type = "Game"
+
+[[rule]]
+name = "Sexorcism Lust Confession.exe"
+type = "Game"
+
+[[rule]]
+name = "SexPlease.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SexPlease-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FakePrison.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex Shop Simulator X-RAY DESIRE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShopSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sex Sin and Rock N Roll.exe"
+type = "Game"
+
+[[rule]]
+name = "SextatesManager.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_H_Stalk.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_H_Stalk-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SexWithHitler.exe"
+type = "Game"
+
+[[rule]]
+name = "SexWithDevilVR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SexWithDevil.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SexWithDevil-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SexyAirlines.exe"
+type = "Game"
+
+[[rule]]
+name = "ShaderGlass.exe"
+type = "Game"
+
+[[rule]]
+name = "SBOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowCorridor.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowCorridor2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowCorridor2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShadowEmpire.exe"
+type = "Game"
+
+[[rule]]
+name = "SFA.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowGambit_TCC.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadowgate.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadowgrounds.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowgroundsLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadow Labyrinth.exe"
+type = "Game"
+
+[[rule]]
+name = "SOTTR.exe"
+type = "Game"
+
+[[rule]]
+name = "Dragonfall.exe"
+type = "Game"
+
+[[rule]]
+name = "SRHK.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowrunEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadowrun.exe"
+type = "Game"
+
+[[rule]]
+name = "shadows.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadows of Doubt.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowsOfForbiddenGods.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadows Over Loathing.exe"
+type = "Game"
+
+[[rule]]
+name = "Shadowverse.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowverseWB.exe"
+type = "Game"
+
+[[rule]]
+name = "sw.exe"
+type = "Game"
+
+[[rule]]
+name = "sw.x64.exe"
+type = "Game"
+
+[[rule]]
+name = "sw.Win32.exe"
+type = "Game"
+
+[[rule]]
+name = "ShadowWarrior2.exe"
+type = "Game"
+
+[[rule]]
+name = "SW3.exe"
+type = "Game"
+
+[[rule]]
+name = "Sw.exe"
+type = "Game"
+
+[[rule]]
+name = "Shady Knight.exe"
+type = "Game"
+
+[[rule]]
+name = "spom.exe"
+type = "Game"
+
+[[rule]]
+name = "shakesandfidget.exe"
+type = "Game"
+
+[[rule]]
+name = "Shale Hill Secrets.exe"
+type = "Game"
+
+[[rule]]
+name = "Shank.exe"
+type = "Game"
+
+[[rule]]
+name = "shank2.exe"
+type = "Game"
+
+[[rule]]
+name = "ShantaeCurse.exe"
+type = "Game"
+
+[[rule]]
+name = "ShantaeSiren.exe"
+type = "Game"
+
+[[rule]]
+name = "RiskysRevenge.exe"
+type = "Game"
+
+[[rule]]
+name = "ShantyTown.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShantyTown-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ShapeHeroFactory.exe"
+type = "Game"
+
+[[rule]]
+name = "Shape of Dreams.exe"
+type = "Game"
+
+[[rule]]
+name = "Formations.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Formations-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "shapezio.exe"
+type = "Game"
+
+[[rule]]
+name = "Sos.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_Exorcism-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Shard Squad.exe"
+type = "Game"
+
+[[rule]]
+name = "ShareX_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Shatter.exe"
+type = "Game"
+
+[[rule]]
+name = "sh.exe"
+type = "Game"
+
+[[rule]]
+name = "Shattered_Minds.exe"
+type = "Game"
+
+[[rule]]
+name = "Shattered Pixel Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "Shawarma Legend.exe"
+type = "Game"
+
+[[rule]]
+name = "sheepchat.exe"
+type = "Game"
+
+[[rule]]
+name = "SheepyAShortAdventure.exe"
+type = "Game"
+
+[[rule]]
+name = "Shelldiver.exe"
+type = "Game"
+
+[[rule]]
+name = "ShellShockLive.exe"
+type = "Game"
+
+[[rule]]
+name = "Shelter2.exe"
+type = "Game"
+
+[[rule]]
+name = "Shelter69.exe"
+type = "Game"
+
+[[rule]]
+name = "Shelter-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Sheltered.exe"
+type = "Game"
+
+[[rule]]
+name = "Sheltered2.exe"
+type = "Game"
+
+[[rule]]
+name = "Shenmue.exe"
+type = "Game"
+
+[[rule]]
+name = "Shenmue2.exe"
+type = "Game"
+
+[[rule]]
+name = "Shenmue3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Shenmue3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Shenzhen.exe"
+type = "Game"
+
+[[rule]]
+name = "SH9.exe"
+type = "Game"
+
+[[rule]]
+name = "SHCO.exe"
+type = "Game"
+
+[[rule]]
+name = "SH3RE-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "SHTA.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game-Win64-Shipping-Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game-Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game-NoEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game-Steam-Denuvo.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game.exe"
+type = "Game"
+
+[[rule]]
+name = "SH8Game-Win64-Shipping-Steam-Denuvo.exe"
+type = "Game"
+
+[[rule]]
+name = "She Will Punish Them.exe"
+type = "Game"
+
+[[rule]]
+name = "Shieldwall.exe"
+type = "Game"
+
+[[rule]]
+name = "SHIFT2U.exe"
+type = "Game"
+
+[[rule]]
+name = "VRManager.exe"
+type = "Game"
+
+[[rule]]
+name = "ShiftAtMidnight.exe"
+type = "Game"
+
+[[rule]]
+name = "Shift Happens.exe"
+type = "Game"
+
+[[rule]]
+name = "Shin chan Shiro and the Coal Town.exe"
+type = "Game"
+
+[[rule]]
+name = "ShinessGame.exe"
+type = "Game"
+
+[[rule]]
+name = "smt3hd.exe"
+type = "Game"
+
+[[rule]]
+name = "SHINOBI_AOV.exe"
+type = "Game"
+
+[[rule]]
+name = "SHINOBI_AOV_DEMO.exe"
+type = "Game"
+
+[[rule]]
+name = "Shinobi Warfare.exe"
+type = "Game"
+
+[[rule]]
+name = "ShipGraveyard.exe"
+type = "Game"
+
+[[rule]]
+name = "ShipGraveyard2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShipGraveyard2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ship Inc.exe"
+type = "Game"
+
+[[rule]]
+name = "ShipOfFools.exe"
+type = "Game"
+
+[[rule]]
+name = "Shipped.exe"
+type = "Game"
+
+[[rule]]
+name = "sm_sdl_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Sas.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sas-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ShipShaper.exe"
+type = "Game"
+
+[[rule]]
+name = "Splash.exe"
+type = "Game"
+
+[[rule]]
+name = "SW64.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SW64-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ShirenTheWanderer6.exe"
+type = "Game"
+
+[[rule]]
+name = "ShirenTheWanderer5plusLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "ShirenTheWanderer5plus.exe"
+type = "Game"
+
+[[rule]]
+name = "Shogo.exe"
+type = "Game"
+
+[[rule]]
+name = "ShogunShowdown.exe"
+type = "Game"
+
+[[rule]]
+name = "ShogunM.exe"
+type = "Game"
+
+[[rule]]
+name = "shogun.exe"
+type = "Game"
+
+[[rule]]
+name = "ShooperNova.exe"
+type = "Game"
+
+[[rule]]
+name = "shopheroes.exe"
+type = "Game"
+
+[[rule]]
+name = "Shoppe Keep.exe"
+type = "Game"
+
+[[rule]]
+name = "Shopping Mall Manager Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "ShopTitan.exe"
+type = "Game"
+
+[[rule]]
+name = "Shotgun Farmers.exe"
+type = "Game"
+
+[[rule]]
+name = "shotgun_king.exe"
+type = "Game"
+
+[[rule]]
+name = "shoujoramune.exe"
+type = "Game"
+
+[[rule]]
+name = "ShovelKnight.exe"
+type = "Game"
+
+[[rule]]
+name = "Showgunners.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Showgunners-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Shredders.exe"
+type = "Game"
+
+[[rule]]
+name = "Shrimp.exe"
+type = "Game"
+
+[[rule]]
+name = "Shrimp.io.exe"
+type = "Game"
+
+[[rule]]
+name = "Shroom and Gloom.exe"
+type = "Game"
+
+[[rule]]
+name = "Shroud of the Avatar.exe"
+type = "Game"
+
+[[rule]]
+name = "Shuten.exe"
+type = "Game"
+
+[[rule]]
+name = "SickBrick.exe"
+type = "Game"
+
+[[rule]]
+name = "sickly_days.exe"
+type = "Game"
+
+[[rule]]
+name = "Side Effects.exe"
+type = "Game"
+
+[[rule]]
+name = "terranx.exe"
+type = "Game"
+
+[[rule]]
+name = "terran.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationBE_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "civilizationbe_mantle.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ3Conquests.exe"
+type = "Game"
+
+[[rule]]
+name = "Civilization4.exe"
+type = "Game"
+
+[[rule]]
+name = "PitBoss.exe"
+type = "Game"
+
+[[rule]]
+name = "Colonization.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ4Warlords.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ4Warlords_PitBoss.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationV.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationV_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationV_Tablet.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationVI.exe"
+type = "Game"
+
+[[rule]]
+name = "CivilizationVI_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ7_Win64_DX12_FinalRelease.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ7_Win64_DX12_Release.exe"
+type = "Game"
+
+[[rule]]
+name = "Civ7_Win64_Vulkan_FinalRelease.exe"
+type = "Game"
+
+[[rule]]
+name = "Pirates!.exe"
+type = "Game"
+
+[[rule]]
+name = "RailRoads.exe"
+type = "Game"
+
+[[rule]]
+name = "Starships.exe"
+type = "Game"
+
+[[rule]]
+name = "Starships64.exe"
+type = "Game"
+
+[[rule]]
+name = "SiegeSurvival.exe"
+type = "Game"
+
+[[rule]]
+name = "Siegeturtle.exe"
+type = "Game"
+
+[[rule]]
+name = "Sifu.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sifu-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SIGame.exe"
+type = "Game"
+
+[[rule]]
+name = "SIGNALIS.exe"
+type = "Game"
+
+[[rule]]
+name = "SilentBreath.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SilentBreath-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SHProto.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SHProto-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SHf.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SHf-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SilentHill.exe"
+type = "Game"
+
+[[rule]]
+name = "sh5.exe"
+type = "Game"
+
+[[rule]]
+name = "sh3.exe"
+type = "Game"
+
+[[rule]]
+name = "sh4.exe"
+type = "Game"
+
+[[rule]]
+name = "Silica.exe"
+type = "Game"
+
+[[rule]]
+name = "Silicone-2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sill Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "Silly Linguine Cat Simulator Deluxe Online.exe"
+type = "Game"
+
+[[rule]]
+name = "Silly Polly Beast.exe"
+type = "Game"
+
+[[rule]]
+name = "Silt.exe"
+type = "Game"
+
+[[rule]]
+name = "Silverfall.exe"
+type = "Game"
+
+[[rule]]
+name = "silverfall.exe"
+type = "Game"
+
+[[rule]]
+name = "Carpenter.exe"
+type = "Game"
+
+[[rule]]
+name = "SimAirport.exe"
+type = "Game"
+
+[[rule]]
+name = "Baapp.exe"
+type = "Game"
+
+[[rule]]
+name = "SC3U.exe"
+type = "Game"
+
+[[rule]]
+name = "SimCity 4.exe"
+type = "Game"
+
+[[rule]]
+name = "Sim Companies.exe"
+type = "Game"
+
+[[rule]]
+name = "simmiland.exe"
+type = "Game"
+
+[[rule]]
+name = "SimplePlanes.exe"
+type = "Game"
+
+[[rule]]
+name = "SimplePlanes 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Simple Sight - Crosshair Overlay.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SimRail.exe"
+type = "Game"
+
+[[rule]]
+name = "Tuningwerkstatt.exe"
+type = "Game"
+
+[[rule]]
+name = "simutrans.exe"
+type = "Game"
+
+[[rule]]
+name = "juego.exe"
+type = "Game"
+
+[[rule]]
+name = "Loader.exe"
+type = "Game"
+
+[[rule]]
+name = "juego32x.exe"
+type = "Game"
+
+[[rule]]
+name = "TopRace.exe"
+type = "Game"
+
+[[rule]]
+name = "SinEpisodes.exe"
+type = "Game"
+
+[[rule]]
+name = "sin.exe"
+type = "Game"
+
+[[rule]]
+name = "Singularity.exe"
+type = "Game"
+
+[[rule]]
+name = "SiNiSistar2.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_X.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Project_X-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "sins2_dev.exe"
+type = "Game"
+
+[[rule]]
+name = "sins2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sins of a Solar Empire Rebellion.exe"
+type = "Game"
+
+[[rule]]
+name = "SinSpire.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SinSpire-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sintopia.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sintopia-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SiralimUltimate.exe"
+type = "Game"
+
+[[rule]]
+name = "swhaop_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "swhaop_playtest.exe"
+type = "Game"
+
+[[rule]]
+name = "sir.exe"
+type = "Game"
+
+[[rule]]
+name = "SL.exe"
+type = "Game"
+
+[[rule]]
+name = "SisterRay.exe"
+type = "Game"
+
+[[rule]]
+name = "Sisters in Sin.exe"
+type = "Game"
+
+[[rule]]
+name = "SistersSecrecy_ArcanumBloodlines_Premium.exe"
+type = "Game"
+
+[[rule]]
+name = "SistersSecrecy_ArcanumBloodlines_Pr_cheat.exe"
+type = "Game"
+
+[[rule]]
+name = "SixDays.exe"
+type = "Game"
+
+[[rule]]
+name = "SixthForce.exe"
+type = "Game"
+
+[[rule]]
+name = "sixtyfour.exe"
+type = "Game"
+
+[[rule]]
+name = "Sizeable.exe"
+type = "Game"
+
+[[rule]]
+name = "Skald Data Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "SKALD Against the Black Priory.exe"
+type = "Game"
+
+[[rule]]
+name = "Skate.exe"
+type = "Game"
+
+[[rule]]
+name = "SkaterXL.exe"
+type = "Game"
+
+[[rule]]
+name = "SkateStory.exe"
+type = "Game"
+
+[[rule]]
+name = "skeleseller.exe"
+type = "Game"
+
+[[rule]]
+name = "SkerRitual.exe"
+type = "Game"
+
+[[rule]]
+name = "LootWorthy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LootWorthy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Skewer Squad.exe"
+type = "Game"
+
+[[rule]]
+name = "SkillshotCity.exe"
+type = "Game"
+
+[[rule]]
+name = "sf2.exe"
+type = "Game"
+
+[[rule]]
+name = "skillwood.exe"
+type = "Game"
+
+[[rule]]
+name = "skindeep.exe"
+type = "Game"
+
+[[rule]]
+name = "skullandbones.exe"
+type = "Game"
+
+[[rule]]
+name = "skullandbones_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "Skullgirls.exe"
+type = "Game"
+
+[[rule]]
+name = "SkullHorde.exe"
+type = "Game"
+
+[[rule]]
+name = "Skull Hotel.exe"
+type = "Game"
+
+[[rule]]
+name = "Skul.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamVR_SourceVRPlayer.exe"
+type = "Game"
+
+[[rule]]
+name = "Sky.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyClash.exe"
+type = "Game"
+
+[[rule]]
+name = "Skydimo.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyDrift.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyEndMarket.exe"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Anniversary.exe"
+type = "Game"
+
+[[rule]]
+name = "Sky Force Reloaded.exe"
+type = "Game"
+
+[[rule]]
+name = "Innova.Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Skyhill.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyInFlames.exe"
+type = "Game"
+
+[[rule]]
+name = "Sky Realm Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "skse_steam_boot.exe"
+type = "Game"
+
+[[rule]]
+name = "SkyTime.exe"
+type = "Game"
+
+[[rule]]
+name = "CartOfGlory.exe"
+type = "Game"
+
+[[rule]]
+name = "Slap 'em Up!.exe"
+type = "Game"
+
+[[rule]]
+name = "Smackball.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Smackball-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Slapshot.exe"
+type = "Game"
+
+[[rule]]
+name = "SlashersKeep.exe"
+type = "Game"
+
+[[rule]]
+name = "SlavesOfRome.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SlavesOfRome-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SLAY ALL BOSSES IDLE.exe"
+type = "Game"
+
+[[rule]]
+name = "Slayblade.exe"
+type = "Game"
+
+[[rule]]
+name = "SlaythePrincess.exe"
+type = "Game"
+
+[[rule]]
+name = "SlayTheSpire.exe"
+type = "Game"
+
+[[rule]]
+name = "SlayTheSpire2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sledders.exe"
+type = "Game"
+
+[[rule]]
+name = "Sledding Game.exe"
+type = "Game"
+
+[[rule]]
+name = "HKShip.exe"
+type = "Game"
+
+[[rule]]
+name = "sdhdship.exe"
+type = "Game"
+
+[[rule]]
+name = "SlenderTheArrival.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SlenderTheArrival-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SliceAndDice.exe"
+type = "Game"
+
+[[rule]]
+name = "Slice The Crops.exe"
+type = "Game"
+
+[[rule]]
+name = "Slice To Meet You.exe"
+type = "Game"
+
+[[rule]]
+name = "Slime3k.exe"
+type = "Game"
+
+[[rule]]
+name = "SlimeRancher.exe"
+type = "Game"
+
+[[rule]]
+name = "SlimeRancher2.exe"
+type = "Game"
+
+[[rule]]
+name = "SlimeVR.exe"
+type = "Game"
+
+[[rule]]
+name = "SlimeWard.exe"
+type = "Game"
+
+[[rule]]
+name = "Slipways.exe"
+type = "Game"
+
+[[rule]]
+name = "YKS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "YKS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sloppy_Fields.exe"
+type = "Game"
+
+[[rule]]
+name = "son.exe"
+type = "Game"
+
+[[rule]]
+name = "Slots and Daggers.exe"
+type = "Game"
+
+[[rule]]
+name = "Slots & Diapers.exe"
+type = "Game"
+
+[[rule]]
+name = "SludgeLife.exe"
+type = "Game"
+
+[[rule]]
+name = "SlutSquad.exe"
+type = "Game"
+
+[[rule]]
+name = "SmackStudio.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SmackStudio-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SmackTalk.exe"
+type = "Game"
+
+[[rule]]
+name = "SMALLAND.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SMALLAND-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SmallSpaces.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SmallSpaces-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SW2Executable.exe"
+type = "Game"
+
+[[rule]]
+name = "SmallWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "ToysWorkshop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ToysWorkshop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SgbMain.exe"
+type = "Game"
+
+[[rule]]
+name = "Smash Hit Museum.exe"
+type = "Game"
+
+[[rule]]
+name = "SmashingSimulatorIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Smash it Wild.exe"
+type = "Game"
+
+[[rule]]
+name = "Smash_Legends.exe"
+type = "Game"
+
+[[rule]]
+name = "SmiteEAC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Smite.exe"
+type = "Game"
+
+[[rule]]
+name = "ShippingPC-BattleGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Hemingway.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Hemingway-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Smushi Come Home.exe"
+type = "Game"
+
+[[rule]]
+name = "Smutstone.exe"
+type = "Game"
+
+[[rule]]
+name = "snacko.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "snacko-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Snacktorio.exe"
+type = "Game"
+
+[[rule]]
+name = "Snakecremental.exe"
+type = "Game"
+
+[[rule]]
+name = "Snake Eyes Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "Snake Force.exe"
+type = "Game"
+
+[[rule]]
+name = "SnakePass.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SnakePass-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sneak Out.exe"
+type = "Game"
+
+[[rule]]
+name = "Snezhinka.exe"
+type = "Game"
+
+[[rule]]
+name = "Sniper3D.exe"
+type = "Game"
+
+[[rule]]
+name = "Sniper.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperElite.exe"
+type = "Game"
+
+[[rule]]
+name = "Sniper3Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperElite3.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperElite4.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperElite4_DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperElite4_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "sniper5_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "sniper5_vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "NZA.exe"
+type = "Game"
+
+[[rule]]
+name = "NZA2.exe"
+type = "Game"
+
+[[rule]]
+name = "sniperresistance.exe"
+type = "Game"
+
+[[rule]]
+name = "sniperresistance_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperEliteV2.exe"
+type = "Game"
+
+[[rule]]
+name = "SEV2_Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "mcfw.exe"
+type = "Game"
+
+[[rule]]
+name = "Sniper_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "SniperGhostWarrior2.exe"
+type = "Game"
+
+[[rule]]
+name = "SGW3.exe"
+type = "Game"
+
+[[rule]]
+name = "SGWContracts.exe"
+type = "Game"
+
+[[rule]]
+name = "SGWContracts2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sniper Strike.exe"
+type = "Game"
+
+[[rule]]
+name = "SNKRX.exe"
+type = "Game"
+
+[[rule]]
+name = "Snooker19.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Unreal-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SnowDaze.exe"
+type = "Game"
+
+[[rule]]
+name = "SnowRunner.exe"
+type = "Game"
+
+[[rule]]
+name = "Snufkin.exe"
+type = "Game"
+
+[[rule]]
+name = "SM21.exe"
+type = "Game"
+
+[[rule]]
+name = "SM22.exe"
+type = "Game"
+
+[[rule]]
+name = "sm.exe"
+type = "Game"
+
+[[rule]]
+name = "Ball 3D.exe"
+type = "Game"
+
+[[rule]]
+name = "dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "SodaDungeon2.exe"
+type = "Game"
+
+[[rule]]
+name = "Sodaman.exe"
+type = "Game"
+
+[[rule]]
+name = "Software Inc.exe"
+type = "Game"
+
+[[rule]]
+name = "Solar2.exe"
+type = "Game"
+
+[[rule]]
+name = "Solar Expanse.exe"
+type = "Game"
+
+[[rule]]
+name = "solar.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "solar-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Solarpunk.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SolarpunkSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Solasta.exe"
+type = "Game"
+
+[[rule]]
+name = "Solasta_2.exe"
+type = "Game"
+
+[[rule]]
+name = "Solateria.exe"
+type = "Game"
+
+[[rule]]
+name = "SolCesto.exe"
+type = "Game"
+
+[[rule]]
+name = "soldat.exe"
+type = "Game"
+
+[[rule]]
+name = "soldat2.exe"
+type = "Game"
+
+[[rule]]
+name = "Soldiers.exe"
+type = "Game"
+
+[[rule]]
+name = "soldiers_dev.exe"
+type = "Game"
+
+[[rule]]
+name = "Soldiers_dev.exe"
+type = "Game"
+
+[[rule]]
+name = "kusc.exe"
+type = "Game"
+
+[[rule]]
+name = "solforge.exe"
+type = "Game"
+
+[[rule]]
+name = "Solitaire.exe"
+type = "Game"
+
+[[rule]]
+name = "Solitaire Forever II.exe"
+type = "Game"
+
+[[rule]]
+name = "soliuminfernum.exe"
+type = "Game"
+
+[[rule]]
+name = "Solo Knight.exe"
+type = "Game"
+
+[[rule]]
+name = "Solo_Leveling_ARISE_OVERDRIVE.exe"
+type = "Game"
+
+[[rule]]
+name = "Soma.exe"
+type = "Game"
+
+[[rule]]
+name = "Soma_NoSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Song of Farca.exe"
+type = "Game"
+
+[[rule]]
+name = "SongOfHorror.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SongOfHorror-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SoP.exe"
+type = "Game"
+
+[[rule]]
+name = "DumaLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "AdventuresAndConquest.exe"
+type = "Game"
+
+[[rule]]
+name = "SongsOfConquest.exe"
+type = "Game"
+
+[[rule]]
+name = "SongsOfSilence.exe"
+type = "Game"
+
+[[rule]]
+name = "sonic2app.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic Adventure DX.exe"
+type = "Game"
+
+[[rule]]
+name = "ASN_App_PcDx9_Final.exe"
+type = "Game"
+
+[[rule]]
+name = "soniccd.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicColorsUltimate.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic Forces.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicFrontiers.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicGenerations.exe"
+type = "Game"
+
+[[rule]]
+name = "slw.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicMania.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicOrigins.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicRacingCrossWorlds.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicRacingCrossWorldsDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicRumble.exe"
+type = "Game"
+
+[[rule]]
+name = "ucldr_SonicRumble_ST_loader_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic & SEGA All-Stars Racing.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicSuperstars_boot.exe"
+type = "Game"
+
+[[rule]]
+name = "SonicSuperstars.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic_vis.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic_xp.exe"
+type = "Game"
+
+[[rule]]
+name = "Sonic.exe"
+type = "Game"
+
+[[rule]]
+name = "SONIC_GENERATIONS.exe"
+type = "Game"
+
+[[rule]]
+name = "SONIC_X_SHADOW_GENERATIONS.exe"
+type = "Game"
+
+[[rule]]
+name = "SonsOfTheForest.exe"
+type = "Game"
+
+[[rule]]
+name = "SophieTheGirlFromTheZone.exe"
+type = "Game"
+
+[[rule]]
+name = "Sorry We're Closed.exe"
+type = "Game"
+
+[[rule]]
+name = "SOS OPS.exe"
+type = "Game"
+
+[[rule]]
+name = "Soulash 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Soulbound.exe"
+type = "Game"
+
+[[rule]]
+name = "SoulcaliburVI.exe"
+type = "Game"
+
+[[rule]]
+name = "Souldiers.exe"
+type = "Game"
+
+[[rule]]
+name = "ForgeRoguelike.exe"
+type = "Game"
+
+[[rule]]
+name = "SOUL HACKERS2.exe"
+type = "Game"
+
+[[rule]]
+name = "Soul Land Awakening World.exe"
+type = "Game"
+
+[[rule]]
+name = "WS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SoulQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "SoulSaver.exe"
+type = "Game"
+
+[[rule]]
+name = "Soulstice.exe"
+type = "Game"
+
+[[rule]]
+name = "Soulstone Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "Souper Game.exe"
+type = "Game"
+
+[[rule]]
+name = "sfm.exe"
+type = "Game"
+
+[[rule]]
+name = "qsdklauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "SDKLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "hl2_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "SouthOfMidnight.exe"
+type = "Game"
+
+[[rule]]
+name = "SnowDay.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SnowDay-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SouthPark_TFBW.exe"
+type = "Game"
+
+[[rule]]
+name = "South Park - The Stick of Truth.exe"
+type = "Game"
+
+[[rule]]
+name = "sovereign_tower.exe"
+type = "Game"
+
+[[rule]]
+name = "SOVL.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceAces.exe"
+type = "Game"
+
+[[rule]]
+name = "Space.exe"
+type = "Game"
+
+[[rule]]
+name = "NewHB_Space.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceBourne2.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceCalibrator.exe"
+type = "Game"
+
+[[rule]]
+name = "Space Channel 5 Part 2.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceChem.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceCrew.exe"
+type = "Game"
+
+[[rule]]
+name = "se4.exe"
+type = "Game"
+
+[[rule]]
+name = "FyronsQuadrantModDeluxev210.exe"
+type = "Game"
+
+[[rule]]
+name = "Se4.exe"
+type = "Game"
+
+[[rule]]
+name = "SE4Map.exe"
+type = "Game"
+
+[[rule]]
+name = "FyronsQuadrantModv123.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceEngineers.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceEngineers2.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceEngineersDedicated.exe"
+type = "Service"
+
+[[rule]]
+name = "SF_Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceFarmers.exe"
+type = "Game"
+
+[[rule]]
+name = "Spaceflight Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "spacehaven.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceHulkGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpaceHulkGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceHulk2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpaceHulk2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SpazGame.exe"
+type = "Game"
+
+[[rule]]
+name = "SPAZ2_32.exe"
+type = "Game"
+
+[[rule]]
+name = "SPAZ2_64.exe"
+type = "Game"
+
+[[rule]]
+name = "SpacePirateVR.exe"
+type = "Game"
+
+[[rule]]
+name = "Rangers.exe"
+type = "Game"
+
+[[rule]]
+name = "Space Reign.exe"
+type = "Game"
+
+[[rule]]
+name = "SPACEROCKBREAKER.exe"
+type = "Game"
+
+[[rule]]
+name = "oSpaceGame.exe"
+type = "Game"
+
+[[rule]]
+name = "oSRGalaxyGame.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceSim.exe"
+type = "Game"
+
+[[rule]]
+name = "sst.exe"
+type = "Game"
+
+[[rule]]
+name = "Space Station 14 Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "SimpleStation14 Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "SS14.Loader.exe"
+type = "Game"
+
+[[rule]]
+name = "SS14.Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceSurvival.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceTravelIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Spark in the Dark.exe"
+type = "Game"
+
+[[rule]]
+name = "sparkle2evo.exe"
+type = "Game"
+
+[[rule]]
+name = "Spark The Battle Dog.exe"
+type = "Game"
+
+[[rule]]
+name = "Sparta.exe"
+type = "Game"
+
+[[rule]]
+name = "SpeedDiplomacy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpeedDiplomacy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SpecOpsTheLine.exe"
+type = "Game"
+
+[[rule]]
+name = "Spectralia.exe"
+type = "Game"
+
+[[rule]]
+name = "FPH SpedV.exe"
+type = "Game"
+
+[[rule]]
+name = "Speedball.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Speedball-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SKGame.exe"
+type = "Game"
+
+[[rule]]
+name = "SpeedRunners.exe"
+type = "Game"
+
+[[rule]]
+name = "SC26.exe"
+type = "Game"
+
+[[rule]]
+name = "SCM.exe"
+type = "Game"
+
+[[rule]]
+name = "SpellcastersChronicles.exe"
+type = "Game"
+
+[[rule]]
+name = "Spellcaster University.exe"
+type = "Game"
+
+[[rule]]
+name = "spellforce2.exe"
+type = "Game"
+
+[[rule]]
+name = "SF3LegacyLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "SFCoE.exe"
+type = "Game"
+
+[[rule]]
+name = "SpellForce.exe"
+type = "Game"
+
+[[rule]]
+name = "spellmasons.exe"
+type = "Game"
+
+[[rule]]
+name = "SpellRogue.exe"
+type = "Game"
+
+[[rule]]
+name = "Spellstone.exe"
+type = "Game"
+
+[[rule]]
+name = "Spelunky.exe"
+type = "Game"
+
+[[rule]]
+name = "Spel2.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiderHeckApp.exe"
+type = "Game"
+
+[[rule]]
+name = "ProVolley.exe"
+type = "Game"
+
+[[rule]]
+name = "Spilled!.exe"
+type = "Game"
+
+[[rule]]
+name = "Spin Hero.exe"
+type = "Game"
+
+[[rule]]
+name = "SPINNERS.exe"
+type = "Game"
+
+[[rule]]
+name = "SpinRhythm.exe"
+type = "Game"
+
+[[rule]]
+name = "SpinTires.exe"
+type = "Game"
+
+[[rule]]
+name = "Spiral Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiritCity.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpiritCity-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Spiritfall.exe"
+type = "Game"
+
+[[rule]]
+name = "Spiritfarer.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiritIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "SOTI.exe"
+type = "Game"
+
+[[rule]]
+name = "Infused.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Infused-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SOTN2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SOTN2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "出马.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiritRealmWorkShop.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "X_Game.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "X_Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiritRealmWorkShop-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Spirittea.exe"
+type = "Game"
+
+[[rule]]
+name = "SpiritValley.exe"
+type = "Game"
+
+[[rule]]
+name = "spite.exe"
+type = "Game"
+
+[[rule]]
+name = "Splatter_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Splendor.exe"
+type = "Game"
+
+[[rule]]
+name = "SplitFiction.exe"
+type = "Game"
+
+[[rule]]
+name = "PortalWars-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PortalWars2Client-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "anticheat.x64.redKard.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SplitSecond.exe"
+type = "Game"
+
+[[rule]]
+name = "Spoiler Alert.exe"
+type = "Game"
+
+[[rule]]
+name = "spoko&poko.exe"
+type = "Game"
+
+[[rule]]
+name = "SpongeBob_BFBB_R.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pineapple-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CosmicShake.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CosmicShake-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ghost-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Spooky Milk Life.exe"
+type = "Game"
+
+[[rule]]
+name = "SPOOKY.exe"
+type = "Game"
+
+[[rule]]
+name = "SpookyUnity.exe"
+type = "Game"
+
+[[rule]]
+name = "Sports Card Shop Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Sprawl.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Sprawl-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SprayPaintSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Sprocket.exe"
+type = "Game"
+
+[[rule]]
+name = "SPYxANYA.exe"
+type = "Game"
+
+[[rule]]
+name = "spyparty.exe"
+type = "Game"
+
+[[rule]]
+name = "Spyro-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Spyro.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SquadGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "squad_launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PostScriptum.exe"
+type = "Game"
+
+[[rule]]
+name = "SquadGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Square Brawl.exe"
+type = "Game"
+
+[[rule]]
+name = "Squeakross.exe"
+type = "Game"
+
+[[rule]]
+name = "SquirrelGun.exe"
+type = "Game"
+
+[[rule]]
+name = "srpgstudio.exe"
+type = "Game"
+
+[[rule]]
+name = "game_s.exe"
+type = "Game"
+
+[[rule]]
+name = "stackflow.exe"
+type = "Game"
+
+[[rule]]
+name = "Stack.exe"
+type = "Game"
+
+[[rule]]
+name = "Stacklands.exe"
+type = "Game"
+
+[[rule]]
+name = "StackToAscension_PC.exe"
+type = "Game"
+
+[[rule]]
+name = "StafferCase.exe"
+type = "Game"
+
+[[rule]]
+name = "stalcraftw.exe"
+type = "Game"
+
+[[rule]]
+name = "Stalker2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Stalker2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AnomalyDX11AVX.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX11.exe"
+type = "Game"
+
+[[rule]]
+name = "VerifiedDX11.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX10AVX.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX10.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX9AVX.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX9.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX8AVX.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyDX8.exe"
+type = "Game"
+
+[[rule]]
+name = "AnomalyLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "CryRayEngineX64.exe"
+type = "Game"
+
+[[rule]]
+name = "XR_3DA.exe"
+type = "Game"
+
+[[rule]]
+name = "Standable.exe"
+type = "Game"
+
+[[rule]]
+name = "STANDBOX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "STANDBOX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "StarBirds.exe"
+type = "Game"
+
+[[rule]]
+name = "Starblast.exe"
+type = "Game"
+
+[[rule]]
+name = "starbound.exe"
+type = "Game"
+
+[[rule]]
+name = "starbound_server.exe"
+type = "Service"
+
+[[rule]]
+name = "mvmmoclient.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Chef 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Chef.exe"
+type = "Game"
+
+[[rule]]
+name = "StarCitizen.exe"
+type = "Game"
+
+[[rule]]
+name = "StarcomNexus.exe"
+type = "Game"
+
+[[rule]]
+name = "Starcom Unknown Space.exe"
+type = "Game"
+
+[[rule]]
+name = "StarControl_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "StarControl_Vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "Stardeus.exe"
+type = "Game"
+
+[[rule]]
+name = "Stardew Valley.exe"
+type = "Game"
+
+[[rule]]
+name = "Stardom3.exe"
+type = "Game"
+
+[[rule]]
+name = "StarDrive.exe"
+type = "Game"
+
+[[rule]]
+name = "SD2.exe"
+type = "Game"
+
+[[rule]]
+name = "StarDust_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "StarDynasties.exe"
+type = "Game"
+
+[[rule]]
+name = "Starfield.exe"
+type = "Game"
+
+[[rule]]
+name = "StarFire.exe"
+type = "Game"
+
+[[rule]]
+name = "Untitled_Space_Game.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Untitled_Space_Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "StarFringe.exe"
+type = "Game"
+
+[[rule]]
+name = "Starion.exe"
+type = "Game"
+
+[[rule]]
+name = "StarLusts.exe"
+type = "Game"
+
+[[rule]]
+name = "StarMade-Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "StarMade-Starter.exe"
+type = "Game"
+
+[[rule]]
+name = "starmade-launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "starmerchant.exe"
+type = "Game"
+
+[[rule]]
+name = "ILLSpace.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ILLSpace-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SO6.exe"
+type = "Game"
+
+[[rule]]
+name = "StarOceanTheLastHope.exe"
+type = "Game"
+
+[[rule]]
+name = "SO2R.exe"
+type = "Game"
+
+[[rule]]
+name = "Star of Providence.exe"
+type = "Game"
+
+[[rule]]
+name = "StarpointGemini2.exe"
+type = "Game"
+
+[[rule]]
+name = "StarpointGemini2_win7.exe"
+type = "Game"
+
+[[rule]]
+name = "StarpointGeminiWarlords.exe"
+type = "Game"
+
+[[rule]]
+name = "StarRealms.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Renegades.exe"
+type = "Game"
+
+[[rule]]
+name = "starrenegades.exe"
+type = "Game"
+
+[[rule]]
+name = "StarRuptureGameSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "StarRuptureGameSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StarsandIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "StarSavior.exe"
+type = "Game"
+
+[[rule]]
+name = "Starseeker.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Starseeker-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Starship EVO.exe"
+type = "Game"
+
+[[rule]]
+name = "Yakisoba.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Yakisoba-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Starship Troopers.exe"
+type = "Game"
+
+[[rule]]
+name = "StarshipTroopers_UBW.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StarshipTroopers_UBW-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "sis64.exe"
+type = "Game"
+
+[[rule]]
+name = "sis.exe"
+type = "Game"
+
+[[rule]]
+name = "StarsOfIcarus.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Sonata.exe"
+type = "Game"
+
+[[rule]]
+name = "patchbot.exe"
+type = "Game"
+
+[[rule]]
+name = "so7.exe"
+type = "Game"
+
+[[rule]]
+name = "StarTradersFrontiersMods.exe"
+type = "Game"
+
+[[rule]]
+name = "StarTradersFrontiers.exe"
+type = "Game"
+
+[[rule]]
+name = "hornblower_RD.exe"
+type = "Game"
+
+[[rule]]
+name = "infinite.exe"
+type = "Game"
+
+[[rule]]
+name = "GameClient.exe"
+type = "Game"
+
+[[rule]]
+name = "StarTrekOutpostsUnknown.exe"
+type = "Game"
+
+[[rule]]
+name = "Timelines.exe"
+type = "Game"
+
+[[rule]]
+name = "STVoyager.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "STVoyager-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Trucker.exe"
+type = "Game"
+
+[[rule]]
+name = "StartupCompany.exe"
+type = "Game"
+
+[[rule]]
+name = "StarVaders.exe"
+type = "Game"
+
+[[rule]]
+name = "Star Valor.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarsbattlefronttrial.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarsbattlefront.exe"
+type = "Game"
+
+[[rule]]
+name = "battlefront.exe"
+type = "Game"
+
+[[rule]]
+name = "Battlefront.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarsbattlefrontii.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarsbattlefrontii_trial.exe"
+type = "Game"
+
+[[rule]]
+name = "BattlefrontII.exe"
+type = "Game"
+
+[[rule]]
+name = "TangoPC.exe"
+type = "Game"
+
+[[rule]]
+name = "DARK.EXE"
+type = "Game"
+
+[[rule]]
+name = "khonsu_Shipping_Steam_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "StarWarsG.exe"
+type = "Game"
+
+[[rule]]
+name = "runme2.exe"
+type = "Game"
+
+[[rule]]
+name = "battlegrounds_x1.exe"
+type = "Game"
+
+[[rule]]
+name = "Battlegrounds.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarsjedifallenorder.exe"
+type = "Game"
+
+[[rule]]
+name = "JediKnight.EXE"
+type = "Game"
+
+[[rule]]
+name = "Jedi.EXE"
+type = "Game"
+
+[[rule]]
+name = "jk2mp.exe"
+type = "Game"
+
+[[rule]]
+name = "jk2sp.exe"
+type = "Game"
+
+[[rule]]
+name = "jamp.exe"
+type = "Game"
+
+[[rule]]
+name = "jasp.exe"
+type = "Game"
+
+[[rule]]
+name = "JediAcademy.exe"
+type = "Game"
+
+[[rule]]
+name = "SwGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JediSurvivor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "swkotor.exe"
+type = "Game"
+
+[[rule]]
+name = "swkotor2.exe"
+type = "Game"
+
+[[rule]]
+name = "Outlaws.exe"
+type = "Game"
+
+[[rule]]
+name = "REBEXE.EXE"
+type = "Game"
+
+[[rule]]
+name = "SWRepublicCommando.exe"
+type = "Game"
+
+[[rule]]
+name = "starwarssquadrons.exe"
+type = "Game"
+
+[[rule]]
+name = "SWTFU2.exe"
+type = "Game"
+
+[[rule]]
+name = "SWTFU.exe"
+type = "Game"
+
+[[rule]]
+name = "swtor.exe"
+type = "Game"
+
+[[rule]]
+name = "Stash.exe"
+type = "Game"
+
+[[rule]]
+name = "STASIS2.exe"
+type = "Game"
+
+[[rule]]
+name = "StateOfDecay2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StateOfDecay2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "State of War.exe"
+type = "Game"
+
+[[rule]]
+name = "State of War Warmonger.exe"
+type = "Game"
+
+[[rule]]
+name = "Static Dread.exe"
+type = "Game"
+
+[[rule]]
+name = "rocketstation.exe"
+type = "Game"
+
+[[rule]]
+name = "StationToStation.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StationToStation-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Staxel.ModManager.exe"
+type = "Game"
+
+[[rule]]
+name = "StaxelCE.exe"
+type = "Game"
+
+[[rule]]
+name = "Staxel.SteamLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Staxel.ServerWizard.exe"
+type = "Service"
+
+[[rule]]
+name = "sogame.exe"
+type = "Game"
+
+[[rule]]
+name = "sogame.host.exe"
+type = "Game"
+
+[[rule]]
+name = "Stay out of the House.exe"
+type = "Game"
+
+[[rule]]
+name = "STCC_Demo_Dedicated_Steam.exe"
+type = "Service"
+
+[[rule]]
+name_regex = '^StealthBastard\[Steam\]\.exe$'
+type = "Game"
+
+[[rule]]
+name = "atg-steam-engine-demo.exe"
+type = "Game"
+
+[[rule]]
+name = "devkit-gui.exe"
+type = "Game"
+
+[[rule]]
+name = "vrstartup.exe"
+type = "Game"
+
+[[rule]]
+name = "vrmonitor.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamWorld Build.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamWorldDig.exe"
+type = "Game"
+
+[[rule]]
+name = "Dig2.exe"
+type = "Game"
+
+[[rule]]
+name = "Heist.exe"
+type = "Game"
+
+[[rule]]
+name = "SteamWorld Heist 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Quest.exe"
+type = "Game"
+
+[[rule]]
+name = "Steel Artery Train City Builder.exe"
+type = "Game"
+
+[[rule]]
+name = "SteelDivision2.exe"
+type = "Game"
+
+[[rule]]
+name = "SteelDivision.exe"
+type = "Game"
+
+[[rule]]
+name = "SteelRats.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SteelRats-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Steelrising.exe"
+type = "Game"
+
+[[rule]]
+name = "steelstorm.exe"
+type = "Game"
+
+[[rule]]
+name = "steelstorm-dedicated.exe"
+type = "Game"
+
+[[rule]]
+name = "SteelStrider.exe"
+type = "Game"
+
+[[rule]]
+name = "steep.exe"
+type = "Game"
+
+[[rule]]
+name = "Stella_of_The_End.exe"
+type = "Game"
+
+[[rule]]
+name = "StellarHub.exe"
+type = "Game"
+
+[[rule]]
+name = "stellaris.exe"
+type = "Game"
+
+[[rule]]
+name = "StellarTactics.exe"
+type = "Game"
+
+[[rule]]
+name = "StellaSora.exe"
+type = "Game"
+
+[[rule]]
+name = "Sausage.exe"
+type = "Game"
+
+[[rule]]
+name = "StepsofDebauchery.exe"
+type = "Game"
+
+[[rule]]
+name = "StickFight.exe"
+type = "Game"
+
+[[rule]]
+name = "Stick It To The Stickman.exe"
+type = "Game"
+
+[[rule]]
+name = "speak.exe"
+type = "Game"
+
+[[rule]]
+name = "Stickman Trenches.exe"
+type = "Game"
+
+[[rule]]
+name = "StickyBusiness.exe"
+type = "Game"
+
+[[rule]]
+name = "StillWakesTheDeep.exe"
+type = "Game"
+
+[[rule]]
+name = "Stocks.exe"
+type = "Game"
+
+[[rule]]
+name = "Stolen Realm.exe"
+type = "Game"
+
+[[rule]]
+name = "Stolen Realm Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "Stonehearth.exe"
+type = "Game"
+
+[[rule]]
+name = "StoneShard.exe"
+type = "Game"
+
+[[rule]]
+name = "Stoneshard Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "StoneSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StoneSImulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Stone Story.exe"
+type = "Game"
+
+[[rule]]
+name = "Stonewards Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "STONKS-9800.exe"
+type = "Game"
+
+[[rule]]
+name = "Storage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Storage-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Storage Hustle.exe"
+type = "Game"
+
+[[rule]]
+name = "Storebound.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EmbersSauce-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Stormbound.exe"
+type = "Game"
+
+[[rule]]
+name = "Stormgate.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Stormgate-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "sop_setup.exe"
+type = "Game"
+
+[[rule]]
+name = "StormStrikerClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StormStrikerClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "stormworks64.exe"
+type = "Game"
+
+[[rule]]
+name = "STORRORParkourPRO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "STORRORParkourPRO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SOSAWLLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "STORY OF SEASONS A Wonderful Life.exe"
+type = "Game"
+
+[[rule]]
+name = "SOSFoMTLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "STORY OF SEASONS Friends of Mineral Town.exe"
+type = "Game"
+
+[[rule]]
+name = "STORY OF SEASONS Friends of Mineral Town_Compatibility.exe"
+type = "Game"
+
+[[rule]]
+name = "SOSGrandBazaar.exe"
+type = "Game"
+
+[[rule]]
+name = "FO.exe"
+type = "Game"
+
+[[rule]]
+name = "SOSPoOTLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "STORY OF SEASONS Pioneers of Olive Town.exe"
+type = "Game"
+
+[[rule]]
+name = "Storyteller.exe"
+type = "Game"
+
+[[rule]]
+name = "STRAFTAT.exe"
+type = "Game"
+
+[[rule]]
+name = "StrandedSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Stranded_Deep_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Stranded_Deep_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Stranded_Deep.exe"
+type = "Game"
+
+[[rule]]
+name = "StrandedInSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "StrandedInTime_Win.exe"
+type = "Game"
+
+[[rule]]
+name = "Strange Antiquities.exe"
+type = "Game"
+
+[[rule]]
+name = "StrangeBrigade.exe"
+type = "Game"
+
+[[rule]]
+name = "StrangeBrigade_DX12.exe"
+type = "Game"
+
+[[rule]]
+name = "StrangeBrigade_Vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "Strange Horticulture.exe"
+type = "Game"
+
+[[rule]]
+name = "Strange Jigsaws.exe"
+type = "Game"
+
+[[rule]]
+name = "SOPFFO.exe"
+type = "Game"
+
+[[rule]]
+name = "Strange Seed.exe"
+type = "Game"
+
+[[rule]]
+name = "SC3-Civil War.exe"
+type = "Game"
+
+[[rule]]
+name = "SC3-WWI.exe"
+type = "Game"
+
+[[rule]]
+name = "SC3-WWII War in Europe.exe"
+type = "Game"
+
+[[rule]]
+name = "SC3-WWII World at War.exe"
+type = "Game"
+
+[[rule]]
+name = "setup_swie.exe"
+type = "Game"
+
+[[rule]]
+name = "swie.exe"
+type = "Game"
+
+[[rule]]
+name = "Stray.exe"
+type = "Game"
+
+[[rule]]
+name = "Strayed.exe"
+type = "Game"
+
+[[rule]]
+name = "StrayGods.exe"
+type = "Game"
+
+[[rule]]
+name = "Stray Path.exe"
+type = "Game"
+
+[[rule]]
+name = "StreamAvatars.exe"
+type = "Game"
+
+[[rule]]
+name = "Streamer Life Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Streamer Life Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Streamline.exe"
+type = "Game"
+
+[[rule]]
+name = "SF30thAnniversaryCollection.exe"
+type = "Game"
+
+[[rule]]
+name = "StreetFighterIV.exe"
+type = "Game"
+
+[[rule]]
+name = "SF4Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "StreetFighterV.exe"
+type = "Game"
+
+[[rule]]
+name = "SFTK.exe"
+type = "Game"
+
+[[rule]]
+name = "StreetLegal_Redline.exe"
+type = "Game"
+
+[[rule]]
+name = "WorkshopInstaller.exe"
+type = "Game"
+
+[[rule]]
+name = "SRS.exe"
+type = "Game"
+
+[[rule]]
+name = "streetschaos.exe"
+type = "Game"
+
+[[rule]]
+name = "SOR4.exe"
+type = "Game"
+
+[[rule]]
+name = "StreetsOfRogue.exe"
+type = "Game"
+
+[[rule]]
+name = "StreetsOfRogue32.exe"
+type = "Game"
+
+[[rule]]
+name = "Strider.exe"
+type = "Game"
+
+[[rule]]
+name = "strife.exe"
+type = "Game"
+
+[[rule]]
+name = "Strike Force Heroes.exe"
+type = "Game"
+
+[[rule]]
+name = "StrikeForce Kitty.exe"
+type = "Game"
+
+[[rule]]
+name = "UFG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UFG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ssz.exe"
+type = "Game"
+
+[[rule]]
+name = "SSZ.exe"
+type = "Game"
+
+[[rule]]
+name = "strikey_sisters.exe"
+type = "Game"
+
+[[rule]]
+name = "Strinova.exe"
+type = "Game"
+
+[[rule]]
+name = "RoE.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold2.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold3.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold4.exe"
+type = "Game"
+
+[[rule]]
+name = "Crusader2.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold Crusader Definitive Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold_Crusader_Extreme.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold Crusader.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold 1 Definitive Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "Stronghold.exe"
+type = "Game"
+
+[[rule]]
+name = "StrongholdKingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "StrongholdLegends.exe"
+type = "Game"
+
+[[rule]]
+name = "StrongholdWarlords.exe"
+type = "Game"
+
+[[rule]]
+name = "Struggling.exe"
+type = "Game"
+
+[[rule]]
+name = "StubbsTheZombie.exe"
+type = "Game"
+
+[[rule]]
+name = "StubbsTheZombieSub.exe"
+type = "Game"
+
+[[rule]]
+name = "LoopOdyssey.exe"
+type = "Game"
+
+[[rule]]
+name = "Stumble Guys.exe"
+type = "Game"
+
+[[rule]]
+name = "STUNTBOOST.exe"
+type = "Game"
+
+[[rule]]
+name = "STYGIAN.exe"
+type = "Game"
+
+[[rule]]
+name = "Styx3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Styx3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "StyxGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Styx2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Styx2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sublight.exe"
+type = "Game"
+
+[[rule]]
+name = "Subliminal.exe"
+type = "Game"
+
+[[rule]]
+name = "Subnautica.exe"
+type = "Game"
+
+[[rule]]
+name = "Subnautica2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Subnautica2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SubnauticaZero.exe"
+type = "Game"
+
+[[rule]]
+name = "subrosa.exe"
+type = "Game"
+
+[[rule]]
+name = "Subsistence.exe"
+type = "Game"
+
+[[rule]]
+name = "Continuum.exe"
+type = "Game"
+
+[[rule]]
+name = "Adobe Substance 3D Painter Beta.exe"
+type = "Game"
+
+[[rule]]
+name = "Subverse.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Subverse-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SubwaySim2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SubwaySim2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SuccubusAffection.exe"
+type = "Game"
+
+[[rule]]
+name = "SuccubusCafe.exe"
+type = "Game"
+
+[[rule]]
+name = "SuccubusSuccessor.exe"
+type = "Game"
+
+[[rule]]
+name = "SuddenStrike4.exe"
+type = "Game"
+
+[[rule]]
+name = "Sudden Strike 5.exe"
+type = "Game"
+
+[[rule]]
+name = "qed.exe"
+type = "Game"
+
+[[rule]]
+name = "game_exe.exe"
+type = "Game"
+
+[[rule]]
+name = "GAME_EXE.EXE"
+type = "Game"
+
+[[rule]]
+name = "QED.EXE"
+type = "Game"
+
+[[rule]]
+name = "sudocats.exe"
+type = "Game"
+
+[[rule]]
+name = "Sudoku Universe.exe"
+type = "Game"
+
+[[rule]]
+name = "Sugardew Island.exe"
+type = "Game"
+
+[[rule]]
+name = "SuicideGuy.exe"
+type = "Game"
+
+[[rule]]
+name = "SuicideSquad_KTJL.exe"
+type = "Game"
+
+[[rule]]
+name = "Suikoden I and II HD Remaster.exe"
+type = "Game"
+
+[[rule]]
+name = "ThinWick.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ThinWick-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Sulfur.exe"
+type = "Game"
+
+[[rule]]
+name = "Sultan's Game.exe"
+type = "Game"
+
+[[rule]]
+name = "SumerianSix.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SumerianSix-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Summa Expeditionis.exe"
+type = "Game"
+
+[[rule]]
+name = "Summer at Smile Cafe.exe"
+type = "Game"
+
+[[rule]]
+name = "SummerClover.exe"
+type = "Game"
+
+[[rule]]
+name = "SUMMERHOUSE.exe"
+type = "Game"
+
+[[rule]]
+name = "Summer.exe"
+type = "Game"
+
+[[rule]]
+name = "SummerPocketsRB.exe"
+type = "Game"
+
+[[rule]]
+name = "SummersGone_Season1_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "SummonersWar.exe"
+type = "Game"
+
+[[rule]]
+name = "Chronicles.exe"
+type = "Game"
+
+[[rule]]
+name = "RUSH.exe"
+type = "Game"
+
+[[rule]]
+name = "Sundered.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunderfolk.exe"
+type = "Game"
+
+[[rule]]
+name = "Sun Haven.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunken Engine.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunkenland.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunless Sea.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunless Skies.exe"
+type = "Game"
+
+[[rule]]
+name = "SunsetHills.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunset.exe"
+type = "Game"
+
+[[rule]]
+name = "Sunset Summit.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Alloy Crush.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Animal Royale.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Auto Pets.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPERBALL.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Battle Golf.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPER BOMBERMAN COLLECTION.exe"
+type = "Game"
+
+[[rule]]
+name = "swordandsworcery_pc.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Bunny Man.exe"
+type = "Game"
+
+[[rule]]
+name = "Supercar Collection Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Chicken Jumper.exe"
+type = "Game"
+
+[[rule]]
+name = "supercratebox.exe"
+type = "Game"
+
+[[rule]]
+name = "Rhythm Castle.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Crazy Rhythm Castle.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Dark Deception.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPERDITROXXL.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UE4Game-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SDBHeroes_WorldMission.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Fantasy Kingdom.exe"
+type = "Game"
+
+[[rule]]
+name = "Superfighters Deluxe Server.exe"
+type = "Service"
+
+[[rule]]
+name = "Superfighters Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "superflight.exe"
+type = "Game"
+
+[[rule]]
+name = "Superhero Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "superhexagon.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPERHOT.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPERHOTMCD.exe"
+type = "Game"
+
+[[rule]]
+name = "SHMCD.exe"
+type = "Game"
+
+[[rule]]
+name = "SUPERHOTVR.exe"
+type = "Game"
+
+[[rule]]
+name = "SHODN.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Jigsaw Puzzle Generations.exe"
+type = "Game"
+
+[[rule]]
+name = "SuperliminalSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "SLT.exe"
+type = "Game"
+
+[[rule]]
+name = "Supermarket Chaos.exe"
+type = "Game"
+
+[[rule]]
+name = "Supermarket Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Supermarket Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "Supermarket Together.exe"
+type = "Game"
+
+[[rule]]
+name = "SuperMeatBoy.exe"
+type = "Game"
+
+[[rule]]
+name = "SMB.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SMB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SMBForeverEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "SuperMeatBoyForever.exe"
+type = "Game"
+
+[[rule]]
+name = "MBS.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Mining Mechs.exe"
+type = "Game"
+
+[[rule]]
+name = "smbbm.exe"
+type = "Game"
+
+[[rule]]
+name = "SuperNaughtyMaid!2.eXe"
+type = "Game"
+
+[[rule]]
+name = "joshua.exe"
+type = "Game"
+
+[[rule]]
+name = "srw30.exe"
+type = "Game"
+
+[[rule]]
+name = "SRWV.EXE"
+type = "Game"
+
+[[rule]]
+name = "SRWX.EXE"
+type = "Game"
+
+[[rule]]
+name = "SUPER ROBOT WARS Y.exe"
+type = "Game"
+
+[[rule]]
+name = "SuperSanctumTD.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Sus.exe"
+type = "Game"
+
+[[rule]]
+name = "supertux2.exe"
+type = "Game"
+
+[[rule]]
+name = "Super Woden Rally Edge.exe"
+type = "Game"
+
+[[rule]]
+name = "Supraland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Supraland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SupralandSIU.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SupralandSIU-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Supraworld.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Supraworld-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Supremacy 1914.exe"
+type = "Game"
+
+[[rule]]
+name = "SupremeCommander2.exe"
+type = "Game"
+
+[[rule]]
+name = "SupremeRuler2030.exe"
+type = "Game"
+
+[[rule]]
+name = "SupremeRulerUltimate.exe"
+type = "Game"
+
+[[rule]]
+name = "SurfsUp.exe"
+type = "Game"
+
+[[rule]]
+name = "ss2013.exe"
+type = "Game"
+
+[[rule]]
+name = "Surgeon Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "SurrounDead.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SurrounDead-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Survival Fountain of Youth.exe"
+type = "Game"
+
+[[rule]]
+name = "Survivalist Invisible Strain.exe"
+type = "Game"
+
+[[rule]]
+name = "STF.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "STF-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SurviveTheNights_Win.exe"
+type = "Game"
+
+[[rule]]
+name = "MarsSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Mars.exe"
+type = "Game"
+
+[[rule]]
+name = "SomewhereIBelong.exe"
+type = "Game"
+
+[[rule]]
+name = "Suspects.exe"
+type = "Game"
+
+[[rule]]
+name = "Suzerain.exe"
+type = "Game"
+
+[[rule]]
+name = "Svarog's Dream.exe"
+type = "Game"
+
+[[rule]]
+name = "svends.exe"
+type = "Game"
+
+[[rule]]
+name = "svencoop.exe"
+type = "Game"
+
+[[rule]]
+name = "SVFI.Community.exe"
+type = "Game"
+
+[[rule]]
+name = "SVFI.Professional.exe"
+type = "Game"
+
+[[rule]]
+name = "SWAPMEAT.exe"
+type = "Game"
+
+[[rule]]
+name = "Swarm Sim.exe"
+type = "Game"
+
+[[rule]]
+name = "swat.exe"
+type = "Game"
+
+[[rule]]
+name = "SWATCommander.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SWATCommander-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SWATCommanderPrologue.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SWATCommanderPrologue-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SwayingGirl.exe"
+type = "Game"
+
+[[rule]]
+name = "SweatShop.exe"
+type = "Game"
+
+[[rule]]
+name = "Sweet Transit.exe"
+type = "Game"
+
+[[rule]]
+name = "swineHD.exe"
+type = "Game"
+
+[[rule]]
+name = "swine.exe"
+type = "Game"
+
+[[rule]]
+name = "PalWorks.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal2.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal2_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal3Works.exe"
+type = "Game"
+
+[[rule]]
+name = "PAL3.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal4Revoke.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal5.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal5Q.exe"
+type = "Game"
+
+[[rule]]
+name = "Pal7.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pal7-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "palinn2.exe"
+type = "Game"
+
+[[rule]]
+name = "sao_al.exe"
+type = "Game"
+
+[[rule]]
+name = "SAOFB.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SAOFB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SAOFD.exe"
+type = "Game"
+
+[[rule]]
+name = "sao_hr.exe"
+type = "Game"
+
+[[rule]]
+name = "SAOIF.exe"
+type = "Game"
+
+[[rule]]
+name = "sao_lr.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "sao_lr-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SAOLS.exe"
+type = "Game"
+
+[[rule]]
+name = "SAOHF.exe"
+type = "Game"
+
+[[rule]]
+name = "Swordhaven.exe"
+type = "Game"
+
+[[rule]]
+name = "SwordOfTheSea.exe"
+type = "Game"
+
+[[rule]]
+name = "Sword of the Stars.exe"
+type = "Game"
+
+[[rule]]
+name = "ThePit.exe"
+type = "Game"
+
+[[rule]]
+name = "Swords and Sandals Classic Collection.exe"
+type = "Game"
+
+[[rule]]
+name = "Swords and Soldiers.exe"
+type = "Game"
+
+[[rule]]
+name = "Swords & Souls Neverseen.exe"
+type = "Game"
+
+[[rule]]
+name = "SwordWithSauce.exe"
+type = "Game"
+
+[[rule]]
+name = "SWORN.exe"
+type = "Game"
+
+[[rule]]
+name = "Syberia.exe"
+type = "Game"
+
+[[rule]]
+name = "Hopital.exe"
+type = "Game"
+
+[[rule]]
+name = "Syberia3.exe"
+type = "Game"
+
+[[rule]]
+name = "Syberia2.exe"
+type = "Game"
+
+[[rule]]
+name = "SyberiaHD.exe"
+type = "Game"
+
+[[rule]]
+name = "SyberiaTWB.exe"
+type = "Game"
+
+[[rule]]
+name = "Symphony.exe"
+type = "Game"
+
+[[rule]]
+name = "steamshim.exe"
+type = "Game"
+
+[[rule]]
+name = "SINClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SINClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Synergism-win-x64.exe"
+type = "Game"
+
+[[rule]]
+name = "synergy.exe"
+type = "Game"
+
+[[rule]]
+name = "Synergy.exe"
+type = "Game"
+
+[[rule]]
+name = "Synthetik2.exe"
+type = "Game"
+
+[[rule]]
+name = "SYNTHETIK Arena.exe"
+type = "Game"
+
+[[rule]]
+name = "SYNTHETIK.exe"
+type = "Game"
+
+[[rule]]
+name = "SyrianWarfare.exe"
+type = "Game"
+
+[[rule]]
+name = "SystemReShock-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SystemShock.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SS2.exe"
+type = "Game"
+
+[[rule]]
+name = "hathor_Shipping_PlayFab_Steam_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "SystemShock2Remastered.exe"
+type = "Game"

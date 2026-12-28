@@ -1,0 +1,7 @@
+[[rule]]
+name = "cups-browsed"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cupsd"
+type = "BG_CPUIO"

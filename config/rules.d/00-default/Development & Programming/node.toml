@@ -1,0 +1,3 @@
+[[rule]]
+name = "node"
+type = "BG_CPUIO"

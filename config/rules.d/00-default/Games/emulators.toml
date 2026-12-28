@@ -1,0 +1,159 @@
+[[rule]]
+name = "fs-uae"
+type = "Game"
+
+[[rule]]
+name = "fs-uae-devel"
+type = "Game"
+
+[[rule]]
+name = "xemu"
+type = "Game"
+
+[[rule]]
+name = "xenia.exe"
+type = "Game"
+
+[[rule]]
+name = "xenia_canary.exe"
+type = "Game"
+
+[[rule]]
+name = "xenia_canary"
+type = "Game"
+
+[[rule]]
+name = "bsnes"
+type = "Game"
+
+[[rule]]
+name = "dolphin-emu"
+type = "Game"
+
+[[rule]]
+name = "cemu"
+type = "Game"
+
+[[rule]]
+name = "cen64"
+type = "Game"
+
+[[rule]]
+name = "cen64-qt"
+type = "Game"
+
+[[rule]]
+name = "RMG"
+type = "Game"
+
+[[rule]]
+name = "melonDS"
+type = "Game"
+
+[[rule]]
+name = "suyu"
+type = "Game"
+
+[[rule]]
+name = "yuzu"
+type = "Game"
+
+[[rule]]
+name = "eden"
+type = "Game"
+
+[[rule]]
+name = "ryujinx"
+type = "Game"
+
+[[rule]]
+name = "retroarch"
+type = "Game"
+
+[[rule]]
+name = "mame"
+type = "Game"
+
+[[rule]]
+name = "sdlmame"
+type = "Game"
+
+[[rule]]
+name = "mednafen"
+type = "Game"
+
+[[rule]]
+name = "mesen"
+type = "Game"
+
+[[rule]]
+name = "mesen-git"
+type = "Game"
+
+[[rule]]
+name = "ruffle"
+type = "Game"
+
+[[rule]]
+name = "easyrpg-player"
+type = "Game"
+
+[[rule]]
+name = "higan"
+type = "Game"
+
+[[rule]]
+name = "scummvm"
+type = "Game"
+
+[[rule]]
+name = "dosbox"
+type = "Game"
+
+[[rule]]
+name = "86Box"
+type = "Game"
+
+[[rule]]
+name = "PCBox"
+type = "Game"
+
+[[rule]]
+name = "blastem"
+type = "Game"
+
+[[rule]]
+name = "redream"
+type = "Game"
+
+[[rule]]
+name = "DuckStation-x64"
+type = "Game"
+
+[[rule]]
+name = "rpcs3"
+type = "Game"
+
+[[rule]]
+name = "PPSSPPHeadless"
+type = "Game"
+
+[[rule]]
+name = "PPSSPPQt"
+type = "Game"
+
+[[rule]]
+name = "PPSSPPSDL"
+type = "Game"
+
+[[rule]]
+name = "pcsx2-qt"
+type = "Game"
+
+[[rule]]
+name = "shadps4"
+type = "Game"
+
+[[rule]]
+name = "shadPS4:Main"
+type = "Game"

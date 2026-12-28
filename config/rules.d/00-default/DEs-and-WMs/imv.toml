@@ -1,0 +1,19 @@
+[[rule]]
+name = "imv"
+type = "Image-View"
+
+[[rule]]
+name = "imv-x11"
+type = "Image-View"
+
+[[rule]]
+name = "imv-dir"
+type = "Image-View"
+
+[[rule]]
+name = "imv-msg"
+type = "Image-View"
+
+[[rule]]
+name = "imv-wayland"
+type = "Image-View"

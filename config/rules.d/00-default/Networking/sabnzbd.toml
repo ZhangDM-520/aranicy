@@ -1,0 +1,3 @@
+[[rule]]
+name = "SABnzbd.py"
+type = "BG_CPUIO"

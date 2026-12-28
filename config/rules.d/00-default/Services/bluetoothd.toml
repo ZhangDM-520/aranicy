@@ -1,0 +1,7 @@
+[[rule]]
+name = "bluetoothd"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "obexd"
+type = "BG_CPUIO"

@@ -1,0 +1,61 @@
+[types.BG_CPU]
+nice = 8
+sched = "idle"
+ioclass = "best-effort"
+
+[types.BG_CPUIO]
+nice = 10
+sched = "idle"
+ioclass = "idle"
+
+[types.Chat]
+nice = 3
+ioclass = "best-effort"
+ionice = 7
+
+[types.Doc-View]
+nice = -1
+
+[types.Game]
+nice = -6
+sched = "normal"
+ioclass = "best-effort"
+
+[types.Heavy_CPU]
+nice = 19
+ioclass = "best-effort"
+ionice = 7
+
+[types.IN_DIFF]
+nice = 1
+ioclass = "best-effort"
+ionice = 7
+
+[types.Image-View]
+nice = -1
+
+[types.Launcher]
+nice = 6
+sched = "normal"
+ioclass = "idle"
+
+[types.LowLatency_RT]
+nice = -18
+ioclass = "best-effort"
+
+[types.OOM_KILL]
+oom_score_adj = 1000
+
+[types.OOM_NO_KILL]
+oom_score_adj = -1000
+
+[types.Player-Audio]
+nice = -4
+
+[types.Player-Video]
+nice = -4
+
+[types.Service]
+nice = 12
+ioclass = "best-effort"
+ionice = 6

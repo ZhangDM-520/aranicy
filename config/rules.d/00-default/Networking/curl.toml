@@ -1,0 +1,3 @@
+[[rule]]
+name = "curl"
+type = "BG_CPUIO"

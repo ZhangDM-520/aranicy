@@ -1,0 +1,11 @@
+[[rule]]
+name = "gpu-screen-recorder"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "gsr-ui"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "gsr-game-tracker"
+type = "BG_CPUIO"

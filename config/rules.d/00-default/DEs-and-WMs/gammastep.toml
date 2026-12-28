@@ -1,0 +1,7 @@
+[[rule]]
+name = "gammastep"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gammastep-indicator"
+type = "BG_CPUIO"

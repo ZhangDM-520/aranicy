@@ -1,0 +1,127 @@
+[[rule]]
+name = "Khan"
+type = "Game"
+
+[[rule]]
+name = "vagante.bin"
+type = "Game"
+
+[[rule]]
+name = "Vagrus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "valheim.x86_64"
+type = "Game"
+
+[[rule]]
+name = "valheim_server.x86_64"
+type = "Service"
+
+[[rule]]
+name = "VtM Coteries of New York.x86_64"
+type = "Game"
+
+[[rule]]
+name = "VampireTherapist.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Vampy's Big Day"
+type = "Game"
+
+[[rule]]
+name = "vangers32"
+type = "Game"
+
+[[rule]]
+name = "vangers64"
+type = "Game"
+
+[[rule]]
+name = "cxsteamwrapper"
+type = "Game"
+
+[[rule]]
+name = "cxntlm_auth"
+type = "Game"
+
+[[rule]]
+name = "Vein"
+type = "Game"
+
+[[rule]]
+name = "VeinDemo-Linux-Test"
+type = "Game"
+
+[[rule]]
+name = "Verdun"
+type = "Game"
+
+[[rule]]
+name = "victoria3"
+type = "Game"
+
+[[rule]]
+name = "VictorVran"
+type = "Game"
+
+[[rule]]
+name = "vigil.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Vintagestory"
+type = "Game"
+
+[[rule]]
+name = "VintagestoryServer"
+type = "Service"
+
+[[rule]]
+name = "Viridi.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Viridi.x86"
+type = "Game"
+
+[[rule]]
+name = "Virtual Cottage_LINUX.x86_64"
+type = "Game"
+
+[[rule]]
+name = "VitalShell_Linux.exe.x86_64"
+type = "Game"
+
+[[rule]]
+name = "vkquake"
+type = "Game"
+
+[[rule]]
+name = "vkquake2"
+type = "Game"
+
+[[rule]]
+name = "Volcanoids.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Volgarr"
+type = "Game"
+
+[[rule]]
+name = "VoxelTycoon"
+type = "Game"
+
+[[rule]]
+name = "VRCVideoCacher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Mod Manager"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "VVVVVV"
+type = "Game"

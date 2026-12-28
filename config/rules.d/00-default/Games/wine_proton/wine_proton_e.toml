@@ -1,0 +1,1295 @@
+[[rule]]
+name = "WorldRise.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WorldRise-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EarnToDie_2.exe"
+type = "Game"
+
+[[rule]]
+name = "Earth2140.exe"
+type = "Game"
+
+[[rule]]
+name = "E2140.exe"
+type = "Game"
+
+[[rule]]
+name = "Earth2160Editor_START.exe"
+type = "Game"
+
+[[rule]]
+name = "Earth2160_START.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzle.exe"
+type = "Game"
+
+[[rule]]
+name = "EDF41.exe"
+type = "Game"
+
+[[rule]]
+name = "EDF5.exe"
+type = "Game"
+
+[[rule]]
+name = "EDF6.exe"
+type = "Game"
+
+[[rule]]
+name = "EDF-IA.exe"
+type = "Game"
+
+[[rule]]
+name = "LaunchGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EDFWB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "CollegeFB27.exe"
+type = "Game"
+
+[[rule]]
+name = "CollegeFB27_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "FC24_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "FC24.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA21.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA21_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA23_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA23.exe"
+type = "Game"
+
+[[rule]]
+name = "Madden25.exe"
+type = "Game"
+
+[[rule]]
+name = "Madden25_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "Madden26.exe"
+type = "Game"
+
+[[rule]]
+name = "Madden26_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "PGATour.exe"
+type = "Game"
+
+[[rule]]
+name = "PGATour_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "WRC.exe"
+type = "Game"
+
+[[rule]]
+name = "Eastshade.exe"
+type = "Game"
+
+[[rule]]
+name = "ehm.exe"
+type = "Game"
+
+[[rule]]
+name = "Eastward.exe"
+type = "Game"
+
+[[rule]]
+name = "EasyDeliveryCo.exe"
+type = "Game"
+
+[[rule]]
+name = "Easypose.exe"
+type = "Game"
+
+[[rule]]
+name = "EasyRed.exe"
+type = "Game"
+
+[[rule]]
+name = "Easy Red 2.exe"
+type = "Game"
+
+[[rule]]
+name = "yzLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Echocalypse.exe"
+type = "Game"
+
+[[rule]]
+name = "Elysium.exe"
+type = "Game"
+
+[[rule]]
+name = "Echoes.exe"
+type = "Game"
+
+[[rule]]
+name = "TheDarken.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheDarken-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EOTL.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EOTL-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Echoes of the Plum Grove.exe"
+type = "Game"
+
+[[rule]]
+name = "Greylock.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Greylock-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Eclipsium.exe"
+type = "Game"
+
+[[rule]]
+name = "Eco.exe"
+type = "Game"
+
+[[rule]]
+name = "E-commerce Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "eden_en.exe"
+type = "Game"
+
+[[rule]]
+name = "eden_pm_en.exe"
+type = "Game"
+
+[[rule]]
+name = "EdenGame.exe"
+type = "Game"
+
+[[rule]]
+name = "edge.exe"
+type = "Game"
+
+[[rule]]
+name = "EdgeOfEternity.exe"
+type = "Game"
+
+[[rule]]
+name = "EdgeOfSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "harvey.exe"
+type = "Game"
+
+[[rule]]
+name = "harvey64.exe"
+type = "Game"
+
+[[rule]]
+name = "Edna.exe"
+type = "Game"
+
+[[rule]]
+name = "Eets.exe"
+type = "Game"
+
+[[rule]]
+name = "eFootball.exe"
+type = "Game"
+
+[[rule]]
+name = "PES2020.exe"
+type = "Game"
+
+[[rule]]
+name = "PES2021.exe"
+type = "Game"
+
+[[rule]]
+name = "Egg.exe"
+type = "Game"
+
+[[rule]]
+name = "Egging On.exe"
+type = "Game"
+
+[[rule]]
+name = "Eggo.exe"
+type = "Game"
+
+[[rule]]
+name = "Eggstreme Farming Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Eggz.exe"
+type = "Game"
+
+[[rule]]
+name = "EiyudenChronicle.exe"
+type = "Game"
+
+[[rule]]
+name = "Eiyuden Chronicle Rising.exe"
+type = "Game"
+
+[[rule]]
+name = "Eldara.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectHonorClient.exe"
+type = "Game"
+
+[[rule]]
+name = "eldenring.exe"
+type = "Game"
+
+[[rule]]
+name = "nightreign.exe"
+type = "Game"
+
+[[rule]]
+name = "Elder Ring.exe"
+type = "Game"
+
+[[rule]]
+name = "Eldest Souls.exe"
+type = "Game"
+
+[[rule]]
+name = "Eldritch.exe"
+type = "Game"
+
+[[rule]]
+name = "Eldritch_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Electoral Carnage.exe"
+type = "Game"
+
+[[rule]]
+name = "Electrician.exe"
+type = "Game"
+
+[[rule]]
+name = "ElectronicSuperJoy.exe"
+type = "Game"
+
+[[rule]]
+name = "Elemental Girls.exe"
+type = "Game"
+
+[[rule]]
+name = "Elementallis.exe"
+type = "Game"
+
+[[rule]]
+name = "Elemental.exe"
+type = "Game"
+
+[[rule]]
+name = "E1.exe"
+type = "Game"
+
+[[rule]]
+name = "Element TD 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Elevator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Elevator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "pong_waves_vr.exe"
+type = "Game"
+
+[[rule]]
+name = "ELEX.exe"
+type = "Game"
+
+[[rule]]
+name = "ELEX2.exe"
+type = "Game"
+
+[[rule]]
+name = "Elin.exe"
+type = "Game"
+
+[[rule]]
+name = "EliteDangerous32.exe"
+type = "Game"
+
+[[rule]]
+name = "EliteDangerous64.exe"
+type = "Game"
+
+[[rule]]
+name = "Elminage.exe"
+type = "Game"
+
+[[rule]]
+name = "ESSTEAM.exe"
+type = "Game"
+
+[[rule]]
+name = "steam_launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "elsword_start.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Elven Assassin.exe"
+type = "Game"
+
+[[rule]]
+name = "EmberAndBlade.exe"
+type = "Game"
+
+[[rule]]
+name = "Emberbane.exe"
+type = "Game"
+
+[[rule]]
+name = "EmberKnights.exe"
+type = "Game"
+
+[[rule]]
+name = "EmberKnights_64.exe"
+type = "Game"
+
+[[rule]]
+name = "Embers Adrift.exe"
+type = "Game"
+
+[[rule]]
+name = "Emberward.exe"
+type = "Game"
+
+[[rule]]
+name = "FireProject.exe"
+type = "Game"
+
+[[rule]]
+name = "EMERGENCY.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EMERGENCY-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "em5_launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "emergency5.exe"
+type = "Game"
+
+[[rule]]
+name = "Em4.exe"
+type = "Game"
+
+[[rule]]
+name = "Emergency Cleanup Co.exe"
+type = "Game"
+
+[[rule]]
+name = "EmergeNYC.exe"
+type = "Game"
+
+[[rule]]
+name = "emily is away.exe"
+type = "Game"
+
+[[rule]]
+name = "Emily3.exe"
+type = "Game"
+
+[[rule]]
+name = "EmilyOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "EmilyIsAwayToo.exe"
+type = "Game"
+
+[[rule]]
+name = "emojicc.exe"
+type = "Game"
+
+[[rule]]
+name = "EmoteLab.exe"
+type = "Game"
+
+[[rule]]
+name = "EFS.exe"
+type = "Game"
+
+[[rule]]
+name = "Antique64.exe"
+type = "Game"
+
+[[rule]]
+name = "Antique.exe"
+type = "Game"
+
+[[rule]]
+name = "EmpireCombined.exe"
+type = "Game"
+
+[[rule]]
+name = "Empire Earth.exe"
+type = "Game"
+
+[[rule]]
+name = "EE-AOC.exe"
+type = "Game"
+
+[[rule]]
+name = "EE2.exe"
+type = "Game"
+
+[[rule]]
+name = "EE2X.exe"
+type = "Game"
+
+[[rule]]
+name = "EmpireOfSin.exe"
+type = "Game"
+
+[[rule]]
+name = "Empire-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "empires_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "EotU.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EotU-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Emporea.exe"
+type = "Game"
+
+[[rule]]
+name = "OrionClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OrionClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EmpyrionLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Empyrion.exe"
+type = "Game"
+
+[[rule]]
+name = "emuurom.exe"
+type = "Game"
+
+[[rule]]
+name = "ENA-4-DreamBBQ.exe"
+type = "Game"
+
+[[rule]]
+name = "Encased.exe"
+type = "Game"
+
+[[rule]]
+name = "ENCHAIN.exe"
+type = "Game"
+
+[[rule]]
+name = "enclave.exe"
+type = "Game"
+
+[[rule]]
+name = "Encounter Bar Ⅱ.exe"
+type = "Game"
+
+[[rule]]
+name = "bar.exe"
+type = "Game"
+
+[[rule]]
+name = "Encrafted Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Survival_100.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Survival_100-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EnderLiliesSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EnderLilies.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EnderMagnolia.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EnderMagnoliaSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EndlessAlice.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EndlessAlice-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Endless ATC.exe"
+type = "Game"
+
+[[rule]]
+name = "ENDLESS Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "EndlessLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "Endless Legend 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Endless Sky.exe"
+type = "Game"
+
+[[rule]]
+name = "EndlessSpace2.exe"
+type = "Game"
+
+[[rule]]
+name = "EndlessSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "Endling.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Endling-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Endoparasitic.exe"
+type = "Game"
+
+[[rule]]
+name = "Endorlight_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Endorlight_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "EndorphinVice.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EndorphinVice-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Endzone2.exe"
+type = "Game"
+
+[[rule]]
+name = "Endzone.exe"
+type = "Game"
+
+[[rule]]
+name = "EnemyFront.exe"
+type = "Game"
+
+[[rule]]
+name = "EnergyEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "EnergyWallpaper.exe"
+type = "Game"
+
+[[rule]]
+name = "EnGarde.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EnGarde-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ColtraneClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Enigma.exe"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheMistsOfRavenwood.exe"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheGhostsOfMapleCreek.exe"
+type = "Game"
+
+[[rule]]
+name = "enlisted_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "enlisted.exe"
+type = "Game"
+
+[[rule]]
+name = "Enotria.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Enotria-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Enscroll.exe"
+type = "Game"
+
+[[rule]]
+name = "enshrouded.exe"
+type = "Game"
+
+[[rule]]
+name = "enshrouded_server.exe"
+type = "Service"
+
+[[rule]]
+name = "Enslaved.exe"
+type = "Game"
+
+[[rule]]
+name = "Enter the Chronosphere.exe"
+type = "Game"
+
+[[rule]]
+name = "EtG.exe"
+type = "Game"
+
+[[rule]]
+name = "Entropia.exe"
+type = "Game"
+
+[[rule]]
+name = "EntropySurvivors.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EntropySurvivors-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Environmental Station Alpha.exe"
+type = "Game"
+
+[[rule]]
+name = "eat_beta.exe"
+type = "Game"
+
+[[rule]]
+name = "Epic Battle Fantasy 3.exe"
+type = "Game"
+
+[[rule]]
+name = "EBF4.exe"
+type = "Game"
+
+[[rule]]
+name = "Epic Battle Fantasy 5.exe"
+type = "Game"
+
+[[rule]]
+name = "Epic Roller Coasters.exe"
+type = "Game"
+
+[[rule]]
+name = "Epigenesis.exe"
+type = "Game"
+
+[[rule]]
+name = "Epistory.exe"
+type = "Game"
+
+[[rule]]
+name = "ThunderHorseClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ThunderHorseClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Era One.exe"
+type = "Game"
+
+[[rule]]
+name = "Erenshor.exe"
+type = "Game"
+
+[[rule]]
+name = "Eriksholm.exe"
+type = "Game"
+
+[[rule]]
+name = "Eriksholm-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "Eros Fantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "Error143.exe"
+type = "Game"
+
+[[rule]]
+name = "MyProject.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "eSail.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape Academy.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeDeadIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeDungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeDungeon2.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeFromBoykisser.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EscapeFromBoykisser-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Duckov.exe"
+type = "Game"
+
+[[rule]]
+name = "FlyntBuckler.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FlyntBuckler-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EFMM.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeFromSanGuo.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeFromTarkov.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeFromTarkov_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape from Yandere.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeMemoirsMS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EscapeMemoirsMS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeMemoirsSH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EscapeMemoirsSH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape Room.exe"
+type = "Game"
+
+[[rule]]
+name = "EscapeRosecliffIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape Simulator2.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape the Mad Empire.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape This.exe"
+type = "Game"
+
+[[rule]]
+name = "Escape This - Neon.exe"
+type = "Game"
+
+[[rule]]
+name = "Escorts Secrets 18+.exe"
+type = "Game"
+
+[[rule]]
+name = "Esoteric Ebb.exe"
+type = "Game"
+
+[[rule]]
+name = "Esport Godfather.exe"
+type = "Game"
+
+[[rule]]
+name = "Espresso Tycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "ETEChronicle.exe"
+type = "Game"
+
+[[rule]]
+name = "Eternal.exe"
+type = "Game"
+
+[[rule]]
+name = "EternalReturn.exe"
+type = "Game"
+
+[[rule]]
+name = "EternalStrands.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EternalStrandsSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Eternights.exe"
+type = "Game"
+
+[[rule]]
+name = "MageAndMinions.exe"
+type = "Game"
+
+[[rule]]
+name = "Eterspire.exe"
+type = "Game"
+
+[[rule]]
+name = "Etheria.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GameUE_cpp-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Etherium.exe"
+type = "Game"
+
+[[rule]]
+name = "Ethyrial.exe"
+type = "Game"
+
+[[rule]]
+name = "Etrian Odyssey.exe"
+type = "Game"
+
+[[rule]]
+name = "Etrian Odyssey 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Etrian Odyssey 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Euro3v3.exe"
+type = "Game"
+
+[[rule]]
+name = "FishingGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FishingGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "eu3.exe"
+type = "Game"
+
+[[rule]]
+name = "eu4.exe"
+type = "Game"
+
+[[rule]]
+name = "eu5.exe"
+type = "Game"
+
+[[rule]]
+name = "eurotrucks.exe"
+type = "Game"
+
+[[rule]]
+name = "Evenicle.exe"
+type = "Game"
+
+[[rule]]
+name = "eve-online.exe"
+type = "Game"
+
+[[rule]]
+name = "Everdell.exe"
+type = "Game"
+
+[[rule]]
+name = "Everdream Valley.exe"
+type = "Game"
+
+[[rule]]
+name = "Everholm.exe"
+type = "Game"
+
+[[rule]]
+name = "Everhood.exe"
+type = "Game"
+
+[[rule]]
+name = "Everhood 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Everlasting Summer-32.exe"
+type = "Game"
+
+[[rule]]
+name = "Everlasting Summer.exe"
+type = "Game"
+
+[[rule]]
+name = "Everlusting Life.exe"
+type = "Game"
+
+[[rule]]
+name = "eqgame.exe"
+type = "Game"
+
+[[rule]]
+name = "EverQuest2.exe"
+type = "Game"
+
+[[rule]]
+name = "EversiegeSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EversiegeSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "eversion.exe"
+type = "Game"
+
+[[rule]]
+name = "Everspace.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Everspace_32bit.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RSG-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RSG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Everspace2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ES2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Everwind.exe"
+type = "Game"
+
+[[rule]]
+name = "EverybodysGolfHotShots.exe"
+type = "Game"
+
+[[rule]]
+name = "Everything.exe"
+type = "Game"
+
+[[rule]]
+name = "Everything is Crab.exe"
+type = "Game"
+
+[[rule]]
+name = "PrecisionX_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "EvilDead-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EvilDead.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EvilGeniusLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "EvilGenius_profile_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "evilgenius_vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "eg2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EvilMountains.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EvilMountains-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EvilWest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "HighMoon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EvitaniaOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "Evoland2.exe"
+type = "Game"
+
+[[rule]]
+name = "Evolve.exe"
+type = "Game"
+
+[[rule]]
+name = "Exanima.exe"
+type = "Game"
+
+[[rule]]
+name = "EXAPUNKS.exe"
+type = "Game"
+
+[[rule]]
+name = "ExecutiveAssault2.exe"
+type = "Game"
+
+[[rule]]
+name = "exiledkingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "ExiletoDeath.exe"
+type = "Game"
+
+[[rule]]
+name = "EXITKUN.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EXITKUN-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "XTG.exe"
+type = "Game"
+
+[[rule]]
+name = "EXO ONE.exe"
+type = "Game"
+
+[[rule]]
+name = "EXOPRIMAL.exe"
+type = "Game"
+
+[[rule]]
+name = "Exo Rally Championship.exe"
+type = "Game"
+
+[[rule]]
+name = "Exotica2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Exotica2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Expedition Into Darkness.exe"
+type = "Game"
+
+[[rule]]
+name = "Expeditions.exe"
+type = "Game"
+
+[[rule]]
+name = "Expeditions Conquistador.exe"
+type = "Game"
+
+[[rule]]
+name = "ExpeditionsRome-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ExpeditionsRome.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Expeditions Viking.exe"
+type = "Game"
+
+[[rule]]
+name = "Expendable.exe"
+type = "Game"
+
+[[rule]]
+name = "ExtinctionInc.exe"
+type = "Game"
+
+[[rule]]
+name = "EYE.exe"
+type = "Game"
+
+[[rule]]
+name = "EZ2ON.exe"
+type = "Game"
+
+[[rule]]
+name = "EZ-Crosshair.exe"
+type = "Game"

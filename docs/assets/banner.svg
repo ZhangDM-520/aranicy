@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" width="100%" height="auto">
+  <defs>
+    <!-- Clean Dark Slate Background (GitHub-native) -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#131820" />
+      <stop offset="100%" stop-color="#181210" />
+    </linearGradient>
+
+    <!-- Warm Rust Accent Glow behind Ferris -->
+    <radialGradient id="ferris-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.25" />
+      <stop offset="60%" stop-color="#e05638" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#e05638" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Rust Orange Accent Gradient -->
+    <linearGradient id="rust-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8547" />
+      <stop offset="100%" stop-color="#e05638" />
+    </linearGradient>
+
+    <!-- Crisp Title Gradient -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f0f3f6" />
+      <stop offset="100%" stop-color="#ffb088" />
+    </linearGradient>
+
+    <!-- Crab Shadow -->
+    <radialGradient id="crab-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="dot-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.045" />
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="1" y="1" width="1158" height="308" rx="14" fill="url(#bg-grad)" stroke="#2b313a" stroke-width="1.5" />
+  <rect x="1" y="1" width="1158" height="308" rx="14" fill="url(#dot-grid)" />
+
+  <!-- Top Accent Hairline -->
+  <rect x="28" y="1" width="240" height="2.5" rx="1.25" fill="url(#rust-accent)" opacity="0.85" />
+
+  <!-- Ambient Glow & Minimal Ringbuf Arcs behind Ferris -->
+  <g transform="translate(158, 156)">
+    <circle cx="0" cy="0" r="150" fill="url(#ferris-glow)" />
+    <circle cx="0" cy="0" r="130" fill="none" stroke="#ff7a45" stroke-width="1.2" stroke-opacity="0.18" stroke-dasharray="6 8" />
+    <path d="M -108,-72 A 130,130 0 0,1 108,-72" fill="none" stroke="url(#rust-accent)" stroke-width="2.4" stroke-linecap="round" opacity="0.58" />
+    <circle cx="108" cy="-72" r="3.8" fill="#ff8547" />
+  </g>
+
+  <!-- ==================== ORANGE RUST CRAB (FERRIS) ==================== -->
+  <g transform="translate(158, 158) scale(1.08)">
+    <!-- Floor Shadow -->
+    <ellipse cx="0" cy="102" rx="88" ry="14" fill="url(#crab-shadow)" />
+
+    <!-- Walking Legs -->
+    <g stroke="#962916" stroke-width="6.5" stroke-linecap="round" fill="none">
+      <path d="M -40,35 Q -68,40 -82,62" />
+      <path d="M -32,48 Q -58,62 -65,84" />
+      <path d="M -16,56 Q -34,78 -38,96" />
+      <path d="M 40,35 Q 68,40 82,62" />
+      <path d="M 32,48 Q 58,62 65,84" />
+      <path d="M 16,56 Q 34,78 38,96" />
+    </g>
+
+    <!-- Left Pincer -->
+    <g>
+      <path d="M -48,15 Q -80,5 -92,-15" stroke="#b3341c" stroke-width="8" stroke-linecap="round" fill="none" />
+      <path d="M -92,-15 C -122,-35 -130,5 -100,18 C -86,24 -75,6 -92,-15 Z" fill="#e05638" stroke="#962916" stroke-width="3" />
+      <path d="M -92,-15 C -115,-48 -80,-48 -78,-25 Z" fill="#f26a48" stroke="#962916" stroke-width="3" />
+    </g>
+
+    <!-- Right Pincer (Raised) -->
+    <g>
+      <path d="M 48,15 Q 78,-5 96,-30" stroke="#b3341c" stroke-width="8" stroke-linecap="round" fill="none" />
+      <path d="M 96,-30 C 128,-55 142,-15 116,4 C 100,12 88,-5 96,-30 Z" fill="#e05638" stroke="#962916" stroke-width="3" />
+      <path d="M 96,-30 C 122,-68 86,-65 82,-42 Z" fill="#f26a48" stroke="#962916" stroke-width="3" />
+    </g>
+
+    <!-- Main Crab Body -->
+    <ellipse cx="0" cy="22" rx="66" ry="52" fill="#e05638" stroke="#962916" stroke-width="4" />
+    <ellipse cx="0" cy="31" rx="48" ry="34" fill="#f26f50" opacity="0.85" />
+
+    <!-- Eyes -->
+    <g>
+      <circle cx="-25" cy="-28" r="19" fill="#ffffff" stroke="#962916" stroke-width="4" />
+      <circle cx="-22" cy="-28" r="9" fill="#14181f" />
+      <circle cx="-25" cy="-32" r="3.5" fill="#ffffff" />
+      <circle cx="-19" cy="-25" r="1.5" fill="#ffffff" opacity="0.85" />
+    </g>
+    <g>
+      <circle cx="25" cy="-28" r="19" fill="#ffffff" stroke="#962916" stroke-width="4" />
+      <circle cx="22" cy="-28" r="9" fill="#14181f" />
+      <circle cx="19" cy="-32" r="3.5" fill="#ffffff" />
+      <circle cx="25" cy="-25" r="1.5" fill="#ffffff" opacity="0.85" />
+    </g>
+
+    <!-- Smile & Cheeks -->
+    <path d="M -15,30 Q 0,43 15,30" fill="none" stroke="#7a1f10" stroke-width="4" stroke-linecap="round" />
+    <ellipse cx="-35" cy="28" rx="7" ry="4" fill="#ff947a" opacity="0.55" />
+    <ellipse cx="35" cy="28" rx="7" ry="4" fill="#ff947a" opacity="0.55" />
+  </g>
+
+  <!-- ==================== CONTENT REGION ==================== -->
+  <!-- Eyebrow Tags -->
+  <g transform="translate(324, 28)">
+    <rect x="0" y="0" width="184" height="26" rx="13" fill="#231612" stroke="#5c2b1c" stroke-width="1" />
+    <circle cx="14" cy="13" r="4" fill="#ff7a45" />
+    <text x="27" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#ff9b70" letter-spacing="1">RUST · eBPF · LINUX</text>
+
+    <rect x="196" y="0" width="142" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="212" y="17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#8b949e" letter-spacing="0.6">GPL-2.0 · v1.0</text>
+  </g>
+
+  <!-- Title -->
+  <text x="321" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="80" font-weight="800" fill="url(#title-grad)" letter-spacing="-2">aranicy</text>
+
+  <!-- Subtitle -->
+  <text x="324" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="500" fill="#e6edf3" letter-spacing="-0.1">
+    High-efficiency Linux auto-nice daemon
+  </text>
+  <text x="324" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="400" fill="#8b949e">
+    Exec-time nice, ionice, sched, cgroup &amp; cpuset policies — with optional dynamic nice bias.
+  </text>
+
+  <!-- 4 Highlight Stat Cards -->
+  <g transform="translate(324, 218)">
+    <!-- Card 1: eBPF Ringbuf -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="192" height="64" rx="10" fill="#161b22" stroke="#2d333b" stroke-width="1" />
+      <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#ff7a45" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">eBPF Ringbuf</text>
+      <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">sched_process_exec</text>
+    </g>
+
+    <!-- Card 2: ~3x Lower CPU -->
+    <g transform="translate(206, 0)">
+      <rect x="0" y="0" width="192" height="64" rx="10" fill="#161b22" stroke="#2d333b" stroke-width="1" />
+      <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#ff7a45" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">~3× Lower CPU</text>
+      <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">vs ananicy-cpp</text>
+    </g>
+
+    <!-- Card 3: Zero-Alloc Hot Path -->
+    <g transform="translate(412, 0)">
+      <rect x="0" y="0" width="192" height="64" rx="10" fill="#161b22" stroke="#2d333b" stroke-width="1" />
+      <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#ff7a45" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">Zero-Alloc Path</text>
+      <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">18.4k instr / exec</text>
+    </g>
+
+    <!-- Card 4: Dynamic Bias -->
+    <g transform="translate(618, 0)">
+      <rect x="0" y="0" width="192" height="64" rx="10" fill="#161b22" stroke="#2d333b" stroke-width="1" />
+      <rect x="0" y="12" width="3" height="40" rx="1.5" fill="#ff7a45" />
+      <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">Dynamic Bias</text>
+      <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8b949e">optional collector</text>
+    </g>
+  </g>
+</svg>

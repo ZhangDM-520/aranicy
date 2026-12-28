@@ -1,0 +1,3 @@
+[[rule]]
+name = "mpv"
+type = "Player-Video"

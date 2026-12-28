@@ -1,0 +1,7 @@
+[[rule]]
+name = "clangd"
+type = "Service"
+
+[[rule]]
+name = "ion.clangd.main"
+type = "Service"

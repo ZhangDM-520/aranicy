@@ -1,0 +1,3 @@
+[[rule]]
+name = "FAHClient"
+type = "Heavy_CPU"

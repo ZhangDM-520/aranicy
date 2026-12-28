@@ -1,0 +1,27 @@
+[[rule]]
+name = "gdm3"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gdm"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gdm-wayland-session"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gdm-session-worker"
+type = "Launcher"
+
+[[rule]]
+name = "gnome-shell"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "gnome-session-binary"
+type = "Launcher"
+
+[[rule]]
+name = "gnome-session-ctl"
+type = "BG_CPUIO"

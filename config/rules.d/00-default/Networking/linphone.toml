@@ -1,0 +1,5 @@
+[[rule]]
+name = "linphon"
+type = "LowLatency_RT"
+nice = -15
+ioclass = "realtime"

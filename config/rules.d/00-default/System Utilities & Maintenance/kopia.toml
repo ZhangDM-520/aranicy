@@ -1,0 +1,7 @@
+[[rule]]
+name = "kopia"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kopia-ui"
+type = "BG_CPUIO"

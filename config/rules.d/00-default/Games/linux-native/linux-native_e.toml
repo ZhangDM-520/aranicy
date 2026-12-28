@@ -1,0 +1,223 @@
+[[rule]]
+name = "RunEditor"
+type = "Game"
+
+[[rule]]
+name = "EasyRedLinux"
+type = "Game"
+
+[[rule]]
+name = "Easy Red 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Eco.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ecwolf"
+type = "Game"
+
+[[rule]]
+name = "EDGE.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "EdgeOfEternity.x86_64"
+type = "Game"
+
+[[rule]]
+name = "harvey"
+type = "Game"
+
+[[rule]]
+name = "edna.x86_64"
+type = "Game"
+
+[[rule]]
+name = "edna.x86"
+type = "Game"
+
+[[rule]]
+name = "Eets"
+type = "Game"
+
+[[rule]]
+name = "Eldritch"
+type = "Game"
+
+[[rule]]
+name = "ElectronicSuperJoy"
+type = "Game"
+
+[[rule]]
+name = "Elementallis.x86_64"
+type = "Game"
+
+[[rule]]
+name = "EmberAndBlade.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Emberbane.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Embers Adrift.x86_64"
+type = "Game"
+
+[[rule]]
+name = "emily is away.x86"
+type = "Game"
+
+[[rule]]
+name = "EmilyIsAwayToo.x86"
+type = "Game"
+
+[[rule]]
+name = "efs"
+type = "Game"
+
+[[rule]]
+name = "EmpireCombined.x86_64"
+type = "Game"
+
+[[rule]]
+name = "EmpireCombined.x86"
+type = "Game"
+
+[[rule]]
+name = "EotU-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "emuurom.file"
+type = "Game"
+
+[[rule]]
+name = "ENA-4-DreamBBQ.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Encased.x86_64"
+type = "Game"
+
+[[rule]]
+name = "EnderLiliesSteam-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "endless-sky"
+type = "Game"
+
+[[rule]]
+name = "Endoparasitic.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheMistsOfRavenwood_amd64"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheMistsOfRavenwood_i386"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheGhostsOfMapleCreek_amd64"
+type = "Game"
+
+[[rule]]
+name = "Enigmatis_TheGhostsOfMapleCreek_i386"
+type = "Game"
+
+[[rule]]
+name = "enlisted"
+type = "Game"
+
+[[rule]]
+name = "EtG.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Epistory.x86"
+type = "Game"
+
+[[rule]]
+name = "Epistory.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Error143"
+type = "Game"
+
+[[rule]]
+name = "EscapeSimulator"
+type = "Game"
+
+[[rule]]
+name = "Ethyrial.x86_64"
+type = "Game"
+
+[[rule]]
+name = "et"
+type = "Game"
+
+[[rule]]
+name = "et.x86"
+type = "Game"
+
+[[rule]]
+name = "etl"
+type = "Game"
+
+[[rule]]
+name = "Etterna"
+type = "Game"
+
+[[rule]]
+name = "etterna"
+type = "Game"
+
+[[rule]]
+name = "eu4"
+type = "Game"
+
+[[rule]]
+name = "Everlasting Summer"
+type = "Game"
+
+[[rule]]
+name = "Eversion"
+type = "Game"
+
+[[rule]]
+name = "RSG-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Everything.x86"
+type = "Game"
+
+[[rule]]
+name = "Everything.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Evo32"
+type = "Game"
+
+[[rule]]
+name = "EXAPUNKS"
+type = "Game"
+
+[[rule]]
+name = "exiledkingdoms"
+type = "Game"
+
+[[rule]]
+name = "ExpeditionsConquistador.x86"
+type = "Game"
+
+[[rule]]
+name = "ExpeditionsConquistador.x86_64"
+type = "Game"

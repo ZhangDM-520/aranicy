@@ -1,0 +1,3 @@
+[[rule]]
+name = "awesome"
+type = "LowLatency_RT"

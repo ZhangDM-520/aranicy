@@ -1,0 +1,10 @@
+# Local aranicy rule overrides.
+#
+# Files in /etc/aranicy/rules.d/ are scanned in sorted path order, so rules
+# added here override matching definitions from 00-default/.
+# This file is preserved across package upgrades.
+#
+# Example:
+# [[rule]]
+# name = "my-app"
+# type = "LowLatency_RT"

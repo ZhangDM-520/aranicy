@@ -1,0 +1,11 @@
+[[rule]]
+name = "acestream-launcher"
+type = "Player-Video"
+
+[[rule]]
+name = "acestream-player"
+type = "Player-Video"
+
+[[rule]]
+name = "acestreamengine"
+type = "Player-Video"

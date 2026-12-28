@@ -1,0 +1,311 @@
+[[rule]]
+name = "007FirstLight.exe"
+type = "Game"
+
+[[rule]]
+name = "lycq_gat.exe"
+type = "Game"
+
+[[rule]]
+name = "10000000.exe"
+type = "Game"
+
+[[rule]]
+name = "1000xRESIST.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Aliens Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Asian Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Capitalist Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Christmas Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Dino Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Funny Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100orange.exe"
+type = "Game"
+
+[[rule]]
+name = "100orange_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Radioactive Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "100 Romantic Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "10MinuteTower.exe"
+type = "Game"
+
+[[rule]]
+name = "10SNX.exe"
+type = "Game"
+
+[[rule]]
+name = "11-11 Memories Retold.exe"
+type = "Game"
+
+[[rule]]
+name = "Operator 112.exe"
+type = "Game"
+
+[[rule]]
+name = "12ibt6.exe"
+type = "Game"
+
+[[rule]]
+name = "1348.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "P1348-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "140.exe"
+type = "Game"
+
+[[rule]]
+name = "1492.exe"
+type = "Game"
+
+[[rule]]
+name = "Solitaire Suite.exe"
+type = "Game"
+
+[[rule]]
+name = "1666Amsterdam.exe"
+type = "Game"
+
+[[rule]]
+name = "BGG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BGG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "1953.exe"
+type = "Game"
+
+[[rule]]
+name = "Alcatraz.exe"
+type = "Game"
+
+[[rule]]
+name = "Retrospective 2024.exe"
+type = "Game"
+
+[[rule]]
+name = "Retrospective 2025.exe"
+type = "Game"
+
+[[rule]]
+name = "MinutesTillDawn.exe"
+type = "Game"
+
+[[rule]]
+name = "20SM.exe"
+type = "Game"
+
+[[rule]]
+name = "20XX.exe"
+type = "Game"
+
+[[rule]]
+name = "2Dark.exe"
+type = "Game"
+
+[[rule]]
+name = "ShipSurvival.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ShipSurvival-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "30XX.exe"
+type = "Game"
+
+[[rule]]
+name = "Editor30XX.exe"
+type = "Game"
+
+[[rule]]
+name = "3dat.exe"
+type = "Game"
+
+[[rule]]
+name = "xldr_3on3FreeStyle_ST_loader_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "DoubleClutch-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DoubleClutch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "2024_Globalsign_64bit.EXE"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "3tene.exe"
+type = "Game"
+
+[[rule]]
+name = "428 Shibuya Scramble.exe"
+type = "Game"
+
+[[rule]]
+name = "4Wheel Challenge.exe"
+type = "Game"
+
+[[rule]]
+name = "5dchesswithmultiversetimetravel.exe"
+type = "Game"
+
+[[rule]]
+name = "6.0.exe"
+type = "Game"
+
+[[rule]]
+name = "60Parsecs.exe"
+type = "Game"
+
+[[rule]]
+name = "60Seconds.exe"
+type = "Game"
+
+[[rule]]
+name = "60SecondsReatomized.exe"
+type = "Game"
+
+[[rule]]
+name = "HLA.exe"
+type = "Game"
+
+[[rule]]
+name = "7 Billion Humans.exe"
+type = "Game"
+
+[[rule]]
+name = "7DaysToDie.exe"
+type = "Game"
+
+[[rule]]
+name = "7DaysToDie_EAC.exe"
+type = "Game"
+
+[[rule]]
+name = "7DaysToDieServer.exe"
+type = "Service"
+
+[[rule]]
+name = "Seven Days to End with You.exe"
+type = "Game"
+
+[[rule]]
+name = "80s_Overdrive.exe"
+type = "Game"
+
+[[rule]]
+name = "XV83.exe"
+type = "Game"
+
+[[rule]]
+name = "86Box.exe"
+type = "Game"
+
+[[rule]]
+name = "am.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "am-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "8 Ball.exe"
+type = "Game"
+
+[[rule]]
+name = "8Doors.exe"
+type = "Game"
+
+[[rule]]
+name = "903m.exe"
+type = "Game"
+
+[[rule]]
+name = "911.exe"
+type = "Game"
+
+[[rule]]
+name = "CallEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "K93.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "HorrorEngineSE93-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ClientLauncherG64.exe"
+type = "Game"
+
+[[rule]]
+name = "ClientLauncherR64.exe"
+type = "Game"
+
+[[rule]]
+name = "NineClues.exe"
+type = "Game"
+
+[[rule]]
+name = "FifteenDays.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FifteenDays-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "nine_kokoiro.exe"
+type = "Game"
+
+[[rule]]
+name = "nine_sorairo.exe"
+type = "Game"
+
+[[rule]]
+name = "9 Years of Shadows.exe"
+type = "Game"

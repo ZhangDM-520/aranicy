@@ -1,0 +1,3 @@
+[[rule]]
+name = "parsecd"
+type = "LowLatency_RT"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "nemo"
+type = "LowLatency_RT"

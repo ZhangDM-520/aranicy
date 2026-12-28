@@ -1,0 +1,3 @@
+[[rule]]
+name = "Xorg"
+type = "LowLatency_RT"

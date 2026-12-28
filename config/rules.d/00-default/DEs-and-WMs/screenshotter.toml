@@ -1,0 +1,35 @@
+[[rule]]
+name = "flameshot"
+type = "Image-View"
+
+[[rule]]
+name = "grim"
+type = "Image-View"
+
+[[rule]]
+name = "shutter"
+type = "Image-View"
+
+[[rule]]
+name = "slurp"
+type = "Image-View"
+
+[[rule]]
+name = "scrot"
+type = "Image-View"
+
+[[rule]]
+name = "maim"
+type = "Image-View"
+
+[[rule]]
+name = "slop"
+type = "Image-View"
+
+[[rule]]
+name = "swappy"
+type = "Image-View"
+
+[[rule]]
+name = "xfce4-screenshooter"
+type = "Image-View"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "remote-viewer"
+type = "LowLatency_RT"

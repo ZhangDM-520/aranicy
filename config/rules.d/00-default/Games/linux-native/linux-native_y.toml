@@ -1,0 +1,63 @@
+[[rule]]
+name = "quake2"
+type = "Game"
+
+[[rule]]
+name = "yamagi-quake2"
+type = "Game"
+
+[[rule]]
+name = "yamagi-quake2-git"
+type = "Game"
+
+[[rule]]
+name = "yaig"
+type = "Game"
+
+[[rule]]
+name = "YiXianPai.x86_64"
+type = "Game"
+
+[[rule]]
+name = "YKMETStrade"
+type = "Game"
+
+[[rule]]
+name = "YookaLaylee.x86_64"
+type = "Game"
+
+[[rule]]
+name = "TheGame_NFML"
+type = "Game"
+
+[[rule]]
+name = "yktd.x86_64"
+type = "Game"
+
+[[rule]]
+name = "YMBAB.x86"
+type = "Game"
+
+[[rule]]
+name = "YourChronicle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "YourOnlyMoveIsHUSTLE.x86_64"
+type = "Game"
+
+[[rule]]
+name = "YoutubersLife.x86"
+type = "Game"
+
+[[rule]]
+name = "YoutubersLife.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Youtubers Life 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "yuppiepsycho"
+type = "Game"

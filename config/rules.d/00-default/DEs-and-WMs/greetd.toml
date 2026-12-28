@@ -1,0 +1,31 @@
+[[rule]]
+name = "greetd"
+type = "Launcher"
+
+[[rule]]
+name = "tuigreet"
+type = "Launcher"
+
+[[rule]]
+name = "regreet"
+type = "Launcher"
+
+[[rule]]
+name = "nwg-hello"
+type = "Launcher"
+
+[[rule]]
+name = "wlgreet"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gtkgreet"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "qtgreet"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-greeter"
+type = "BG_CPUIO"

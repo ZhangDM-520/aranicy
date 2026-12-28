@@ -1,0 +1,7 @@
+[[rule]]
+name = "youtube-dl"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "yt-dlp"
+type = "BG_CPUIO"

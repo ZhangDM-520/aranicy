@@ -1,0 +1,199 @@
+[[rule]]
+name = "zoom"
+type = "Chat"
+
+[[rule]]
+name = "weechat"
+type = "Chat"
+
+[[rule]]
+name = "viber"
+type = "Chat"
+
+[[rule]]
+name = "Telegram"
+type = "Chat"
+
+[[rule]]
+name = "telegram-desktop"
+type = "Chat"
+
+[[rule]]
+name = "telegram-desktop.bin"
+type = "Chat"
+
+[[rule]]
+name = "telegram"
+type = "Chat"
+
+[[rule]]
+name = "Discord"
+type = "Chat"
+
+[[rule]]
+name = "discord"
+type = "Chat"
+
+[[rule]]
+name = "DiscordCanary"
+type = "Chat"
+
+[[rule]]
+name = "DiscordDevelopment"
+type = "Chat"
+
+[[rule]]
+name = "DiscordPTB"
+type = "Chat"
+
+[[rule]]
+name = "webcord"
+type = "Chat"
+
+[[rule]]
+name = "armcord"
+type = "Chat"
+
+[[rule]]
+name = "vesktop.bin"
+type = "Chat"
+
+[[rule]]
+name = "vesktop"
+type = "Chat"
+
+[[rule]]
+name = "equibop"
+type = "Chat"
+
+[[rule]]
+name = "legcord"
+type = "Chat"
+
+[[rule]]
+name = "goofcord"
+type = "Chat"
+
+[[rule]]
+name = "fluxer_desktop"
+type = "Chat"
+
+[[rule]]
+name = "fluxer-canary"
+type = "Chat"
+
+[[rule]]
+name = "hexchat"
+type = "Chat"
+
+[[rule]]
+name = "kotatogram-desktop"
+type = "Chat"
+
+[[rule]]
+name = "teams"
+type = "Chat"
+
+[[rule]]
+name = "kotatogram-desktop.bin"
+type = "Chat"
+
+[[rule]]
+name = "64gram-desktop"
+type = "Chat"
+
+[[rule]]
+name = "AyuGram"
+type = "Chat"
+
+[[rule]]
+name = "gurk"
+type = "Chat"
+
+[[rule]]
+name = "caprine"
+type = "Chat"
+
+[[rule]]
+name = "qtox"
+type = "Chat"
+
+[[rule]]
+name = "rambox"
+type = "Chat"
+
+[[rule]]
+name = "signal-desktop"
+type = "Chat"
+
+[[rule]]
+name = "signal-desktop-beta"
+type = "Chat"
+
+[[rule]]
+name = "skypeforlinux"
+type = "Chat"
+
+[[rule]]
+name = "slack"
+type = "Chat"
+
+[[rule]]
+name = "vk"
+type = "Chat"
+
+[[rule]]
+name = "mailspring"
+type = "Chat"
+
+[[rule]]
+name = "thunderbird"
+type = "Chat"
+
+[[rule]]
+name = "betterbird"
+type = "Chat"
+
+[[rule]]
+name = "betterbird-bin"
+type = "Chat"
+
+[[rule]]
+name = "ferdi"
+type = "Chat"
+
+[[rule]]
+name = "ferdium"
+type = "Chat"
+
+[[rule]]
+name = "franz"
+type = "Chat"
+
+[[rule]]
+name = "cinny-desktop"
+type = "Chat"
+
+[[rule]]
+name = "element-desktop"
+type = "Chat"
+
+[[rule]]
+name = "fluffychat"
+type = "Chat"
+
+[[rule]]
+name = "fractal"
+type = "Chat"
+
+[[rule]]
+name = "neochat"
+type = "Chat"
+
+[[rule]]
+name = "nheko"
+type = "Chat"
+
+[[rule]]
+name = "mumble"
+type = "Chat"

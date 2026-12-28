@@ -1,0 +1,39 @@
+[Unit]
+Description=aranicy - auto-nice daemon
+Documentation=https://github.com/Genarch-project/aranicy
+After=local-fs.target aranicy-collector.service
+Conflicts=ananicy-cpp.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/aranicy start
+ExecReload=/usr/bin/aranicy --reload
+# Persistent bias history lives in /var/lib/aranicy (bias_state_path).
+StateDirectory=aranicy
+Nice=-5
+OOMScoreAdjust=-999
+Restart=always
+RestartSec=10
+
+# Hardening (kept from the ananicy-cpp unit shape; cgroups must stay writable)
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectControlGroups=no
+PrivateUsers=no
+# aranicy runs standalone for rule application via its own minimal
+# sched_process_exec BPF ringbuf (CAP_BPF, CAP_PERFMON). Dynamic nice bias
+# optionally connects to aranicy-collector.service (/run/aranicy/collector-stats.sock);
+# After= above orders it first if both are enabled.
+# CAP_SYS_PTRACE: the exec-name fallback reads /proc/<pid>/exe, which
+# needs ptrace_may_access() for non-dumpable processes.
+CapabilityBoundingSet=CAP_SYS_NICE CAP_SYS_RESOURCE CAP_DAC_OVERRIDE CAP_SYS_PTRACE CAP_BPF CAP_PERFMON
+
+[Install]
+WantedBy=multi-user.target

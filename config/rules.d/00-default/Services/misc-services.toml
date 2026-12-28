@@ -1,0 +1,43 @@
+[[rule]]
+name = "bwrap"
+type = "Service"
+
+[[rule]]
+name = "crashhelper"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "devmon"
+type = "Service"
+
+[[rule]]
+name = "fsnotifier"
+type = "Service"
+
+[[rule]]
+name = "udevil"
+type = "Service"
+
+[[rule]]
+name = "upowerd"
+type = "Service"
+
+[[rule]]
+name = "udisksd"
+type = "Service"
+
+[[rule]]
+name = "dconf-service"
+type = "Service"
+
+[[rule]]
+name = "gpg"
+type = "Service"
+
+[[rule]]
+name = "gpg-agent"
+type = "Service"
+
+[[rule]]
+name = "scdaemon"
+type = "Service"

@@ -1,0 +1,635 @@
+[[rule]]
+name = "u4ia.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH BLACK.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH OMEGA.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH_SANTICIDE.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH vol3.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH Vol5.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH Vol 7.exe"
+type = "Game"
+
+[[rule]]
+name = "UBERMOSH_WRAITH.exe"
+type = "Game"
+
+[[rule]]
+name = "UBOAT.exe"
+type = "Game"
+
+[[rule]]
+name = "ufo50.exe"
+type = "Game"
+
+[[rule]]
+name = "UFDS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UFDS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gostomel.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Admiral Dreadnoughts.exe"
+type = "Game"
+
+[[rule]]
+name = "UltimateChickenHorse.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Custom Night.exe"
+type = "Game"
+
+[[rule]]
+name = "UEBS.exe"
+type = "Game"
+
+[[rule]]
+name = "UEBS2.exe"
+type = "Game"
+
+[[rule]]
+name = "UltimateFishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Fishing Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "ugar.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate General Civil War.exe"
+type = "Game"
+
+[[rule]]
+name = "UGCWReporter.exe"
+type = "Game"
+
+[[rule]]
+name = "umvc3.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate_Racing_2D_2.exe"
+type = "Game"
+
+[[rule]]
+name = "UltimateTheaterSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "UltimateZombieDefense_32.exe"
+type = "Game"
+
+[[rule]]
+name = "UltimateZombieDefense_64.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Zombie Defense 2_64.exe"
+type = "Game"
+
+[[rule]]
+name = "SSFIV.exe"
+type = "Game"
+
+[[rule]]
+name = "ULTRATAP.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultros.exe"
+type = "Game"
+
+[[rule]]
+name = "UmamusumePrettyDerby.exe"
+type = "Game"
+
+[[rule]]
+name = "Uma Party Dash.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectBoat.exe"
+type = "Game"
+
+[[rule]]
+name = "Umineko5to8.exe"
+type = "Game"
+
+[[rule]]
+name = "Umineko1to4.exe"
+type = "Game"
+
+[[rule]]
+name = "Unalive.exe"
+type = "Game"
+
+[[rule]]
+name = "UiTC.exe"
+type = "Game"
+
+[[rule]]
+name = "UNBEATABLE.exe"
+type = "Game"
+
+[[rule]]
+name_regex = '^UNBEATABLE \[white label\]\.exe$'
+type = "Game"
+
+[[rule]]
+name = "UnboxingTheCrypticKiller.exe"
+type = "Game"
+
+[[rule]]
+name = "UnbridledTHG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UnbridledTHG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Uncanny Tales Cold Road.exe"
+type = "Game"
+
+[[rule]]
+name = "tll.exe"
+type = "Game"
+
+[[rule]]
+name = "tll-l.exe"
+type = "Game"
+
+[[rule]]
+name = "u4.exe"
+type = "Game"
+
+[[rule]]
+name = "u4-l.exe"
+type = "Game"
+
+[[rule]]
+name = "DK4HDLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "DK4HD_jp.exe"
+type = "Game"
+
+[[rule]]
+name = "DK4HD_kr.exe"
+type = "Game"
+
+[[rule]]
+name = "DK4HD_sc.exe"
+type = "Game"
+
+[[rule]]
+name = "DK4HD_tc.exe"
+type = "Game"
+
+[[rule]]
+name = "GVOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "Uwo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Uwo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceGarage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SpaceGarageSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Uncrashed.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Uncrashed-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Undawn.exe"
+type = "Game"
+
+[[rule]]
+name = "UNDECEMBER.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UNDEFEATED.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UNDEFEATED-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "undercroft warriors.exe"
+type = "Game"
+
+[[rule]]
+name = "Underdogs.exe"
+type = "Game"
+
+[[rule]]
+name = "undergroundblossom.exe"
+type = "Game"
+
+[[rule]]
+name = "UndergroundGarage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UndergroundGarage-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UnderMine.exe"
+type = "Game"
+
+[[rule]]
+name = "UnderMine2.exe"
+type = "Game"
+
+[[rule]]
+name = "Labyrinth of Yomi.exe"
+type = "Game"
+
+[[rule]]
+name = "UNIst.exe"
+type = "Game"
+
+[[rule]]
+name = "uni2.exe"
+type = "Game"
+
+[[rule]]
+name = "Under Par Golf Architect.exe"
+type = "Game"
+
+[[rule]]
+name = "underrail.exe"
+type = "Game"
+
+[[rule]]
+name = "Underspace.exe"
+type = "Game"
+
+[[rule]]
+name = "UNDERTALE.exe"
+type = "Game"
+
+[[rule]]
+name = "UnderTheIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "UnderTheSandREDUX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UnderTheSandREDUX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UnderTheWaves.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UnderTheWaves-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UNDERWARD.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UNDERWARD-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "imp_inf.exe"
+type = "Game"
+
+[[rule]]
+name = "Undisputed.exe"
+type = "Game"
+
+[[rule]]
+name = "Undusted.exe"
+type = "Game"
+
+[[rule]]
+name = "unepic.exe"
+type = "Game"
+
+[[rule]]
+name = "Unfair Flips.exe"
+type = "Game"
+
+[[rule]]
+name = "UnfortunateSpacemen.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UnfortunateSpacemen-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Unheard.exe"
+type = "Game"
+
+[[rule]]
+name = "UnholyHeights.exe"
+type = "Game"
+
+[[rule]]
+name = "UnicycleTogether.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UnicycleTogether-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Union of Gnomes.exe"
+type = "Game"
+
+[[rule]]
+name = "uoc2.exe"
+type = "Game"
+
+[[rule]]
+name = "Universe Sandbox x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Universe Sandbox VR.exe"
+type = "Game"
+
+[[rule]]
+name = "Universe Sandbox.exe"
+type = "Game"
+
+[[rule]]
+name = "U9-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Unknown 9 Awakening.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UNLIGHTRevive.exe"
+type = "Game"
+
+[[rule]]
+name = "Unloved.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Unloved-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "unmetal.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Unnatural.exe"
+type = "Game"
+
+[[rule]]
+name = "UNO.exe"
+type = "Game"
+
+[[rule]]
+name = "UbisoftGameLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Unpacking.exe"
+type = "Game"
+
+[[rule]]
+name = "Unplagued.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Online_Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UnrailedGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Unrailed2.exe"
+type = "Game"
+
+[[rule]]
+name = "Unravel_trial.exe"
+type = "Game"
+
+[[rule]]
+name = "Unravel.exe"
+type = "Game"
+
+[[rule]]
+name = "UnravelTwo.exe"
+type = "Game"
+
+[[rule]]
+name = "UnravelTwo_trial.exe"
+type = "Game"
+
+[[rule]]
+name = "UnrealEd.exe"
+type = "Game"
+
+[[rule]]
+name = "UT2004.exe"
+type = "Game"
+
+[[rule]]
+name = "UT3.exe"
+type = "Game"
+
+[[rule]]
+name = "ut3.exe"
+type = "Game"
+
+[[rule]]
+name = "UnrealTournament.exe"
+type = "Game"
+
+[[rule]]
+name = "urw.exe"
+type = "Game"
+
+[[rule]]
+name = "UNSIGHTED.exe"
+type = "Game"
+
+[[rule]]
+name = "Unsolved Case.exe"
+type = "Game"
+
+[[rule]]
+name = "Unsouled.exe"
+type = "Game"
+
+[[rule]]
+name = "Unspottable.exe"
+type = "Game"
+
+[[rule]]
+name = "Bates.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Bates-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UntilThen.exe"
+type = "Game"
+
+[[rule]]
+name = "Untitled.exe"
+type = "Game"
+
+[[rule]]
+name = "Untrusted.exe"
+type = "Game"
+
+[[rule]]
+name = "Unturned_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "UpGun.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UpGun-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Uplink.exe"
+type = "Game"
+
+[[rule]]
+name = "Upload Labs.exe"
+type = "Game"
+
+[[rule]]
+name = "UptasiaApp.exe"
+type = "Game"
+
+[[rule]]
+name = "UrbanJungle.exe"
+type = "Game"
+
+[[rule]]
+name = "umdc.exe"
+type = "Game"
+
+[[rule]]
+name = "Urban Rivals.exe"
+type = "Game"
+
+[[rule]]
+name = "USG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "USG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "UrbanTrialFreestyle.exe"
+type = "Game"
+
+[[rule]]
+name = "Urbek.exe"
+type = "Game"
+
+[[rule]]
+name = "dxwebsetup.exe"
+type = "Game"
+
+[[rule]]
+name = "urielschasm.exe"
+type = "Game"
+
+[[rule]]
+name = "urtuk.exe"
+type = "Game"
+
+[[rule]]
+name = "Used Cars Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Utawarerumono Mask of Deception.exe"
+type = "Game"
+
+[[rule]]
+name = "Utawarerumono Mask of Truth.exe"
+type = "Game"
+
+[[rule]]
+name = "Utawarerumono Past and Present Rediscovered.exe"
+type = "Game"
+
+[[rule]]
+name = "Utawarerumono Prelude to the Fallen.exe"
+type = "Game"
+
+[[rule]]
+name = "Utopia Must Fall.exe"
+type = "Game"

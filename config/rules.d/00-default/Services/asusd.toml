@@ -1,0 +1,7 @@
+[[rule]]
+name = "asusd"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "asusd-user"
+type = "BG_CPUIO"

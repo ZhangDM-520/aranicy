@@ -1,0 +1,3 @@
+[[rule]]
+name = "nextcloud"
+type = "BG_CPUIO"

@@ -1,0 +1,491 @@
+[[rule]]
+name = "HackerEvolution"
+type = "Game"
+
+[[rule]]
+name = "Hacker Evolution Untold"
+type = "Game"
+
+[[rule]]
+name = "Hacknet"
+type = "Game"
+
+[[rule]]
+name = "HadeanTactics.x86_64"
+type = "Game"
+
+[[rule]]
+name = "hades_linux.x64"
+type = "Game"
+
+[[rule]]
+name = "hl2mp_linux64"
+type = "Game"
+
+[[rule]]
+name = "hlvr"
+type = "Game"
+
+[[rule]]
+name = "hl1mp_linux64"
+type = "Game"
+
+[[rule]]
+name = "Halfway_House_Steam"
+type = "Game"
+
+[[rule]]
+name = "HallsOfTorment.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hammerfight"
+type = "Game"
+
+[[rule]]
+name = "RunHammerwatch"
+type = "Game"
+
+[[rule]]
+name = "Hamster Combat.x86_64"
+type = "Game"
+
+[[rule]]
+name = "hh.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HamsteriaDemoLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hamster Playground.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Handmancers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hand of Fate.x86"
+type = "Game"
+
+[[rule]]
+name = "Hand of Fate.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hand of Fate 2.x86"
+type = "Game"
+
+[[rule]]
+name = "Hand of Fate 2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Happy Room.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HardWest.x86"
+type = "Game"
+
+[[rule]]
+name = "HardWest.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hatred-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Havendock"
+type = "Game"
+
+[[rule]]
+name = "headswillroll_reforged"
+type = "Game"
+
+[[rule]]
+name = "HeartCage_1.0"
+type = "Game"
+
+[[rule]]
+name = "hoi4"
+type = "Game"
+
+[[rule]]
+name = "Heatwave"
+type = "Game"
+
+[[rule]]
+name = "hedgewars"
+type = "Game"
+
+[[rule]]
+name = "hedgewars-server"
+type = "Service"
+
+[[rule]]
+name = "heliborne.x86_64"
+type = "Game"
+
+[[rule]]
+name = "heliborne.x64"
+type = "Game"
+
+[[rule]]
+name = "Hellpoint.x86_64"
+type = "Game"
+
+[[rule]]
+name = "helltaker_lnx.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HelpingTheHotties"
+type = "Game"
+
+[[rule]]
+name = "Default Linux desktop 64-bit.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HWR"
+type = "Game"
+
+[[rule]]
+name = "silence_of_the_siren.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HeroesWanted.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Heroine'sQuest"
+type = "Game"
+
+[[rule]]
+name = "Hero of the Kingdom"
+type = "Game"
+
+[[rule]]
+name = "Hero_of_the_Kingdom"
+type = "Game"
+
+[[rule]]
+name = "Hero of the Kingdom III"
+type = "Game"
+
+[[rule]]
+name = "Hero_of_the_Kingdom_III"
+type = "Game"
+
+[[rule]]
+name = "Hero_Siege"
+type = "Game"
+
+[[rule]]
+name = "hexceed"
+type = "Game"
+
+[[rule]]
+name = "Hexcells.x86"
+type = "Game"
+
+[[rule]]
+name = "Hexcells.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hexcells Infinite.x86"
+type = "Game"
+
+[[rule]]
+name = "Hexcells Infinite.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hexcells Plus.x86"
+type = "Game"
+
+[[rule]]
+name = "Hexcells Plus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "glhexen2"
+type = "Game"
+
+[[rule]]
+name = "glhwcl"
+type = "Game"
+
+[[rule]]
+name = "hexen2"
+type = "Game"
+
+[[rule]]
+name = "hwcl"
+type = "Game"
+
+[[rule]]
+name = "Hex of Steel.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hidden Folks.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp10.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp01.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp01.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp02.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp02.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp03.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp03.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp04.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp04.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp05.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp05.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp06.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp06.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp07.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp07.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp08.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp08.x86"
+type = "Game"
+
+[[rule]]
+name = "HigurashiEp09.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HitmanPro"
+type = "Game"
+
+[[rule]]
+name = "Reuben.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "HoboRPG.x86_64"
+type = "Game"
+
+[[rule]]
+name = "hollow_knight.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hollow Knight Silksong"
+type = "Game"
+
+[[rule]]
+name = "Holyday City Reloaded.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HomeBehind.x86"
+type = "Game"
+
+[[rule]]
+name = "HomeBehind.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HomeBehind2.x86"
+type = "Game"
+
+[[rule]]
+name = "HomeBehind2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "run_hf2"
+type = "Game"
+
+[[rule]]
+name = "hook.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HorizonChase.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HorizonChase.x86"
+type = "Game"
+
+[[rule]]
+name = "HornyVilla.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HornyVilla-linux-prod.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HOROS"
+type = "Game"
+
+[[rule]]
+name = "Horses-of-Hoofprint-Bay_Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hotline"
+type = "Game"
+
+[[rule]]
+name = "HotlineMiami2"
+type = "Game"
+
+[[rule]]
+name = "House of Detention Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HouseOfLizards.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hover.x86"
+type = "Game"
+
+[[rule]]
+name = "Hue.x86"
+type = "Game"
+
+[[rule]]
+name = "Hue.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HullRupture.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Human.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Human.x86"
+type = "Game"
+
+[[rule]]
+name = "HumanResourceMachine.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "HumanResourceMachine.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HunieCamStudio.x86"
+type = "Game"
+
+[[rule]]
+name = "HunieCamStudio.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HuniePop.x86"
+type = "Game"
+
+[[rule]]
+name = "HuniePop.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ruffleneck.x64"
+type = "Game"
+
+[[rule]]
+name = "Huntdown.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Huntdown_Overtime.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Hurtworld.x86_64"
+type = "Game"
+
+[[rule]]
+name = "HushHush"
+type = "Game"
+
+[[rule]]
+name = "HushHush.x86"
+type = "Game"
+
+[[rule]]
+name = "Unboxed-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "HyperLightDrifter"
+type = "Game"
+
+[[rule]]
+name = "hyper64"
+type = "Game"
+
+[[rule]]
+name = "HypnOS"
+type = "Game"
+
+[[rule]]
+name = "HytaleClient"
+type = "Game"

@@ -1,0 +1,15 @@
+[[rule]]
+name = "7z"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "7z.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "7zG.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "7zFM.exe"
+type = "Doc-View"

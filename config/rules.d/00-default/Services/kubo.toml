@@ -1,0 +1,3 @@
+[[rule]]
+name = "ipfs"
+type = "BG_CPUIO"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "lf"
+type = "Doc-View"
+
+[[rule]]
+name = "ranger"
+type = "Doc-View"

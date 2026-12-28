@@ -1,0 +1,2559 @@
+[[rule]]
+name = "TabletopCreator.exe"
+type = "Game"
+
+[[rule]]
+name = "Tabletop.exe"
+type = "Game"
+
+[[rule]]
+name = "Tabletopia.exe"
+type = "Game"
+
+[[rule]]
+name = "Tabletop Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "TabooUniversity.exe"
+type = "Game"
+
+[[rule]]
+name = "Tactical Assault VR.exe"
+type = "Game"
+
+[[rule]]
+name = "Tactical Breach Wizards.exe"
+type = "Game"
+
+[[rule]]
+name = "tacticalnexus.exe"
+type = "Game"
+
+[[rule]]
+name = "TacticalNexus.exe"
+type = "Game"
+
+[[rule]]
+name = "Tactics Ogre Reborn.exe"
+type = "Game"
+
+[[rule]]
+name = "Taffy Tales Redux The Morning After.exe"
+type = "Game"
+
+[[rule]]
+name = "Taffy Tales Redux The Morning After Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Taiji.exe"
+type = "Game"
+
+[[rule]]
+name = "Taiko no Tatsujin Rhythm Festival.exe"
+type = "Game"
+
+[[rule]]
+name = "Taiko5DXLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Taiko5DX.exe"
+type = "Game"
+
+[[rule]]
+name = "TaikuAdventure.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TaikuAdventure-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tailor Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "TOI.exe"
+type = "Game"
+
+[[rule]]
+name = "TOI1ArtBook.exe"
+type = "Game"
+
+[[rule]]
+name = "TOI2.exe"
+type = "Game"
+
+[[rule]]
+name = "TaimaninCollection.exe"
+type = "Game"
+
+[[rule]]
+name = "TaimaninSquad.exe"
+type = "Game"
+
+[[rule]]
+name = "Tainted Grail.exe"
+type = "Game"
+
+[[rule]]
+name = "TakedownGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TakedownGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Taken Souls Blood Ritual.exe"
+type = "Game"
+
+[[rule]]
+name = "TKOM.exe"
+type = "Game"
+
+[[rule]]
+name = "TKOM_Loader.exe"
+type = "Game"
+
+[[rule]]
+name = "TKOM_dev.exe"
+type = "Game"
+
+[[rule]]
+name = "Talented.exe"
+type = "Game"
+
+[[rule]]
+name = "TalesAndTactics.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TalesAndTactics-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales Beyond The Tomb - Pineville Night Stalker.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Arise.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Berseria.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Berseria Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Berseria Remastered_Game.exe"
+type = "Game"
+
+[[rule]]
+name = "TalesOfEscape.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Graces f Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "t-engine.exe"
+type = "Game"
+
+[[rule]]
+name = "HorseGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "HorseGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales Of Seikyu.exe"
+type = "Game"
+
+[[rule]]
+name = "TOS.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Terrarum.exe"
+type = "Game"
+
+[[rule]]
+name = "TalesoftheNeonSea.exe"
+type = "Game"
+
+[[rule]]
+name = "TotS.exe"
+type = "Game"
+
+[[rule]]
+name = "TOV_DE.exe"
+type = "Game"
+
+[[rule]]
+name = "ToW.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Xillia Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Tales of Zestiria.exe"
+type = "Game"
+
+[[rule]]
+name = "de5.exe"
+type = "Game"
+
+[[rule]]
+name = "Talisman.exe"
+type = "Game"
+
+[[rule]]
+name = "TAMASHIKA.exe"
+type = "Game"
+
+[[rule]]
+name = "TamerVale.exe"
+type = "Game"
+
+[[rule]]
+name = "tametsi.exe"
+type = "Game"
+
+[[rule]]
+name = "Tangledeep.exe"
+type = "Game"
+
+[[rule]]
+name = "Tangle Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "TangyTD.exe"
+type = "Game"
+
+[[rule]]
+name = "Tank Force.exe"
+type = "Game"
+
+[[rule]]
+name = "Tanki Online.exe"
+type = "Game"
+
+[[rule]]
+name = "TankMechanicSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "TankSquad.exe"
+type = "Game"
+
+[[rule]]
+name = "Tank-Team.exe"
+type = "Game"
+
+[[rule]]
+name = "Tannenberg.exe"
+type = "Game"
+
+[[rule]]
+name = "TANUKI Pon's Summer.exe"
+type = "Game"
+
+[[rule]]
+name = "Tanuki Sunset.exe"
+type = "Game"
+
+[[rule]]
+name = "Taora Beginning.exe"
+type = "Game"
+
+[[rule]]
+name = "Tape to Tape.exe"
+type = "Game"
+
+[[rule]]
+name = "Tap Heroes.exe"
+type = "Game"
+
+[[rule]]
+name = "Tap Ninja.exe"
+type = "Game"
+
+[[rule]]
+name = "Tapple.exe"
+type = "Game"
+
+[[rule]]
+name = "BOLD.exe"
+type = "Game"
+
+[[rule]]
+name = "TapTapLoot.exe"
+type = "Game"
+
+[[rule]]
+name = "Tap Wizard 2.exe"
+type = "Game"
+
+[[rule]]
+name = "TFA.exe"
+type = "Game"
+
+[[rule]]
+name = "TaskPals.exe"
+type = "Game"
+
+[[rule]]
+name = "tattletailWindows.exe"
+type = "Game"
+
+[[rule]]
+name = "Taur.exe"
+type = "Game"
+
+[[rule]]
+name = "Mira.exe"
+type = "Game"
+
+[[rule]]
+name = "TavernKeeper.exe"
+type = "Game"
+
+[[rule]]
+name = "Tavern Manager Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Tavern Master.exe"
+type = "Game"
+
+[[rule]]
+name = "Tavern Talk.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamwalker.exe"
+type = "Game"
+
+[[rule]]
+name = "TaxiLife.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TaxiLife-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TaskBarHero.exe"
+type = "Game"
+
+[[rule]]
+name = "Card Shop Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Card Shop Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjetCaillou.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjetCaillou-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TDSgame.exe"
+type = "Game"
+
+[[rule]]
+name = "Teamfight Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "TeamfightManager2.exe"
+type = "Game"
+
+[[rule]]
+name = "tf.exe"
+type = "Game"
+
+[[rule]]
+name = "tf_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "tf2classified_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "tf_goldrush_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "GameApp_PcDx11_x64Final.exe"
+type = "Game"
+
+[[rule]]
+name = "teardown.exe"
+type = "Game"
+
+[[rule]]
+name = "teardown_modtest.exe"
+type = "Game"
+
+[[rule]]
+name = "ToM.exe"
+type = "Game"
+
+[[rule]]
+name = "Techtonica.exe"
+type = "Game"
+
+[[rule]]
+name = "TeddysHaven.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TeddysHaven-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TMNT.exe"
+type = "Game"
+
+[[rule]]
+name = "TMNTSF.exe"
+type = "Game"
+
+[[rule]]
+name = "tmnt_cowabunga.exe"
+type = "Game"
+
+[[rule]]
+name = "teeworlds.exe"
+type = "Game"
+
+[[rule]]
+name = "teeworlds_srv.exe"
+type = "Game"
+
+[[rule]]
+name = "TEKKEN 7.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TekkenGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TEKKEN 8.exe"
+type = "Game"
+
+[[rule]]
+name = "TEKKEN 8 Demo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Polaris-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "teleglitch.exe"
+type = "Game"
+
+[[rule]]
+name = "Teller's Duty.exe"
+type = "Game"
+
+[[rule]]
+name = "TME-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tenpure.exe"
+type = "Game"
+
+[[rule]]
+name = "Temple Maker 64.exe"
+type = "Game"
+
+[[rule]]
+name = "Temtem.exe"
+type = "Game"
+
+[[rule]]
+name = "TennisElbow.exe"
+type = "Game"
+
+[[rule]]
+name = "Tennis Elbow 4.exe"
+type = "Game"
+
+[[rule]]
+name = "Tennis Manager 2023.exe"
+type = "Game"
+
+[[rule]]
+name = "Tennis Manager 2024.exe"
+type = "Game"
+
+[[rule]]
+name = "Tennis Manager 25.exe"
+type = "Game"
+
+[[rule]]
+name = "Tennis Manager 26.exe"
+type = "Game"
+
+[[rule]]
+name = "wttpc.exe"
+type = "Game"
+
+[[rule]]
+name = "twt2.exe"
+type = "Game"
+
+[[rule]]
+name = "Tl.exe"
+type = "Game"
+
+[[rule]]
+name = "TERA.exe"
+type = "Game"
+
+[[rule]]
+name = "Teria.exe"
+type = "Game"
+
+[[rule]]
+name = "Terminator 2D NO FATE.exe"
+type = "Game"
+
+[[rule]]
+name = "trm.exe"
+type = "Game"
+
+[[rule]]
+name = "Terminator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Terminator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "rs_launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rouge.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Rouge-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Terminus.exe"
+type = "Game"
+
+[[rule]]
+name = "TERPENIE.exe"
+type = "Game"
+
+[[rule]]
+name = "TERPENIE-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Terraformental.exe"
+type = "Game"
+
+[[rule]]
+name = "Terraformers.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraformingMars.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraInvicta.exe"
+type = "Game"
+
+[[rule]]
+name = "Terra Nil.exe"
+type = "Game"
+
+[[rule]]
+name = "Terraria.exe"
+type = "Game"
+
+[[rule]]
+name = "TerrariaServer.exe"
+type = "Service"
+
+[[rule]]
+name = "TerraScape.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraTechWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraTech_LegionEOS.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraTech_LegionEOS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraTech_Legion_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "TerraTech_Legion_Demo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TT2EOS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TT2EOS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Terrinoth Heroes of Descent.exe"
+type = "Game"
+
+[[rule]]
+name = "Territory.exe"
+type = "Game"
+
+[[rule]]
+name = "Terrors to Unveil - Day Off.exe"
+type = "Game"
+
+[[rule]]
+name = "TeslaEffect.exe"
+type = "Game"
+
+[[rule]]
+name = "Teslagrad.exe"
+type = "Game"
+
+[[rule]]
+name = "TDUSC.exe"
+type = "Game"
+
+[[rule]]
+name = "Tetraminos.exe"
+type = "Game"
+
+[[rule]]
+name = "TetrisEffect.exe"
+type = "Game"
+
+[[rule]]
+name = "tgm4.exe"
+type = "Game"
+
+[[rule]]
+name = "TEVI.exe"
+type = "Game"
+
+[[rule]]
+name = "Texas Poker.exe"
+type = "Game"
+
+[[rule]]
+name = "Thank Goodness You're Here!.exe"
+type = "Game"
+
+[[rule]]
+name = "ThankYouForYourApplication.exe"
+type = "Game"
+
+[[rule]]
+name = "Otter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Otter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "That's not my neighbor (Steam).exe"
+type = "Game"
+
+[[rule]]
+name = "DemonHand.exe"
+type = "Game"
+
+[[rule]]
+name = "Slime.exe"
+type = "Game"
+
+[[rule]]
+name = "Thea2.exe"
+type = "Game"
+
+[[rule]]
+name = "TheaMP.exe"
+type = "Game"
+
+[[rule]]
+name = "Thea.exe"
+type = "Game"
+
+[[rule]]
+name = "(the) Gnorp Apologue.exe"
+type = "Game"
+
+[[rule]]
+name = "theHunterCotW_F.exe"
+type = "Game"
+
+[[rule]]
+name = "theHunter.exe"
+type = "Game"
+
+[[rule]]
+name = "theHunterPrimal.exe"
+type = "Game"
+
+[[rule]]
+name = "Them's Fightin' Herds.exe"
+type = "Game"
+
+[[rule]]
+name = "TheoTown.exe"
+type = "Game"
+
+[[rule]]
+name = "There are no Orcs.exe"
+type = "Game"
+
+[[rule]]
+name = "Ting.exe"
+type = "Game"
+
+[[rule]]
+name = "ThereIsNoLight.exe"
+type = "Game"
+
+[[rule]]
+name = "Theta and Paralldox on Worldlines Steam Playtest.exe"
+type = "Game"
+
+[[rule]]
+name = "Theta and Paralldox on Worldlines.exe"
+type = "Game"
+
+[[rule]]
+name = "TheyAreBillions.exe"
+type = "Game"
+
+[[rule]]
+name = "TheyAreBillions_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "They Are Coming.exe"
+type = "Game"
+
+[[rule]]
+name = "They Bleed Pixels PC.exe"
+type = "Game"
+
+[[rule]]
+name = "TAT.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TAT-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Shipping-ThiefGame.exe"
+type = "Game"
+
+[[rule]]
+name = "t3.exe"
+type = "Game"
+
+[[rule]]
+name = "T3Main.exe"
+type = "Game"
+
+[[rule]]
+name = "THIEF.EXE"
+type = "Game"
+
+[[rule]]
+name = "THIEF_no_ddfix.EXE"
+type = "Game"
+
+[[rule]]
+name = "thief2_no_ddfix.exe"
+type = "Game"
+
+[[rule]]
+name = "thief2.exe"
+type = "Game"
+
+[[rule]]
+name = "Thief2.exe"
+type = "Game"
+
+[[rule]]
+name = "thief.exe"
+type = "Game"
+
+[[rule]]
+name = "Thief Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Thief Simulator 2 Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "ThimbleweedPark.exe"
+type = "Game"
+
+[[rule]]
+name = "ThirdCrisis.exe"
+type = "Game"
+
+[[rule]]
+name = "Third Crisis Neon Nights.exe"
+type = "Game"
+
+[[rule]]
+name = "tfol.exe"
+type = "Game"
+
+[[rule]]
+name = "This Ain't Even Poker, Ya Joker.exe"
+type = "Game"
+
+[[rule]]
+name = "ThisBedWeMade.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ThisBedWeMade-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ThisIsFine.exe"
+type = "Game"
+
+[[rule]]
+name = "Police.exe"
+type = "Game"
+
+[[rule]]
+name = "Police2.exe"
+type = "Game"
+
+[[rule]]
+name = "This Land Is My Land.exe"
+type = "Game"
+
+[[rule]]
+name = "This War of Mine.exe"
+type = "Game"
+
+[[rule]]
+name = "WondersOfSodor.exe"
+type = "Game"
+
+[[rule]]
+name = "thomaswasalone.exe"
+type = "Game"
+
+[[rule]]
+name = "Those Who Rule.exe"
+type = "Game"
+
+[[rule]]
+name = "ThousandFloors.exe"
+type = "Game"
+
+[[rule]]
+name = "ThreefoldRecital.exe"
+type = "Game"
+
+[[rule]]
+name = "Mushouden.exe"
+type = "Game"
+
+[[rule]]
+name = "Play.exe"
+type = "Game"
+
+[[rule]]
+name = "threekingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "zygame_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "ThriftyBusiness.exe"
+type = "Game"
+
+[[rule]]
+name = "ThriveLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Song.exe"
+type = "Game"
+
+[[rule]]
+name = "Throbbin Hood 🏹🔞.exe"
+type = "Game"
+
+[[rule]]
+name = "TL.exe"
+type = "Game"
+
+[[rule]]
+name = "Thronebreaker.exe"
+type = "Game"
+
+[[rule]]
+name = "Thronefall.exe"
+type = "Game"
+
+[[rule]]
+name = "2 Through Abandoned - The Forest.exe"
+type = "Game"
+
+[[rule]]
+name = "ta3.exe"
+type = "Game"
+
+[[rule]]
+name = "1 Through Abandoned - The Underground City.exe"
+type = "Game"
+
+[[rule]]
+name = "ThroughTheAges_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "THUMPER_dx9.exe"
+type = "Game"
+
+[[rule]]
+name = "THUMPER_win8.exe"
+type = "Game"
+
+[[rule]]
+name = "Thunder Spikes.exe"
+type = "Game"
+
+[[rule]]
+name = "Thunder2305.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Thunder2305-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PlagueProject.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PlagueProject-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiamat X.exe"
+type = "Game"
+
+[[rule]]
+name = "TicketToRide.exe"
+type = "Game"
+
+[[rule]]
+name = "Ticket to Ride.exe"
+type = "Game"
+
+[[rule]]
+name = "Tick Tock.exe"
+type = "Game"
+
+[[rule]]
+name = "Tidal Nexus Online Playtest Content.exe"
+type = "Game"
+
+[[rule]]
+name = "TidesOfTomorrow.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TidesOfTomorrow-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "tennis23.exe"
+type = "Game"
+
+[[rule]]
+name = "tiling_forest.exe"
+type = "Game"
+
+[[rule]]
+name = "tiltbrush.exe"
+type = "Game"
+
+[[rule]]
+name = "TiltBrush.exe"
+type = "Game"
+
+[[rule]]
+name = "Timberborn.exe"
+type = "Game"
+
+[[rule]]
+name = "Timberman.exe"
+type = "Game"
+
+[[rule]]
+name = "TimbermanVS.exe"
+type = "Game"
+
+[[rule]]
+name = "Timber Rush.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeClickers.exe"
+type = "Game"
+
+[[rule]]
+name = "Timeflow.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheAncientSpectres.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeMysteries_TheFinalEnigma.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeShift.Exe"
+type = "Game"
+
+[[rule]]
+name = "Timespinner.exe"
+type = "Game"
+
+[[rule]]
+name = "Time Walker Dark World.exe"
+type = "Game"
+
+[[rule]]
+name = "Timeline Walker Dark World.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeWarpers.exe"
+type = "Game"
+
+[[rule]]
+name = "TimeWasters.exe"
+type = "Game"
+
+[[rule]]
+name = "Tin Can.exe"
+type = "Game"
+
+[[rule]]
+name = "Tingus.exe"
+type = "Game"
+
+[[rule]]
+name = "Tingus-Game.exe"
+type = "Game"
+
+[[rule]]
+name = "tinkerlands.exe"
+type = "Game"
+
+[[rule]]
+name = "tinyandbig.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Aquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Biomes Cozy Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Bookshop.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyBunny-32.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyBunny.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Dino Royale.exe"
+type = "Game"
+
+[[rule]]
+name = "CGH.exe"
+type = "Game"
+
+[[rule]]
+name = "Tinykin.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyPasture.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyRails.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Rogues.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny_shop_demo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Tiny_shop_demo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyTina.exe"
+type = "Game"
+
+[[rule]]
+name = "Wonderlands.exe"
+type = "Game"
+
+[[rule]]
+name = "Tiny Town VR.exe"
+type = "Game"
+
+[[rule]]
+name = "TinyTroopers.exe"
+type = "Game"
+
+[[rule]]
+name = "tis100.exe"
+type = "Game"
+
+[[rule]]
+name = "Titanfall.exe"
+type = "Game"
+
+[[rule]]
+name = "Titanfall_alt.exe"
+type = "Game"
+
+[[rule]]
+name = "Titanfall2.exe"
+type = "Game"
+
+[[rule]]
+name = "Titanfall2_trial.exe"
+type = "Game"
+
+[[rule]]
+name = "NorthstarLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "TFO.exe"
+type = "Game"
+
+[[rule]]
+name = "tfods.exe"
+type = "Game"
+
+[[rule]]
+name = "TitanFallOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "r1_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "TitaniumCourt.exe"
+type = "Game"
+
+[[rule]]
+name = "TQ.exe"
+type = "Game"
+
+[[rule]]
+name = "TQ2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TQ2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TITAN.exe"
+type = "Game"
+
+[[rule]]
+name = "tModLoader.exe"
+type = "Game"
+
+[[rule]]
+name = "busybox64.exe"
+type = "Game"
+
+[[rule]]
+name = "Toaster_reboot-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Toaster_reboot-Win64-DebugGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Toaster_reboot.exe"
+type = "Game"
+
+[[rule]]
+name = "To Be or Not to Be.exe"
+type = "Game"
+
+[[rule]]
+name = "backinthegroove.exe"
+type = "Game"
+
+[[rule]]
+name = "TOEM.exe"
+type = "Game"
+
+[[rule]]
+name = "togainunochi.exe"
+type = "Game"
+
+[[rule]]
+name = "TogetherAfterDark.exe"
+type = "Game"
+
+[[rule]]
+name = "TogetherBNB.exe"
+type = "Game"
+
+[[rule]]
+name = "TogetherMoonEscape.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TogetherMoonEscape-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ToHellWithHell.exe"
+type = "Game"
+
+[[rule]]
+name = "tokitori.exe"
+type = "Game"
+
+[[rule]]
+name = "tokitori2.exe"
+type = "Game"
+
+[[rule]]
+name = "CALL to EXIST.exe"
+type = "Game"
+
+[[rule]]
+name = "Tokyo Valkyries.exe"
+type = "Game"
+
+[[rule]]
+name = "TokyoXanadu.exe"
+type = "Game"
+
+[[rule]]
+name = "TokyoXtremeRacer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "tra.exe"
+type = "Game"
+
+[[rule]]
+name = "TombRaider.exe"
+type = "Game"
+
+[[rule]]
+name = "tombati.exe"
+type = "Game"
+
+[[rule]]
+name = "tombub.exe"
+type = "Game"
+
+[[rule]]
+name = "tomb.exe"
+type = "Game"
+
+[[rule]]
+name = "Tomb2.exe"
+type = "Game"
+
+[[rule]]
+name = "tomb3.exe"
+type = "Game"
+
+[[rule]]
+name = "tomb123.exe"
+type = "Game"
+
+[[rule]]
+name = "tomb4.exe"
+type = "Game"
+
+[[rule]]
+name = "tomb456.exe"
+type = "Game"
+
+[[rule]]
+name = "trl.exe"
+type = "Game"
+
+[[rule]]
+name = "tru.exe"
+type = "Game"
+
+[[rule]]
+name = "TRAOD.exe"
+type = "Game"
+
+[[rule]]
+name = "TRAOD_P3.exe"
+type = "Game"
+
+[[rule]]
+name = "TRAOD_P4.exe"
+type = "Game"
+
+[[rule]]
+name = "tombwater.exe"
+type = "Game"
+
+[[rule]]
+name = "endwar.exe"
+type = "Game"
+
+[[rule]]
+name = "Tom Clancy's EndWar Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "EndWar.exe"
+type = "Game"
+
+[[rule]]
+name = "GRAW.exe"
+type = "Game"
+
+[[rule]]
+name = "GRAW-standalone.exe"
+type = "Game"
+
+[[rule]]
+name = "graw2.exe"
+type = "Game"
+
+[[rule]]
+name = "graw2_dedicated.exe"
+type = "Game"
+
+[[rule]]
+name = "GRB.exe"
+type = "Game"
+
+[[rule]]
+name = "GRB_vulkan.exe"
+type = "Game"
+
+[[rule]]
+name = "Future Soldier DX11.exe"
+type = "Game"
+
+[[rule]]
+name = "Future Soldier DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "Future Soldier.exe"
+type = "Game"
+
+[[rule]]
+name = "GRW.exe"
+type = "Game"
+
+[[rule]]
+name = "RavenShield.exe"
+type = "Game"
+
+[[rule]]
+name = "R6-Extraction.exe"
+type = "Game"
+
+[[rule]]
+name = "R6Vegas_Game.exe"
+type = "Game"
+
+[[rule]]
+name = "R6Vegas2_Game.exe"
+type = "Game"
+
+[[rule]]
+name = "RainbowSixVegas2_SADS.exe"
+type = "Game"
+
+[[rule]]
+name = "splintercell.exe"
+type = "Game"
+
+[[rule]]
+name = "Blacklist_DX11_game.exe"
+type = "Game"
+
+[[rule]]
+name = "Blacklist_game.exe"
+type = "Game"
+
+[[rule]]
+name = "splintercell3.exe"
+type = "Game"
+
+[[rule]]
+name = "conviction_game.exe"
+type = "Game"
+
+[[rule]]
+name = "SCDALauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SplinterCell4.exe"
+type = "Game"
+
+[[rule]]
+name = "SCDA_online.exe"
+type = "Game"
+
+[[rule]]
+name = "SplinterCell2.exe"
+type = "Game"
+
+[[rule]]
+name = "thedivision.exe"
+type = "Game"
+
+[[rule]]
+name = "TheDivision2.exe"
+type = "Game"
+
+[[rule]]
+name = "thedivision2launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "EACLaunch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "THPS12.exe"
+type = "Game"
+
+[[rule]]
+name = "THPS34.exe"
+type = "Game"
+
+[[rule]]
+name = "Tools Up.exe"
+type = "Game"
+
+[[rule]]
+name = "ToothAndTail.exe"
+type = "Game"
+
+[[rule]]
+name = "TopHeroes_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "TopHeroes.exe"
+type = "Game"
+
+[[rule]]
+name = "To Pixelia.exe"
+type = "Game"
+
+[[rule]]
+name = "topspin2k25.exe"
+type = "Game"
+
+[[rule]]
+name = "ToramOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "Torchlight.exe"
+type = "Game"
+
+[[rule]]
+name = "Torchlight2.exe"
+type = "Game"
+
+[[rule]]
+name = "Frontiers-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Torebia Online.exe"
+type = "Game"
+
+[[rule]]
+name = "Toribash.exe"
+type = "Game"
+
+[[rule]]
+name = "toribashSP.exe"
+type = "Game"
+
+[[rule]]
+name = "TormentedSouls.exe"
+type = "Game"
+
+[[rule]]
+name = "TormentedSouls2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TormentedSouls2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TidesOfNumenera.exe"
+type = "Game"
+
+[[rule]]
+name = "TorqueDrift.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Drift-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TAE.EXE"
+type = "Game"
+
+[[rule]]
+name = "TotalA.exe"
+type = "Game"
+
+[[rule]]
+name = "Total Chaos.exe"
+type = "Game"
+
+[[rule]]
+name = "TotalConflictResistance.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TotalConflictResistance-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TotalFootball.exe"
+type = "Game"
+
+[[rule]]
+name = "TotallyAccurateBattlegrounds.exe"
+type = "Game"
+
+[[rule]]
+name = "TotallyAccurateBattleSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Totally Reliable Delivery Service.exe"
+type = "Game"
+
+[[rule]]
+name = "TotalTankSim.exe"
+type = "Game"
+
+[[rule]]
+name = "Attila.exe"
+type = "Game"
+
+[[rule]]
+name = "medieval2.exe"
+type = "Game"
+
+[[rule]]
+name = "Napoleon.exe"
+type = "Game"
+
+[[rule]]
+name = "Rome2.exe"
+type = "Game"
+
+[[rule]]
+name = "Total War ROME REMASTERED.exe"
+type = "Game"
+
+[[rule]]
+name = "shogun2.retail.exe"
+type = "Game"
+
+[[rule]]
+name = "Three_Kingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer2.exe"
+type = "Game"
+
+[[rule]]
+name = "Warhammer3.exe"
+type = "Game"
+
+[[rule]]
+name = "ToTheCore.exe"
+type = "Game"
+
+[[rule]]
+name = "SigCorp Minisode 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Siggy - Holiday Special.exe"
+type = "Game"
+
+[[rule]]
+name = "To the Moon - Sigmund Minisode 1.exe"
+type = "Game"
+
+[[rule]]
+name = "To the Moon - Sigmund Minisode 2.exe"
+type = "Game"
+
+[[rule]]
+name = "To the Moon.exe"
+type = "Game"
+
+[[rule]]
+name = "To The Rescue!.exe"
+type = "Game"
+
+[[rule]]
+name = "Totopia.exe"
+type = "Game"
+
+[[rule]]
+name = "Touge Shakai.exe"
+type = "Game"
+
+[[rule]]
+name = "adia.exe"
+type = "Game"
+
+[[rule]]
+name = "AA-Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "DankaguPL.exe"
+type = "Game"
+
+[[rule]]
+name = "LotusLandVReloaded.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Hero of Ice Fairy.exe"
+type = "Game"
+
+[[rule]]
+name = "thFSF.exe"
+type = "Game"
+
+[[rule]]
+name = "touhou_luna_nights.exe"
+type = "Game"
+
+[[rule]]
+name = "THMHJhp.exe"
+type = "Game"
+
+[[rule]]
+name = "Touhou Mystia Izakaya.exe"
+type = "Game"
+
+[[rule]]
+name = "Touken Ranbu Warriors.exe"
+type = "Game"
+
+[[rule]]
+name = "Toukiden2_EN.exe"
+type = "Game"
+
+[[rule]]
+name = "Toukiden2_JA.exe"
+type = "Game"
+
+[[rule]]
+name = "ToukidenKiwami_en.exe"
+type = "Game"
+
+[[rule]]
+name = "ToukidenKiwami_ja.exe"
+type = "Game"
+
+[[rule]]
+name = "ToukidenKiwami_tw.exe"
+type = "Game"
+
+[[rule]]
+name = "TouristBusSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Towa and the Guardians of the Sacred Tree.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower Accelerator.exe"
+type = "Game"
+
+[[rule]]
+name = "wv2ray.exe"
+type = "Game"
+
+[[rule]]
+name = "v2ray.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower Ball.exe"
+type = "Game"
+
+[[rule]]
+name = "Belfry.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Belfry-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "tower-dominion.exe"
+type = "Game"
+
+[[rule]]
+name = "TowerFactory.exe"
+type = "Game"
+
+[[rule]]
+name = "TowerFall.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower Of Babel.exe"
+type = "Game"
+
+[[rule]]
+name = "HottaLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "HottaGame.exe"
+type = "Game"
+
+[[rule]]
+name = "TowerOfTime.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower! Simulator 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TW.exe"
+type = "Game"
+
+[[rule]]
+name = "Tower Wizard.exe"
+type = "Game"
+
+[[rule]]
+name = "TownOfSalem.exe"
+type = "Game"
+
+[[rule]]
+name = "TownOfSalem2.exe"
+type = "Game"
+
+[[rule]]
+name = "TownOfSins.exe"
+type = "Game"
+
+[[rule]]
+name = "Towns.exe"
+type = "Game"
+
+[[rule]]
+name = "Townscaper.exe"
+type = "Game"
+
+[[rule]]
+name = "TownsmenRebuilt.exe"
+type = "Game"
+
+[[rule]]
+name = "TownToCity.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TownToCity-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ToxikkLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "TOXIKK.exe"
+type = "Game"
+
+[[rule]]
+name = "ToyboxTurbos.exe"
+type = "Game"
+
+[[rule]]
+name = "BackpackGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Game-TS3.exe"
+type = "Game"
+
+[[rule]]
+name = "ToyTinkerSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ToyTinkerSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TR-49.exe"
+type = "Game"
+
+[[rule]]
+name = "Track Day R.exe"
+type = "Game"
+
+[[rule]]
+name = "Trackmania.exe"
+type = "Game"
+
+[[rule]]
+name = "TrackmaniaTurbo.exe"
+type = "Game"
+
+[[rule]]
+name = "Tradesman.exe"
+type = "Game"
+
+[[rule]]
+name = "TrailNError.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TrailNError-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Trailmakers.exe"
+type = "Game"
+
+[[rule]]
+name = "TrailOut-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TrailOut.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Train45.exe"
+type = "Game"
+
+[[rule]]
+name = "Train45_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "trainatic.exe"
+type = "Game"
+
+[[rule]]
+name = "TrainCrew.exe"
+type = "Game"
+
+[[rule]]
+name = "TrainDriver2.exe"
+type = "Game"
+
+[[rule]]
+name = "Death.exe"
+type = "Game"
+
+[[rule]]
+name = "TrainLife.exe"
+type = "Game"
+
+[[rule]]
+name = "RailWorks64.exe"
+type = "Game"
+
+[[rule]]
+name = "RailWorksDX12_64.exe"
+type = "Game"
+
+[[rule]]
+name = "Railworks.exe"
+type = "Game"
+
+[[rule]]
+name = "TSR_STEAM.exe"
+type = "Game"
+
+[[rule]]
+name = "train-valley.exe"
+type = "Game"
+
+[[rule]]
+name = "TrainValley2.exe"
+type = "Game"
+
+[[rule]]
+name = "TANE.exe"
+type = "Game"
+
+[[rule]]
+name = "TRS19.exe"
+type = "Game"
+
+[[rule]]
+name = "trainz.exe"
+type = "Game"
+
+[[rule]]
+name = "Trakonius.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Trakonius-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TramSimVienna.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TramSimBootstrap.exe"
+type = "Game"
+
+[[rule]]
+name = "TramSimVienna-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Transcendence.exe"
+type = "Game"
+
+[[rule]]
+name = "tensei.exe"
+type = "Game"
+
+[[rule]]
+name = "Transformice.exe"
+type = "Game"
+
+[[rule]]
+name = "Transistor.exe"
+type = "Game"
+
+[[rule]]
+name = "Transit King Tycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "TransOcean2.exe"
+type = "Game"
+
+[[rule]]
+name = "TransOcean.exe"
+type = "Game"
+
+[[rule]]
+name = "td.exe"
+type = "Game"
+
+[[rule]]
+name = "TransportFever.exe"
+type = "Game"
+
+[[rule]]
+name = "TransportFever2.exe"
+type = "Game"
+
+[[rule]]
+name = "transportgiant.exe"
+type = "Game"
+
+[[rule]]
+name = "Jyosou_Souseiki.exe"
+type = "Game"
+
+[[rule]]
+name = "jyosou_shinwa.exe"
+type = "Game"
+
+[[rule]]
+name = "josou_jinjya.exe"
+type = "Game"
+
+[[rule]]
+name = "Trash.exe"
+type = "Game"
+
+[[rule]]
+name = "TrashGoblin.exe"
+type = "Game"
+
+[[rule]]
+name = "TravellersRest.exe"
+type = "Game"
+
+[[rule]]
+name = "Travellin Cats in Paris.exe"
+type = "Game"
+
+[[rule]]
+name = "Treasure Beach.exe"
+type = "Game"
+
+[[rule]]
+name = "TreasureChestClicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Trees Hate You.exe"
+type = "Game"
+
+[[rule]]
+name = "TrekToYomi.exe"
+type = "Game"
+
+[[rule]]
+name = "CPPFPS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CPPFPS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "trialsFMX.exe"
+type = "Game"
+
+[[rule]]
+name = "trials_fusion.exe"
+type = "Game"
+
+[[rule]]
+name = "TrialsOfFire.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TableTopBase-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Trials of Mana-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "trialsrising.exe"
+type = "Game"
+
+[[rule]]
+name = "Trials Survivors.exe"
+type = "Game"
+
+[[rule]]
+name = "TRIANGLE_STRATEGY.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TRIANGLE_STRATEGY-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PW.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PW-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tribal Hunter.exe"
+type = "Game"
+
+[[rule]]
+name = "tribalwars.exe"
+type = "Game"
+
+[[rule]]
+name = "TribesRivals.exe"
+type = "Game"
+
+[[rule]]
+name = "TribesAscend.exe"
+type = "Game"
+
+[[rule]]
+name = "TOM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TOM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TheTribloos2.exe"
+type = "Game"
+
+[[rule]]
+name = "TRICKING_0.exe"
+type = "Game"
+
+[[rule]]
+name = "trickydoors.exe"
+type = "Game"
+
+[[rule]]
+name = "TrickyDoors.exe"
+type = "Game"
+
+[[rule]]
+name = "TrickyTowers.exe"
+type = "Game"
+
+[[rule]]
+name = "TricolourLovestoryCE.exe"
+type = "Game"
+
+[[rule]]
+name = "TricolourLovestory_chs.exe"
+type = "Game"
+
+[[rule]]
+name = "TricolourLovestory_en.exe"
+type = "Game"
+
+[[rule]]
+name = "Trimps.exe"
+type = "Game"
+
+[[rule]]
+name = "trine2_game.exe"
+type = "Game"
+
+[[rule]]
+name = "trine3.exe"
+type = "Game"
+
+[[rule]]
+name = "trine4.exe"
+type = "Game"
+
+[[rule]]
+name = "trine5.exe"
+type = "Game"
+
+[[rule]]
+name = "trine1_game.exe"
+type = "Game"
+
+[[rule]]
+name = "trine.exe"
+type = "Game"
+
+[[rule]]
+name = "Trip to Vinelands.exe"
+type = "Game"
+
+[[rule]]
+name = "Trizon.exe"
+type = "Game"
+
+[[rule]]
+name = "TromboneChamp.exe"
+type = "Game"
+
+[[rule]]
+name = "Trophy Fishing 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Tropical.exe"
+type = "Game"
+
+[[rule]]
+name = "PBS.exe"
+type = "Game"
+
+[[rule]]
+name = "tropico3.exe"
+type = "Game"
+
+[[rule]]
+name = "Tropico4.exe"
+type = "Game"
+
+[[rule]]
+name = "Tropico5Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Tropico6-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Tropico6.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Tropico.EXE"
+type = "Game"
+
+[[rule]]
+name = "ProtoLion.exe"
+type = "Game"
+
+[[rule]]
+name = "Trove.exe"
+type = "Game"
+
+[[rule]]
+name = "Truck & Logistics Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "TruckRacer.exe"
+type = "Game"
+
+[[rule]]
+name = "trucks_n_trailers.exe"
+type = "Game"
+
+[[rule]]
+name = "TrueFear3.exe"
+type = "Game"
+
+[[rule]]
+name = "TrypFPV.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TrypFPV-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "tuki2.exe"
+type = "Game"
+
+[[rule]]
+name = "Tsukiniyorisou2.exe"
+type = "Game"
+
+[[rule]]
+name = "TouristTrophy.exe"
+type = "Game"
+
+[[rule]]
+name = "TT2.exe"
+type = "Game"
+
+[[rule]]
+name = "TT3.exe"
+type = "Game"
+
+[[rule]]
+name = "TTV2.exe"
+type = "Game"
+
+[[rule]]
+name = "Tumblestone.exe"
+type = "Game"
+
+[[rule]]
+name = "Tung Tung Tung Survival.exe"
+type = "Game"
+
+[[rule]]
+name = "Tunguska.exe"
+type = "Game"
+
+[[rule]]
+name = "Tunic.exe"
+type = "Game"
+
+[[rule]]
+name = "TUNNEL ESCAPE.exe"
+type = "Game"
+
+[[rule]]
+name = "TurboDismount.exe"
+type = "Game"
+
+[[rule]]
+name = "TurboDismount2.exe"
+type = "Game"
+
+[[rule]]
+name = "Turbo Overkill.exe"
+type = "Game"
+
+[[rule]]
+name = "turbopugDX.exe"
+type = "Game"
+
+[[rule]]
+name = "Turing Complete.exe"
+type = "Game"
+
+[[rule]]
+name = "Turtlesoup_PC.exe"
+type = "Game"
+
+[[rule]]
+name = "Turtlesoup_PC_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "TurtleSoupLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Turmoil.exe"
+type = "Game"
+
+[[rule]]
+name = "Turmoil_PC_Full.exe"
+type = "Game"
+
+[[rule]]
+name = "Turnip Boy Commits Tax Evasion.exe"
+type = "Game"
+
+[[rule]]
+name = "TurnSignal.exe"
+type = "Game"
+
+[[rule]]
+name = "sobek_Shipping_Steam_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Turok2.exe"
+type = "Game"
+
+[[rule]]
+name = "TurretGirls.exe"
+type = "Game"
+
+[[rule]]
+name = "12M.exe"
+type = "Game"
+
+[[rule]]
+name = "TwilightStruggle.exe"
+type = "Game"
+
+[[rule]]
+name = "TwilightWars.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TwilightWars-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Twinkleby.exe"
+type = "Game"
+
+[[rule]]
+name = "Twin Shot Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "TPC.exe"
+type = "Game"
+
+[[rule]]
+name = "TPH.exe"
+type = "Game"
+
+[[rule]]
+name = "TPM.exe"
+type = "Game"
+
+[[rule]]
+name = "2WSG.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoWorlds.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoWorlds_RADEON.exe"
+type = "Game"
+
+[[rule]]
+name = "TW2CD.exe"
+type = "Game"
+
+[[rule]]
+name = "TW2POTFFSG.exe"
+type = "Game"
+
+[[rule]]
+name = "TW2SG.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoWorlds2.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoWorlds2Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "TwoWorlds2_DX10.exe"
+type = "Game"
+
+[[rule]]
+name = "Type_Or_Die.exe"
+type = "Game"
+
+[[rule]]
+name = "typerider.exe"
+type = "Game"
+
+[[rule]]
+name = "Typerider.exe"
+type = "Game"
+
+[[rule]]
+name = "WinTS.exe"
+type = "Game"
+
+[[rule]]
+name = "Tyranny.exe"
+type = "Game"
+
+[[rule]]
+name = "TyranoBuilder.exe"
+type = "Game"
+
+[[rule]]
+name = "Tyrion1.exe"
+type = "Game"
+
+[[rule]]
+name = "TyrClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TyrClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "TY.exe"
+type = "Game"
+
+[[rule]]
+name = "Tzar.exe"
+type = "Game"
+
+[[rule]]
+name = "Tzar_.exe"
+type = "Game"
+
+[[rule]]
+name = "TzarCampaign.exe"
+type = "Game"

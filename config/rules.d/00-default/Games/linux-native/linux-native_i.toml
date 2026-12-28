@@ -1,0 +1,287 @@
+[[rule]]
+name = "ibbobb.elf"
+type = "Game"
+
+[[rule]]
+name = "ibbobb-i386.elf"
+type = "Game"
+
+[[rule]]
+name = "IcewindDale"
+type = "Game"
+
+[[rule]]
+name = "Idle Cave Miner.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ICE.x86"
+type = "Game"
+
+[[rule]]
+name = "Idle Dyson Swarm.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Idle Hacking"
+type = "Game"
+
+[[rule]]
+name = "Idle Research.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IdleWizard.x86_64"
+type = "Game"
+
+[[rule]]
+name = "itrtg.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IdolManager.x86_64"
+type = "Game"
+
+[[rule]]
+name = "idols_of_ash.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IDUN.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IGTAP.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IHNMAIMS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ImmortalRedneck.x64"
+type = "Game"
+
+[[rule]]
+name = "I'm on Observation Duty.x86_64"
+type = "Game"
+
+[[rule]]
+name = "I'm on Observation Duty 8"
+type = "Game"
+
+[[rule]]
+name = "imperator"
+type = "Game"
+
+[[rule]]
+name = "ig2"
+type = "Game"
+
+[[rule]]
+name = "ImpostorFactory.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Increlution"
+type = "Game"
+
+[[rule]]
+name = "IncrementalAdventures"
+type = "Game"
+
+[[rule]]
+name = "IGTM"
+type = "Game"
+
+[[rule]]
+name = "Indivisible.x86_64-pc-linux-gnu"
+type = "Game"
+
+[[rule]]
+name = "IndustryIdle"
+type = "Game"
+
+[[rule]]
+name = "In_Exilium_Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Survivors"
+type = "Game"
+
+[[rule]]
+name = "infinifactory.x86"
+type = "Game"
+
+[[rule]]
+name = "infinifactory.x86_64"
+type = "Game"
+
+[[rule]]
+name = "infinitode-2"
+type = "Game"
+
+[[rule]]
+name = "Influent.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IN HEAT.x86_64"
+type = "Game"
+
+[[rule]]
+name = "InnocenceOrMoney"
+type = "Game"
+
+[[rule]]
+name = "Innocent Girl.x86_64"
+type = "Game"
+
+[[rule]]
+name = "fcengine-bin32"
+type = "Game"
+
+[[rule]]
+name = "Inscryption.x86"
+type = "Game"
+
+[[rule]]
+name = "Inscryption.x86_64"
+type = "Game"
+
+[[rule]]
+name = "InsideJennifer"
+type = "Game"
+
+[[rule]]
+name = "Insider_Trading.x86_64"
+type = "Game"
+
+[[rule]]
+name = "insurgency_linux"
+type = "Game"
+
+[[rule]]
+name = "Intergalactic Bubbles.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Intergalactic Bubbles.x86"
+type = "Game"
+
+[[rule]]
+name = "InterstellarMarines.x64"
+type = "Game"
+
+[[rule]]
+name = "InterstellarMarines.x86"
+type = "Game"
+
+[[rule]]
+name = "isg.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Intertwined"
+type = "Game"
+
+[[rule]]
+name = "Breach"
+type = "Game"
+
+[[rule]]
+name = "Necrovale.x64"
+type = "Game"
+
+[[rule]]
+name = "intrusion2"
+type = "Game"
+
+[[rule]]
+name = "invisibleinc"
+type = "Game"
+
+[[rule]]
+name = "fury.bin"
+type = "Game"
+
+[[rule]]
+name = "ioquake3"
+type = "Game"
+
+[[rule]]
+name = "quake3"
+type = "Game"
+
+[[rule]]
+name = "iortcw-mp"
+type = "Game"
+
+[[rule]]
+name = "iortcw-sp"
+type = "Game"
+
+[[rule]]
+name = "iowolfmp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "iowolfsp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "igeb2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "igeb2"
+type = "Game"
+
+[[rule]]
+name = "ironmarines.x86"
+type = "Game"
+
+[[rule]]
+name = "ironmarines.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IronSnout"
+type = "Game"
+
+[[rule]]
+name = "ironwail"
+type = "Game"
+
+[[rule]]
+name = "ISLANDERS.x86"
+type = "Game"
+
+[[rule]]
+name = "ISLANDERS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Isonzo"
+type = "Game"
+
+[[rule]]
+name = "Is This Seat Taken.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Its Fine Demo.x86_64"
+type = "Game"
+
+[[rule]]
+name = "IttleDew.x86"
+type = "Game"
+
+[[rule]]
+name = "WaniGame"
+type = "Game"
+
+[[rule]]
+name = "Exocolonist.x86_64"
+type = "Game"

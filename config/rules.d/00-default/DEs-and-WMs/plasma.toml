@@ -1,0 +1,79 @@
+[[rule]]
+name = "dolphin"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "spectacle"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "plasma-discover"
+type = "OOM_NO_KILL"
+
+[[rule]]
+name = "DiscoverNotifier"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "baloo_file"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "baloorunner"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "baloo_file_extractor"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kded6"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kaccess"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kclockd"
+type = "Service"
+
+[[rule]]
+name = "knighttimed"
+type = "Service"
+
+[[rule]]
+name = "ksmserver"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "krunner"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "kwin_wayland"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "kwin_wayland_wrapper"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "kwin_x11"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "plasmashell"
+nice = -6
+
+[[rule]]
+name = "org_kde_powerdevil"
+type = "Service"
+
+[[rule]]
+name = "kwalletd6"
+type = "Service"
+
+[[rule]]
+name = "ksecretd"
+type = "Service"

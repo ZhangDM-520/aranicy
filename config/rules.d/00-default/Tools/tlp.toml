@@ -1,0 +1,11 @@
+[[rule]]
+name = "tlp"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "tlp-rdw"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "tlp-stat"
+type = "BG_CPUIO"

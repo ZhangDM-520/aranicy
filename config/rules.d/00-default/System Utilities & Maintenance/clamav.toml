@@ -1,0 +1,7 @@
+[[rule]]
+name = "clamd"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "clamui"
+type = "Service"

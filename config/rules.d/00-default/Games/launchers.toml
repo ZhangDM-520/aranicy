@@ -1,0 +1,231 @@
+[[rule]]
+name = "gogdl"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "heroic"
+type = "Service"
+
+[[rule]]
+name = "legendary"
+type = "Launcher"
+
+[[rule]]
+name = "hydralauncher"
+type = "Doc-View"
+
+[[rule]]
+name = "hydra-python-rpc"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Hydra"
+type = "Launcher"
+
+[[rule]]
+name = "Arc.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcChat.exe"
+type = "Chat"
+
+[[rule]]
+name = "ArcDepends.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcLite.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcLiteReport.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcOverlay.exe"
+type = "Service"
+
+[[rule]]
+name = "ArcRepair.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcUpdate.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ArcWebviewRender.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "GameCenter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EpicGamesLauncher.exe"
+type = "Launcher"
+
+[[rule]]
+name = "EpicWebHelper.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "Origin.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "EADesktop.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "EALauncher.exe"
+type = "Launcher"
+
+[[rule]]
+name = "EABackgroundService.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EAConnect_microsoft.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EACrashReporter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EAGEP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EALaunchHelper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EAStreamProxy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EAUninstall.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ErrorReporter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GetGameToken32.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GetGameToken64.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IGOProxy32.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Link2EA.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OriginLegacyCompatibility.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "EACoreServer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "prismlauncher"
+type = "Game"
+
+[[rule]]
+name = "elyprismlauncher"
+type = "Game"
+
+[[rule]]
+name = "modrinth-app"
+type = "Launcher"
+
+[[rule]]
+name = "modrinth-app-wrapped"
+type = "Launcher"
+
+[[rule]]
+name = "fjordlauncher"
+type = "Game"
+
+[[rule]]
+name = "bottles"
+type = "Launcher"
+
+[[rule]]
+name = "QtWebEngineProcess.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "steam"
+type = "Launcher"
+
+[[rule]]
+name = "steam.sh"
+type = "Launcher"
+
+[[rule]]
+name = "steamwebhelper"
+type = "Doc-View"
+
+[[rule]]
+name = "Steam.exe"
+type = "Launcher"
+
+[[rule]]
+name = "vrserver"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "steamwebhelper.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "UbisoftGameLaun"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "upc.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "UplayWebCore.exe"
+type = "Doc-View"
+
+[[rule]]
+name = "com.github.tkashkin.gamehub"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "wivrn-dashboard"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "wivrn-server"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "monado-service"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "alvr-launcher"
+type = "Launcher"
+
+[[rule]]
+name = "alvr-dashboard"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "samp.exe"
+type = "Launcher"

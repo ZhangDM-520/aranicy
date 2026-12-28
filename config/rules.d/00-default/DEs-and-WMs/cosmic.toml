@@ -1,0 +1,119 @@
+[[rule]]
+name = "cosmic-bg"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-osd"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-idle"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-comp"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-randr"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-panel"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-session"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-app-list"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-a11y"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-audio"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-battery"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-bluetooth"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-input-sources"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-minimize"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-network"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-notifications"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-power"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-status-area"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-tiling"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-time"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applet-workspaces"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-applets"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-panel-button"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-launcher"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-screenshot"
+type = "Doc-View"
+
+[[rule]]
+name = "cosmic-app-library"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "cosmic-notifications"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-settings-daemon"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "cosmic-workspaces"
+type = "OOM_NO_KILL"
+
+[[rule]]
+name = "cosmic-reader"
+type = "Doc-View"

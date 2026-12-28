@@ -1,0 +1,1671 @@
+[[rule]]
+name = "GK1.exe"
+type = "Game"
+
+[[rule]]
+name = "gcss.exe"
+type = "Game"
+
+[[rule]]
+name = "Gaiadon.exe"
+type = "Game"
+
+[[rule]]
+name = "GalCiv3.exe"
+type = "Game"
+
+[[rule]]
+name = "GalCiv2.exe"
+type = "Game"
+
+[[rule]]
+name = "GalCiv.exe"
+type = "Game"
+
+[[rule]]
+name = "GalCiv4.exe"
+type = "Game"
+
+[[rule]]
+name = "GalacticGlitch.exe"
+type = "Game"
+
+[[rule]]
+name = "Galaxy Burger.exe"
+type = "Game"
+
+[[rule]]
+name = "GalaxyIdleClicker.exe"
+type = "Game"
+
+[[rule]]
+name = "GalaxyLifeUE5.exe"
+type = "Game"
+
+[[rule]]
+name = "Galaxy Life.exe"
+type = "Game"
+
+[[rule]]
+name = "GoF2Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "GOF2.exe"
+type = "Game"
+
+[[rule]]
+name = "GalGun2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GalGun2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gamble With Your Friends.exe"
+type = "Game"
+
+[[rule]]
+name = "Gambonanza.exe"
+type = "Game"
+
+[[rule]]
+name = "GameCompressor.exe"
+type = "Game"
+
+[[rule]]
+name = "GameDEC-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GameDevTycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "GameMakerStudio.exe"
+type = "Game"
+
+[[rule]]
+name = "ShippingPC-AGOTGame.exe"
+type = "Game"
+
+[[rule]]
+name = "GotPC.exe"
+type = "Game"
+
+[[rule]]
+name = "GamingCafeSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GamingCafeSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gang Beasts.exe"
+type = "Game"
+
+[[rule]]
+name = "NebulaCoopProject.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NebulaCoopProject-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Hood.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Hood-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "gaokao100.exe"
+type = "Game"
+
+[[rule]]
+name = "Gaokao100.exe"
+type = "Game"
+
+[[rule]]
+name = "Garden Galaxy.exe"
+type = "Game"
+
+[[rule]]
+name = "GardenLife.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GardenLife-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garden of Witches.exe"
+type = "Game"
+
+[[rule]]
+name = "GardenPaws.exe"
+type = "Game"
+
+[[rule]]
+name = "Garfield_Master7.exe"
+type = "Game"
+
+[[rule]]
+name = "GarfieldKartNoMulti.exe"
+type = "Game"
+
+[[rule]]
+name = "Garfield Kart Furious Racing.exe"
+type = "Game"
+
+[[rule]]
+name = "GargadusasTower.exe"
+type = "Game"
+
+[[rule]]
+name = "GarlicBuilder.exe"
+type = "Game"
+
+[[rule]]
+name = "gmod.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten_of_Banban.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Garten_of_Banban_VR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 0.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_0-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 6.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_6-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 7.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_7-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Garten of Banban 8.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Clay_8-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "WarInTheEast.exe"
+type = "Game"
+
+[[rule]]
+name = "WarInTheEast2.exe"
+type = "Game"
+
+[[rule]]
+name = "WarInTheWest.exe"
+type = "Game"
+
+[[rule]]
+name = "GGDedicatedServerLauncher.exe"
+type = "Service"
+
+[[rule]]
+name = "GasGuzzlers.exe"
+type = "Game"
+
+[[rule]]
+name = "Gatekeeper.exe"
+type = "Game"
+
+[[rule]]
+name = "GatoRoboto.exe"
+type = "Game"
+
+[[rule]]
+name = "gauntlet.exe"
+type = "Game"
+
+[[rule]]
+name = "GearBlocks.exe"
+type = "Game"
+
+[[rule]]
+name = "GearCity.exe"
+type = "Game"
+
+[[rule]]
+name = "GearCityFBS1.exe"
+type = "Game"
+
+[[rule]]
+name = "GearCity_ModToolSuite.exe"
+type = "Game"
+
+[[rule]]
+name = "VideoSettings.exe"
+type = "Game"
+
+[[rule]]
+name = "geareo.exe"
+type = "Game"
+
+[[rule]]
+name = "Gears5.exe"
+type = "Game"
+
+[[rule]]
+name = "Gears5_EAC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GOWDE-Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "GearsTactics.exe"
+type = "Game"
+
+[[rule]]
+name = "Traktor.Amalgam.Game.App.exe"
+type = "Game"
+
+[[rule]]
+name = "GeckoGods.exe"
+type = "Game"
+
+[[rule]]
+name = "GeckoShop.exe"
+type = "Game"
+
+[[rule]]
+name = "Gedonia.exe"
+type = "Game"
+
+[[rule]]
+name = "Gedonia 2.exe"
+type = "Game"
+
+[[rule]]
+name = "GemCraft Chasing Shadows.exe"
+type = "Game"
+
+[[rule]]
+name = "GemCraft Frostborn Wrath.exe"
+type = "Game"
+
+[[rule]]
+name = "Gemini Rue.exe"
+type = "Game"
+
+[[rule]]
+name = "gemini_rue_pc.exe"
+type = "Game"
+
+[[rule]]
+name = "winsetup.exe"
+type = "Game"
+
+[[rule]]
+name = "Gemporium.exe"
+type = "Game"
+
+[[rule]]
+name = "GemsOfWar.exe"
+type = "Game"
+
+[[rule]]
+name = "D1Game.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "D1Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GenerationZero_F.exe"
+type = "Game"
+
+[[rule]]
+name = "Genesis.exe"
+type = "Game"
+
+[[rule]]
+name = "GenitalJousting.exe"
+type = "Game"
+
+[[rule]]
+name = "Genome Guardian 2.exe"
+type = "Game"
+
+[[rule]]
+name = "YuanShen.exe"
+type = "Game"
+
+[[rule]]
+name = "GenshinImpact.exe"
+type = "Game"
+
+[[rule]]
+name = "GeoGuessr.exe"
+type = "Game"
+
+[[rule]]
+name = "GeometryDash.exe"
+type = "Game"
+
+[[rule]]
+name = "GW3.exe"
+type = "Game"
+
+[[rule]]
+name = "GeometryWars.exe"
+type = "Game"
+
+[[rule]]
+name = "Geronimo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Geronimo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gestalt.exe"
+type = "Game"
+
+[[rule]]
+name = "GetEven.exe"
+type = "Game"
+
+[[rule]]
+name = "goml.exe"
+type = "Game"
+
+[[rule]]
+name = "GOML.exe"
+type = "Game"
+
+[[rule]]
+name = "GettingOverIt.exe"
+type = "Game"
+
+[[rule]]
+name = "Get To Work.exe"
+type = "Game"
+
+[[rule]]
+name = "SwayzeGame.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostExile.exe"
+type = "Game"
+
+[[rule]]
+name = "GoaT.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostOfTokyoMain.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostOfTsushima.exe"
+type = "Game"
+
+[[rule]]
+name = "Ghostrunner2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Ghostrunner2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "makaimura_GG_RE.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostsOfTabor.exe"
+type = "Game"
+
+[[rule]]
+name = "GhostsOfTaborBE.exe"
+type = "Game"
+
+[[rule]]
+name = "GotBootstrapper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GhostSong.exe"
+type = "Game"
+
+[[rule]]
+name = "Ghost Trick.exe"
+type = "Game"
+
+[[rule]]
+name = "Ghost Watchers.exe"
+type = "Game"
+
+[[rule]]
+name = "GWT.exe"
+type = "Game"
+
+[[rule]]
+name = "GSGameExe.exe"
+type = "Game"
+
+[[rule]]
+name = "GSGameExe_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "GSLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "GigaBash.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TitanXX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GIGANTIC ARMY.exe"
+type = "Game"
+
+[[rule]]
+name = "GirlsFrontLine.exe"
+type = "Game"
+
+[[rule]]
+name = "Girls! Girls! Girls!.exe"
+type = "Game"
+
+[[rule]]
+name = "GladiatorCommand.exe"
+type = "Game"
+
+[[rule]]
+name = "Gladiator Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "Gladiators.exe"
+type = "Game"
+
+[[rule]]
+name = "Glass.exe"
+type = "Game"
+
+[[rule]]
+name = "Illusions.exe"
+type = "Game"
+
+[[rule]]
+name = "Glass Masquerade 4.exe"
+type = "Game"
+
+[[rule]]
+name = "Glimvale My Mini Overworld.exe"
+type = "Game"
+
+[[rule]]
+name = "City64.exe"
+type = "Game"
+
+[[rule]]
+name = "City.exe"
+type = "Game"
+
+[[rule]]
+name = "GlobalOps.exe"
+type = "Game"
+
+[[rule]]
+name = "GR.exe"
+type = "Game"
+
+[[rule]]
+name = "GR_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "WDlauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Gloomwood.exe"
+type = "Game"
+
+[[rule]]
+name = "HanXiongnuWars.exe"
+type = "Game"
+
+[[rule]]
+name = "gv.exe"
+type = "Game"
+
+[[rule]]
+name = "Daisenka.exe"
+type = "Game"
+
+[[rule]]
+name = "GlowBall.exe"
+type = "Game"
+
+[[rule]]
+name = "neosphere.exe"
+type = "Game"
+
+[[rule]]
+name = "GNOG.exe"
+type = "Game"
+
+[[rule]]
+name = "gnomes.exe"
+type = "Game"
+
+[[rule]]
+name = "gnomoria.exe"
+type = "Game"
+
+[[rule]]
+name = "Gnosia.exe"
+type = "Game"
+
+[[rule]]
+name = "GOALS.exe"
+type = "Game"
+
+[[rule]]
+name = "GoApeShip.exe"
+type = "Game"
+
+[[rule]]
+name = "GoatGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Goat2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Goat2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Goatsim_UE4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Goatsim_UE4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Goblin Attack-Idle Game.exe"
+type = "Game"
+
+[[rule]]
+name = "GoblinCamp.exe"
+type = "Game"
+
+[[rule]]
+name = "Goblin Cleanup.exe"
+type = "Game"
+
+[[rule]]
+name = "GoblinCompany.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GoblinCompany-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Goblin Burrow Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "GoblinNest.exe"
+type = "Game"
+
+[[rule]]
+name = "GoblinNestDemo_v1.08.exe"
+type = "Game"
+
+[[rule]]
+name = "SushiRoguelike.exe"
+type = "Game"
+
+[[rule]]
+name = "GoblinVyke.exe"
+type = "Game"
+
+[[rule]]
+name = "GobZ.exe"
+type = "Game"
+
+[[rule]]
+name = "Godbreakers.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Godbreakers_Steam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "nikke_launcher.exe"
+type = "Launcher"
+
+[[rule]]
+name = "nikke.exe"
+type = "Game"
+
+[[rule]]
+name = "GE2RB.exe"
+type = "Game"
+
+[[rule]]
+name = "ge3.exe"
+type = "Game"
+
+[[rule]]
+name = "GER.exe"
+type = "Game"
+
+[[rule]]
+name = "Aperion.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Aperion-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "God For A Day.exe"
+type = "Game"
+
+[[rule]]
+name = "godhood.exe"
+type = "Game"
+
+[[rule]]
+name = "Godius.exe"
+type = "Game"
+
+[[rule]]
+name = "Godlike Burger.exe"
+type = "Game"
+
+[[rule]]
+name = "GodMode.exe"
+type = "Game"
+
+[[rule]]
+name = "GoW.exe"
+type = "Game"
+
+[[rule]]
+name = "GoWR.exe"
+type = "Game"
+
+[[rule]]
+name = "God Of Weapons.exe"
+type = "Game"
+
+[[rule]]
+name = "godot.windows.opt.tools.64.exe"
+type = "Game"
+
+[[rule]]
+name = "godot.windows.opt.tools.32.exe"
+type = "Game"
+
+[[rule]]
+name = "MZGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MZGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Godsbane.exe"
+type = "Game"
+
+[[rule]]
+name = "gwbw.exe"
+type = "Game"
+
+[[rule]]
+name = "Godsworn.exe"
+type = "Game"
+
+[[rule]]
+name = "Godus.exe"
+type = "Game"
+
+[[rule]]
+name = "godus.exe"
+type = "Game"
+
+[[rule]]
+name = "GxKTitanChasers.exe"
+type = "Game"
+
+[[rule]]
+name = "gogh.exe"
+type = "Game"
+
+[[rule]]
+name = "ggn2015.exe"
+type = "Game"
+
+[[rule]]
+name = "ggn2016.exe"
+type = "Game"
+
+[[rule]]
+name = "Go Home Annie.exe"
+type = "Game"
+
+[[rule]]
+name = "Going Medieval.exe"
+type = "Game"
+
+[[rule]]
+name = "Going Under.exe"
+type = "Game"
+
+[[rule]]
+name = "goldenlap.exe"
+type = "Game"
+
+[[rule]]
+name = "Golden Light.exe"
+type = "Game"
+
+[[rule]]
+name = "GoldGoldAdventureGold.exe"
+type = "Game"
+
+[[rule]]
+name = "GoldMiningSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "GoldRushTheGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Gold Rush!.exe"
+type = "Game"
+
+[[rule]]
+name = "Golf Gang.exe"
+type = "Game"
+
+[[rule]]
+name = "GolfIt.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GolfIt-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Golf With Your Friends.exe"
+type = "Game"
+
+[[rule]]
+name = "Gomo.exe"
+type = "Game"
+
+[[rule]]
+name = "GONEfishing.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GONEfishing-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GoneHome.exe"
+type = "Game"
+
+[[rule]]
+name = "GoneHome32.exe"
+type = "Game"
+
+[[rule]]
+name = "November.exe"
+type = "Game"
+
+[[rule]]
+name = "Goobies_Vulkan.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Goobies_DX11.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Shooter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GooCubelets The Void.exe"
+type = "Game"
+
+[[rule]]
+name = "Deponia3.exe"
+type = "Game"
+
+[[rule]]
+name = "GoodCompany.exe"
+type = "Game"
+
+[[rule]]
+name = "Good Heavens.exe"
+type = "Game"
+
+[[rule]]
+name = "PizzaBusiness.exe"
+type = "Game"
+
+[[rule]]
+name = "Goofy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Goofy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Earth.exe"
+type = "Game"
+
+[[rule]]
+name = "Goose Goose Duck.exe"
+type = "Game"
+
+[[rule]]
+name = "Gord.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Gord-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GordianQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "GoreBox.exe"
+type = "Game"
+
+[[rule]]
+name = "Gore Sword.exe"
+type = "Game"
+
+[[rule]]
+name = "GoriCuddlyCarnage.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GoriCuddlyCarnage-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gorilla Tag.exe"
+type = "Game"
+
+[[rule]]
+name = "Gorky17.exe"
+type = "Game"
+
+[[rule]]
+name = "puzzle.exe"
+type = "Game"
+
+[[rule]]
+name = "GORN.exe"
+type = "Game"
+
+[[rule]]
+name = "GORN2.exe"
+type = "Game"
+
+[[rule]]
+name = "Gorogoa.exe"
+type = "Game"
+
+[[rule]]
+name = "Impostors.exe"
+type = "Game"
+
+[[rule]]
+name = "GothamKnights.exe"
+type = "Game"
+
+[[rule]]
+name = "GOTHIC.EXE"
+type = "Game"
+
+[[rule]]
+name = "GothicMod.exe"
+type = "Game"
+
+[[rule]]
+name = "Gothic3.exe"
+type = "Game"
+
+[[rule]]
+name = "Gothic III Forsaken Gods.exe"
+type = "Game"
+
+[[rule]]
+name = "gothic.exe"
+type = "Game"
+
+[[rule]]
+name = "GothicRemake.exe"
+type = "Game"
+
+[[rule]]
+name = "Goth Obsession Touch Adventure.exe"
+type = "Game"
+
+[[rule]]
+name = "windows.exe"
+type = "Game"
+
+[[rule]]
+name = "GOP3.exe"
+type = "Game"
+
+[[rule]]
+name = "gpbikes.exe"
+type = "Game"
+
+[[rule]]
+name = "GPRO.exe"
+type = "Game"
+
+[[rule]]
+name = "Era.exe"
+type = "Game"
+
+[[rule]]
+name = "grail.exe"
+type = "Game"
+
+[[rule]]
+name = "Helden.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Helden-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ge.exe"
+type = "Game"
+
+[[rule]]
+name = "GranblueFantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "granblue_fantasy_relink.exe"
+type = "Game"
+
+[[rule]]
+name = "granblue_fantasy_relink_endless_ragnarok_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "GBVS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GBVS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GrandChase.exe"
+type = "Game"
+
+[[rule]]
+name = "grandia.exe"
+type = "Game"
+
+[[rule]]
+name = "grandia2.exe"
+type = "Game"
+
+[[rule]]
+name = "GrandpaV4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GrandpaV4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "The Civil War (1861-1865).exe"
+type = "Game"
+
+[[rule]]
+name = "Grand Theft Auto.exe"
+type = "Game"
+
+[[rule]]
+name = "gta2.exe"
+type = "Game"
+
+[[rule]]
+name = "LaunchEFLC.exe"
+type = "Game"
+
+[[rule]]
+name = "EFLC.exe"
+type = "Game"
+
+[[rule]]
+name = "gta3.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayGTA3.exe"
+type = "Game"
+
+[[rule]]
+name = "LibertyCity.exe"
+type = "Game"
+
+[[rule]]
+name = "GTAIV.exe"
+type = "Game"
+
+[[rule]]
+name = "gta-sa.exe"
+type = "Game"
+
+[[rule]]
+name = "gta_sa.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayGTASanAndreas.exe"
+type = "Game"
+
+[[rule]]
+name = "SanAndreas.exe"
+type = "Game"
+
+[[rule]]
+name = "GTA5_Enhanced.exe"
+type = "Game"
+
+[[rule]]
+name = "GTA5_Enhanced_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "gta-vc.exe"
+type = "Game"
+
+[[rule]]
+name = "gta_vc.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayGTAViceCity.exe"
+type = "Game"
+
+[[rule]]
+name = "ViceCity.exe"
+type = "Game"
+
+[[rule]]
+name = "GTA5.exe"
+type = "Game"
+
+[[rule]]
+name = "Granny 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Granny Chapter Two.exe"
+type = "Game"
+
+[[rule]]
+name = "GrannyEscapeTogether-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GrannyEscapeTogether.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Granny-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Granny Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Granvir.exe"
+type = "Game"
+
+[[rule]]
+name = "graphwar.exe"
+type = "Game"
+
+[[rule]]
+name = "Grapples Galore.exe"
+type = "Game"
+
+[[rule]]
+name = "Grass Chopper.exe"
+type = "Game"
+
+[[rule]]
+name = "gravel.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "gravel-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Graveyard Gunslingers.exe"
+type = "Game"
+
+[[rule]]
+name = "Graveyard Keeper.exe"
+type = "Game"
+
+[[rule]]
+name = "starter_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "GravityCircuit.exe"
+type = "Game"
+
+[[rule]]
+name = "GZWClientSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GZWClientEAC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GreedFall.exe"
+type = "Game"
+
+[[rule]]
+name = "GreedFall2.exe"
+type = "Game"
+
+[[rule]]
+name = "NewGreedland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NewGreedland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RPGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RPGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Green Project.exe"
+type = "Game"
+
+[[rule]]
+name = "Gremlins_Inc.exe"
+type = "Game"
+
+[[rule]]
+name = "ClientLauncherG.exe"
+type = "Game"
+
+[[rule]]
+name = "GooG.exe"
+type = "Game"
+
+[[rule]]
+name = "Grey Hack.exe"
+type = "Game"
+
+[[rule]]
+name = "grid2.exe"
+type = "Game"
+
+[[rule]]
+name = "grid2_avx.exe"
+type = "Game"
+
+[[rule]]
+name = "Grid_win64_do.exe"
+type = "Game"
+
+[[rule]]
+name = "Grid_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "Grid_dx12_win64_do.exe"
+type = "Game"
+
+[[rule]]
+name = "Grid.exe"
+type = "Game"
+
+[[rule]]
+name = "GRIDAutosport.exe"
+type = "Game"
+
+[[rule]]
+name = "GRIDAutosport_avx.exe"
+type = "Game"
+
+[[rule]]
+name = "GridLegends.exe"
+type = "Game"
+
+[[rule]]
+name = "Griftlands.exe"
+type = "Game"
+
+[[rule]]
+name = "Grim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Grim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Grim Dawn.exe"
+type = "Game"
+
+[[rule]]
+name = "GRIME.exe"
+type = "Game"
+
+[[rule]]
+name = "GRIME II.exe"
+type = "Game"
+
+[[rule]]
+name = "GrimFandango.exe"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_SongOfTheDarkSwan.exe"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_TheForsakenBride.exe"
+type = "Game"
+
+[[rule]]
+name = "GrimmLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Grimshire.exe"
+type = "Game"
+
+[[rule]]
+name = "Grind Hero.exe"
+type = "Game"
+
+[[rule]]
+name = "GrindSurvivors.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GrindSurvivors-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Grip.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Grip-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GRIS.exe"
+type = "Game"
+
+[[rule]]
+name = "Simulatorita.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Simulatorita-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GroundBranch.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GroundBranch-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "GC1Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GC2Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "gcii.exe"
+type = "Game"
+
+[[rule]]
+name = "Maine-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Grounded.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Grounded2-WinGRTS-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Grounded2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GroundOfAces.exe"
+type = "Game"
+
+[[rule]]
+name = "GroundZero.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GroundZero-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Grow Defense.exe"
+type = "Game"
+
+[[rule]]
+name = "GrowHome.exe"
+type = "Game"
+
+[[rule]]
+name = "GrowingThingsUp.exe"
+type = "Game"
+
+[[rule]]
+name = "Growing Up.exe"
+type = "Game"
+
+[[rule]]
+name = "Grow.exe"
+type = "Game"
+
+[[rule]]
+name = "Growtopia.exe"
+type = "Game"
+
+[[rule]]
+name = "Grunn.exe"
+type = "Game"
+
+[[rule]]
+name = "gstring.exe"
+type = "Game"
+
+[[rule]]
+name = "GTFO.exe"
+type = "Game"
+
+[[rule]]
+name = "Get To The Orange Door.exe"
+type = "Game"
+
+[[rule]]
+name = "Guac2_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Guac2_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Guac.exe"
+type = "Game"
+
+[[rule]]
+name = "GOME.exe"
+type = "Game"
+
+[[rule]]
+name = "Guigui.exe"
+type = "Game"
+
+[[rule]]
+name = "Guildamation.exe"
+type = "Game"
+
+[[rule]]
+name = "Ultimate Dungeoneering.exe"
+type = "Game"
+
+[[rule]]
+name = "Gw2-64.exe"
+type = "Game"
+
+[[rule]]
+name = "StandaloneWindows64.exe"
+type = "Game"
+
+[[rule]]
+name = "GGST.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GGST-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ggx2.exe"
+type = "Game"
+
+[[rule]]
+name = "BootGGXrd.exe"
+type = "Game"
+
+[[rule]]
+name = "GGXXACPR_Win.exe"
+type = "Game"
+
+[[rule]]
+name = "Gujian3.exe"
+type = "Game"
+
+[[rule]]
+name = "Gun.exe"
+type = "Game"
+
+[[rule]]
+name = "GunboatGod.exe"
+type = "Game"
+
+[[rule]]
+name = "GunboundM.exe"
+type = "Game"
+
+[[rule]]
+name = "GunCraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Guncraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Gun Crazy.exe"
+type = "Game"
+
+[[rule]]
+name = "GB4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GB4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Gun Factory.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunfire Reborn.exe"
+type = "Game"
+
+[[rule]]
+name = "gunmetal.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunmetal.exe"
+type = "Game"
+
+[[rule]]
+name = "gunner-chan.exe"
+type = "Game"
+
+[[rule]]
+name = "GHPC.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunpoint.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunscape.exe"
+type = "Game"
+
+[[rule]]
+name = "ggc2.exe"
+type = "Game"
+
+[[rule]]
+name = "ggc.exe"
+type = "Game"
+
+[[rule]]
+name = "GW_Live_STEAM.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunsmith Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunsmith Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "Guns_of_Fury.exe"
+type = "Game"
+
+[[rule]]
+name = "Gunz2_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Guts and Glory.exe"
+type = "Game"
+
+[[rule]]
+name = "Gwent.exe"
+type = "Game"
+
+[[rule]]
+name = "GymBro.exe"
+type = "Game"
+
+[[rule]]
+name = "GymSimulator24.exe"
+type = "Game"

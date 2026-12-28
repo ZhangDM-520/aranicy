@@ -1,0 +1,183 @@
+[[rule]]
+name = "OCCT"
+type = "Game"
+
+[[rule]]
+name = "OctodadDadliestCatch"
+type = "Game"
+
+[[rule]]
+name = "OddRealm.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NNT.x86"
+type = "Game"
+
+[[rule]]
+name = "Odysseus_S1E1.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Odysseus_S1E1.x86"
+type = "Game"
+
+[[rule]]
+name = "OFF.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Offworld.x86_64"
+type = "Game"
+
+[[rule]]
+name = "OfLifeAndLand.x86_64"
+type = "Game"
+
+[[rule]]
+name = "OldWorld"
+type = "Game"
+
+[[rule]]
+name = "OMON_Simulator.x86_64"
+type = "Game"
+
+[[rule]]
+name = "oneshot"
+type = "Game"
+
+[[rule]]
+name = "OSFE.x86_64"
+type = "Game"
+
+[[rule]]
+name = "openmohaa"
+type = "Game"
+
+[[rule]]
+name = "omohaaded"
+type = "Game"
+
+[[rule]]
+name = "launch_openmohaa_base"
+type = "Game"
+
+[[rule]]
+name = "launch_openmohaa_breakthrough"
+type = "Game"
+
+[[rule]]
+name = "launch_openmohaa_spearhead"
+type = "Game"
+
+[[rule]]
+name = "openmw.x86_64"
+type = "Game"
+
+[[rule]]
+name = "openrct2"
+type = "Game"
+
+[[rule]]
+name = "openttd"
+type = "Game"
+
+[[rule]]
+name = "Oppidum.x64"
+type = "Game"
+
+[[rule]]
+name = "Lightning.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Lightning.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "OrganTrailLinux"
+type = "Game"
+
+[[rule]]
+name = "Orwell.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Ignorance.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Osmos"
+type = "Game"
+
+[[rule]]
+name = "osu!"
+type = "Game"
+
+[[rule]]
+name = "OurLifeNF"
+type = "Game"
+
+[[rule]]
+name = "OurRedString"
+type = "Game"
+
+[[rule]]
+name = "OLGame.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Out of Space.x86"
+type = "Game"
+
+[[rule]]
+name = "Out of Space.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ootp_linux32r"
+type = "Game"
+
+[[rule]]
+name = "Overcooked2.x86"
+type = "Game"
+
+[[rule]]
+name = "Overcooked2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Overgrowth.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Overgrowth.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Overload.x86"
+type = "Game"
+
+[[rule]]
+name = "Overload.x86_64"
+type = "Game"
+
+[[rule]]
+name = "overlord2"
+type = "Game"
+
+[[rule]]
+name = "Owlboy"
+type = "Game"
+
+[[rule]]
+name = "Oxenfree.x86"
+type = "Game"
+
+[[rule]]
+name = "OXENFREE"
+type = "Game"
+
+[[rule]]
+name = "OxygenNotIncluded"
+type = "Game"

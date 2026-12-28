@@ -1,0 +1,3035 @@
+[[rule]]
+name = "D1AL-ogue.exe"
+type = "Game"
+
+[[rule]]
+name = "DXM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DXM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "daikatana.exe"
+type = "Game"
+
+[[rule]]
+name = "DailyChthonicle.exe"
+type = "Game"
+
+[[rule]]
+name = "Daisho.exe"
+type = "Game"
+
+[[rule]]
+name = "Dakar2Game.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dakar2Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DDSS.exe"
+type = "Game"
+
+[[rule]]
+name = "Damned.exe"
+type = "Game"
+
+[[rule]]
+name = "Dancing Line.exe"
+type = "Game"
+
+[[rule]]
+name = "DandyAce.exe"
+type = "Game"
+
+[[rule]]
+name = "DR2_us.exe"
+type = "Game"
+
+[[rule]]
+name = "danganronpa s ultimate summer camp.exe"
+type = "Game"
+
+[[rule]]
+name = "DR1_us.exe"
+type = "Game"
+
+[[rule]]
+name = "V3Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Darfall.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkApp.exe"
+type = "Game"
+
+[[rule]]
+name = "Tavern.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonCrawler.exe"
+type = "Game"
+
+[[rule]]
+name = "DNL.exe"
+type = "Game"
+
+[[rule]]
+name = "darkbase01.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkBazaar.exe"
+type = "Game"
+
+[[rule]]
+name = "DDeception.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DDeception-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "darkdeity.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkDeity.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkDeity2.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkDevotion.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkEnvoy.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectNow.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectNow-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Darkest Dungeon II.exe"
+type = "Game"
+
+[[rule]]
+name = "Darkest Hour Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Darkest Hour.exe"
+type = "Game"
+
+[[rule]]
+name = "RedOrchestraLargeAddressAware.exe"
+type = "Game"
+
+[[rule]]
+name = "ROEdLAA.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkFuture.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DarkFuture-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dark Hours Prologue.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dark Hunting Ground.exe"
+type = "Game"
+
+[[rule]]
+name = "Dark Light.exe"
+type = "Game"
+
+[[rule]]
+name = "DLS.exe"
+type = "Game"
+
+[[rule]]
+name = "mm.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkOrbit.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkorbitLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "The5thFloor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "The5thFloor-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dark Roll Free Kick Challenge.exe"
+type = "Game"
+
+[[rule]]
+name = "darkscrolls.exe"
+type = "Game"
+
+[[rule]]
+name = "DS.exe"
+type = "Game"
+
+[[rule]]
+name = "DarksidersPC.exe"
+type = "Game"
+
+[[rule]]
+name = "DarksidersGenesis.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectMayhem-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Darksiders2.exe"
+type = "Game"
+
+[[rule]]
+name = "Darksiders3.exe"
+type = "Game"
+
+[[rule]]
+name = "darksiders1.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkSoulsIII.exe"
+type = "Game"
+
+[[rule]]
+name = "DARKSOULS.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkSoulsRemastered.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkSwitch.exe"
+type = "Game"
+
+[[rule]]
+name = "Darkwater.exe"
+type = "Game"
+
+[[rule]]
+name = "Darkwood.exe"
+type = "Game"
+
+[[rule]]
+name = "DARQ.exe"
+type = "Game"
+
+[[rule]]
+name = "Darwin.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Darwin-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Darwin's Paradox.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DarwinParadox-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DarzasDominion.exe"
+type = "Game"
+
+[[rule]]
+name = "DashPanelLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Data Center.exe"
+type = "Game"
+
+[[rule]]
+name = "DATE A LIVE RIO-REINCARNATION.exe"
+type = "Game"
+
+[[rule]]
+name = "Date Everything.exe"
+type = "Game"
+
+[[rule]]
+name = "DaveTheDiver.exe"
+type = "Game"
+
+[[rule]]
+name = "Davigo.exe"
+type = "Game"
+
+[[rule]]
+name = "Dawncaster.exe"
+type = "Game"
+
+[[rule]]
+name = "DefiantImmortalsSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DefiantImmortalsSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DawnOfMan.exe"
+type = "Game"
+
+[[rule]]
+name = "Dawnsbury Days.exe"
+type = "Game"
+
+[[rule]]
+name = "DaylightLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Daylight.exe"
+type = "Game"
+
+[[rule]]
+name = "Daymare_MASTER.exe"
+type = "Game"
+
+[[rule]]
+name = "dod.exe"
+type = "Game"
+
+[[rule]]
+name = "dod_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "dayofinfamy_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "dayofinfamy.exe"
+type = "Game"
+
+[[rule]]
+name = "Dott.exe"
+type = "Game"
+
+[[rule]]
+name = "DaysGone.exe"
+type = "Game"
+
+[[rule]]
+name = "DayZDiag_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "workbenchApp.exe"
+type = "Game"
+
+[[rule]]
+name = "DayZToolsLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "DCGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DCGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DCS.exe"
+type = "Game"
+
+[[rule]]
+name = "DCGAME.EXE"
+type = "Game"
+
+[[rule]]
+name = "Waterdeep.exe"
+type = "Game"
+
+[[rule]]
+name = "DDNet.exe"
+type = "Game"
+
+[[rule]]
+name = "DDoDGameSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DDoDGameSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PagodaSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PagodaSteamDemo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead Bits.exe"
+type = "Game"
+
+[[rule]]
+name = "deadbolt_game.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadByDaylight.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadByDaylight-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "deadcells.exe"
+type = "Game"
+
+[[rule]]
+name = "deadcells_gl.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadCore.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadEffect.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadEffect2.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadEndCity.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead Estate.exe"
+type = "Game"
+
+[[rule]]
+name = "ADVGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadFrontier2.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead In Antares.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead In Vinland.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadIsland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadIsland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadIslandRiptideGame.exe"
+type = "Game"
+
+[[rule]]
+name = "LOTDGame.exe"
+type = "Game"
+
+[[rule]]
+name = "DEADLINE_DELIVERY.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DEADLINE_DELIVERY-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadlineEscape.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadlineEscape-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Deadlink.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Deadlink-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "deadlock.exe"
+type = "Game"
+
+[[rule]]
+name = "project8.exe"
+type = "Game"
+
+[[rule]]
+name = "Deadly30.exe"
+type = "Game"
+
+[[rule]]
+name = "Deadly Days.exe"
+type = "Game"
+
+[[rule]]
+name = "DDSurvivors.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DDSurvivors-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadlyPremonition2.exe"
+type = "Game"
+
+[[rule]]
+name = "DPLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadMaze.exe"
+type = "Game"
+
+[[rule]]
+name = "DOA6.exe"
+type = "Game"
+
+[[rule]]
+name = "DOA6LR.exe"
+type = "Game"
+
+[[rule]]
+name = "DOAX_VV.exe"
+type = "Game"
+
+[[rule]]
+name = "DOAX_VV_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead Pixels.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadPoly.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadPoly-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadRising.exe"
+type = "Game"
+
+[[rule]]
+name = "deadrising2.exe"
+type = "Game"
+
+[[rule]]
+name = "deadrising2otr.exe"
+type = "Game"
+
+[[rule]]
+name = "deadrising3.exe"
+type = "Game"
+
+[[rule]]
+name = "deadrising4.exe"
+type = "Game"
+
+[[rule]]
+name = "DRDR.exe"
+type = "Game"
+
+[[rule]]
+name = "Deadside.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Deadside-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadSignal.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadSignal-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "deadspace2.exe"
+type = "Game"
+
+[[rule]]
+name = "deadspace3.exe"
+type = "Game"
+
+[[rule]]
+name = "ZRPG.exe"
+type = "Game"
+
+[[rule]]
+name = "deadswitch-combat.exe"
+type = "Game"
+
+[[rule]]
+name = "Dead Synchronicity.exe"
+type = "Game"
+
+[[rule]]
+name = "DeadzoneSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeadzoneSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DealersLife2.exe"
+type = "Game"
+
+[[rule]]
+name = "dearesther.exe"
+type = "Game"
+
+[[rule]]
+name = "DearEsther.exe"
+type = "Game"
+
+[[rule]]
+name = "Death and Taxes.exe"
+type = "Game"
+
+[[rule]]
+name = "Death Fungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "Death Howl.exe"
+type = "Game"
+
+[[rule]]
+name = "Deathless.exe"
+type = "Game"
+
+[[rule]]
+name = "Deathloop.exe"
+type = "Game"
+
+[[rule]]
+name = "Death Must Die.exe"
+type = "Game"
+
+[[rule]]
+name = "DEATH NOTE Killer Within.exe"
+type = "Game"
+
+[[rule]]
+name = "dr.exe"
+type = "Game"
+
+[[rule]]
+name = "Death Roads.exe"
+type = "Game"
+
+[[rule]]
+name = "prog.exe"
+type = "Game"
+
+[[rule]]
+name = "DeathsDoor.exe"
+type = "Game"
+
+[[rule]]
+name = "deathsgambit397.exe"
+type = "Game"
+
+[[rule]]
+name = "DS2.exe"
+type = "Game"
+
+[[rule]]
+name = "DeathTrap.exe"
+type = "Game"
+
+[[rule]]
+name = "DeathTrap_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "DeathTrap_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Decay - The Mare.exe"
+type = "Game"
+
+[[rule]]
+name = "Deceit.exe"
+type = "Game"
+
+[[rule]]
+name = "Deceit2Game-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeceiveInc.exe"
+type = "Game"
+
+[[rule]]
+name = "DeckOfHaunts.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeckOfHaunts-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "quiz-app.exe"
+type = "Game"
+
+[[rule]]
+name = "Deduction.exe"
+type = "Game"
+
+[[rule]]
+name = "Deducto2.exe"
+type = "Game"
+
+[[rule]]
+name = "DEEEER Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep Corp.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep Despair.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep Despair Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep Dish Dungeon - Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "DeepEclipse.exe"
+type = "Game"
+
+[[rule]]
+name = "Deepest Sword.exe"
+type = "Game"
+
+[[rule]]
+name = "FSD.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FSD-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueCore-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "RogueCore.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "RogueCore-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DRG Survivor.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep Sky Derelicts.exe"
+type = "Game"
+
+[[rule]]
+name = "DeepSnowDelivery.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DeepSnowDelivery-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeerAndBoy.exe"
+type = "Game"
+
+[[rule]]
+name = "DeerHunterFan.com TV - The Season.exe"
+type = "Game"
+
+[[rule]]
+name = "defcon.exe"
+type = "Game"
+
+[[rule]]
+name = "Defcon.exe"
+type = "Game"
+
+[[rule]]
+name = "DefendersQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "LevelEditor.exe"
+type = "Game"
+
+[[rule]]
+name = "DefenseGrid.exe"
+type = "Game"
+
+[[rule]]
+name = "GlyphClientInternal.exe"
+type = "Game"
+
+[[rule]]
+name = "DNFC.exe"
+type = "Game"
+
+[[rule]]
+name = "DefyGravity.exe"
+type = "Game"
+
+[[rule]]
+name = "DEG.exe"
+type = "Game"
+
+[[rule]]
+name = "dofs.exe"
+type = "Game"
+
+[[rule]]
+name = "Deified.exe"
+type = "Game"
+
+[[rule]]
+name = "DeliciousPGMS.exe"
+type = "Game"
+
+[[rule]]
+name = "Deliver At All Costs.exe"
+type = "Game"
+
+[[rule]]
+name = "DeliverUsMars-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeliverUsMars.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MoonMan.exe"
+type = "Game"
+
+[[rule]]
+name = "delivery-beyond.exe"
+type = "Game"
+
+[[rule]]
+name = "DeltaForceClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeltaForceClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "delta_particles.exe"
+type = "Game"
+
+[[rule]]
+name = "delven.exe"
+type = "Game"
+
+[[rule]]
+name = "delver.exe"
+type = "Game"
+
+[[rule]]
+name = "Delverium.exe"
+type = "Game"
+
+[[rule]]
+name = "DII_Beta.exe"
+type = "Game"
+
+[[rule]]
+name = "demeo.exe"
+type = "Game"
+
+[[rule]]
+name = "battlemarked.exe"
+type = "Game"
+
+[[rule]]
+name = "demigod.exe"
+type = "Game"
+
+[[rule]]
+name = "Democracy3.exe"
+type = "Game"
+
+[[rule]]
+name = "Democracy4.exe"
+type = "Game"
+
+[[rule]]
+name = "demoncrawl.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectK-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DEMON GAZE EXTRA.exe"
+type = "Game"
+
+[[rule]]
+name = "Demon Hunt.exe"
+type = "Game"
+
+[[rule]]
+name = "DemonLordJustABlock.exe"
+type = "Game"
+
+[[rule]]
+name = "Demonschool.exe"
+type = "Game"
+
+[[rule]]
+name = "APT.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "APT-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "APK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "APK-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "APK2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "APK2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DemonsTimeline.exe"
+type = "Game"
+
+[[rule]]
+name = "Demon Tides.exe"
+type = "Game"
+
+[[rule]]
+name = "DWW.exe"
+type = "Game"
+
+[[rule]]
+name = "Denizen.exe"
+type = "Game"
+
+[[rule]]
+name = "Denshattack_Proto.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Denshattack_Proto-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DeoVR.exe"
+type = "Game"
+
+[[rule]]
+name = "Depersonalization-Release.exe"
+type = "Game"
+
+[[rule]]
+name = "deponia4.exe"
+type = "Game"
+
+[[rule]]
+name = "DepravedLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Depraved.exe"
+type = "Game"
+
+[[rule]]
+name = "DepressionQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "DepthEd.exe"
+type = "Game"
+
+[[rule]]
+name = "DepthGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Depths Of Horror Mushroom Day.exe"
+type = "Game"
+
+[[rule]]
+name = "DerailValley.exe"
+type = "Game"
+
+[[rule]]
+name = "Descenders.exe"
+type = "Game"
+
+[[rule]]
+name = "DesertStalker.exe"
+type = "Game"
+
+[[rule]]
+name = "DeskGarden.exe"
+type = "Game"
+
+[[rule]]
+name = "DeskPawsRelease.exe"
+type = "Game"
+
+[[rule]]
+name = "Deskrawl.exe"
+type = "Game"
+
+[[rule]]
+name = "DesktopPlus.exe"
+type = "Game"
+
+[[rule]]
+name = "DesktopPlusUI.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Desktop Defender.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DesktopDungeons.exe"
+type = "Game"
+
+[[rule]]
+name = "DesktopExplorerDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "Desktop Fishing.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DesktopMate.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Desktop Nard.exe"
+type = "Game"
+
+[[rule]]
+name = "Pet.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Desktop Raid.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DS98.exe"
+type = "Game"
+
+[[rule]]
+name = "DS98_OpenGL.exe"
+type = "Game"
+
+[[rule]]
+name = "Deskworm.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Desordre.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Desordre-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Desperados III.exe"
+type = "Game"
+
+[[rule]]
+name = "desperados.exe"
+type = "Game"
+
+[[rule]]
+name = "Despotism3k.exe"
+type = "Game"
+
+[[rule]]
+name = "Despot's Game.exe"
+type = "Game"
+
+[[rule]]
+name = "destiny2.exe"
+type = "Game"
+
+[[rule]]
+name = "Zaohua.exe"
+type = "Game"
+
+[[rule]]
+name = "Destroyer The U-Boat Hunter.exe"
+type = "Game"
+
+[[rule]]
+name = "Desynced.exe"
+type = "Game"
+
+[[rule]]
+name = "DesyncedDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "Detective Grimoire.exe"
+type = "Game"
+
+[[rule]]
+name = "Detention.exe"
+type = "Game"
+
+[[rule]]
+name = "DETOUR.exe"
+type = "Game"
+
+[[rule]]
+name = "deusex.exe"
+type = "Game"
+
+[[rule]]
+name = "DeusEx.exe"
+type = "Game"
+
+[[rule]]
+name = "dxhr.exe"
+type = "Game"
+
+[[rule]]
+name = "DXHRDC.exe"
+type = "Game"
+
+[[rule]]
+name = "dx2.exe"
+type = "Game"
+
+[[rule]]
+name = "DX2Main.exe"
+type = "Game"
+
+[[rule]]
+name = "DXMD.exe"
+type = "Game"
+
+[[rule]]
+name = "Revision.exe"
+type = "Game"
+
+[[rule]]
+name = "DeusEx_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "dd.exe"
+type = "Game"
+
+[[rule]]
+name = "GPadCfg.exe"
+type = "Game"
+
+[[rule]]
+name = "dmc3se.exe"
+type = "Game"
+
+[[rule]]
+name = "DevilMayCry4_DX10.exe"
+type = "Game"
+
+[[rule]]
+name = "DevilMayCry4_DX9.exe"
+type = "Game"
+
+[[rule]]
+name = "DevilMayCry4SpecialEdition.exe"
+type = "Game"
+
+[[rule]]
+name = "DevilMayCry5.exe"
+type = "Game"
+
+[[rule]]
+name = "dmcLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "dmc1.exe"
+type = "Game"
+
+[[rule]]
+name = "dmc2.exe"
+type = "Game"
+
+[[rule]]
+name = "dmc3.exe"
+type = "Game"
+
+[[rule]]
+name = "Devil Spire Falls.exe"
+type = "Game"
+
+[[rule]]
+name = "DEVOUR.exe"
+type = "Game"
+
+[[rule]]
+name = "Dex.exe"
+type = "Game"
+
+[[rule]]
+name = "launchdf.exe"
+type = "Game"
+
+[[rule]]
+name = "binpatch.exe"
+type = "Game"
+
+[[rule]]
+name = "dfhack-run.exe"
+type = "Game"
+
+[[rule]]
+name = "DefenseGrid2_Release.exe"
+type = "Game"
+
+[[rule]]
+name = "Diablo III64.exe"
+type = "Game"
+
+[[rule]]
+name = "D2R.exe"
+type = "Game"
+
+[[rule]]
+name = "Diablo IV.exe"
+type = "Game"
+
+[[rule]]
+name = "Diamond.exe"
+type = "Game"
+
+[[rule]]
+name = "GemClicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Dice.exe"
+type = "Game"
+
+[[rule]]
+name = "dice a million.exe"
+type = "Game"
+
+[[rule]]
+name = "Dice & Fold.exe"
+type = "Game"
+
+[[rule]]
+name = "Dicefolk.exe"
+type = "Game"
+
+[[rule]]
+name = "Dice Gambit.exe"
+type = "Game"
+
+[[rule]]
+name = "Dice-Kingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "Diceomancer.exe"
+type = "Game"
+
+[[rule]]
+name = "DiceWithDeath.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DiceWithDeath-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "diceydungeons.exe"
+type = "Game"
+
+[[rule]]
+name = "DictatorsNoPeaceCountryballs.exe"
+type = "Game"
+
+[[rule]]
+name = "Die in the Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "DieselBrothers.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DieselBrothers-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "malie.exe"
+type = "Game"
+
+[[rule]]
+name = "DifferentStrokes.exe"
+type = "Game"
+
+[[rule]]
+name = "DigDigDrill.exe"
+type = "Game"
+
+[[rule]]
+name = "Digger-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Diggin.exe"
+type = "Game"
+
+[[rule]]
+name = "Diggles.exe"
+type = "Game"
+
+[[rule]]
+name = "DMLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GDMO.exe"
+type = "Game"
+
+[[rule]]
+name = "Digimon Story CS.exe"
+type = "Game"
+
+[[rule]]
+name = "DigimonSurvive.exe"
+type = "Game"
+
+[[rule]]
+name = "Digimon World Next Order.exe"
+type = "Game"
+
+[[rule]]
+name = "GraveLayer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "GraveLayer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DigitalMate.exe"
+type = "Game"
+
+[[rule]]
+name = "DigOrDie.exe"
+type = "Game"
+
+[[rule]]
+name = "Digseum.exe"
+type = "Game"
+
+[[rule]]
+name = "Dimhaven Enigmas.exe"
+type = "Game"
+
+[[rule]]
+name = "Dimhaven - The Lost Source.exe"
+type = "Game"
+
+[[rule]]
+name = "Dimraeth.exe"
+type = "Game"
+
+[[rule]]
+name = "Dinkum.exe"
+type = "Game"
+
+[[rule]]
+name = "DinoBlade-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DinoBlade.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "4249130_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "DINO.exe"
+type = "Game"
+
+[[rule]]
+name = "4249140_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Dino2.exe"
+type = "Game"
+
+[[rule]]
+name = "dinodday.exe"
+type = "Game"
+
+[[rule]]
+name = "Dino Run DX.exe"
+type = "Game"
+
+[[rule]]
+name = "Dino_GamesForFarm.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dino_GamesForFarm-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dinosaur Fossil Hunter.exe"
+type = "Game"
+
+[[rule]]
+name = "Dinotica.exe"
+type = "Game"
+
+[[rule]]
+name = "Diplomacy is Not an Option.exe"
+type = "Game"
+
+[[rule]]
+name = "Diplomacy is Not an Option Shareware.exe"
+type = "Game"
+
+[[rule]]
+name = "Directive8020.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Directive8020-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dirt4.exe"
+type = "Game"
+
+[[rule]]
+name = "DIRT5.exe"
+type = "Game"
+
+[[rule]]
+name = "Dirt Clicker Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "drt.exe"
+type = "Game"
+
+[[rule]]
+name = "dirtrally2.exe"
+type = "Game"
+
+[[rule]]
+name = "ShooterGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DirtyBombLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dirty Business Free of Charge.exe"
+type = "Game"
+
+[[rule]]
+name = "DirtyLeague.exe"
+type = "Game"
+
+[[rule]]
+name = "DiscGolf.exe"
+type = "Game"
+
+[[rule]]
+name = "LauncherDisciplesDomination.exe"
+type = "Game"
+
+[[rule]]
+name = "DisciplesIII.exe"
+type = "Game"
+
+[[rule]]
+name = "LauncherDisciplesLiberation.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Disciples_Liberation.exe"
+type = "Game"
+
+[[rule]]
+name = "disco.exe"
+type = "Game"
+
+[[rule]]
+name = "c4.exe"
+type = "Game"
+
+[[rule]]
+name = "Discord Bot Maker.exe"
+type = "Game"
+
+[[rule]]
+name = "Discounty.exe"
+type = "Game"
+
+[[rule]]
+name = "Disfigure.exe"
+type = "Game"
+
+[[rule]]
+name = "disgaea2.exe"
+type = "Game"
+
+[[rule]]
+name = "Disgaea4pc.exe"
+type = "Game"
+
+[[rule]]
+name = "disgaea5.exe"
+type = "Game"
+
+[[rule]]
+name = "Disgaea7.exe"
+type = "Game"
+
+[[rule]]
+name = "Disgaea7R.exe"
+type = "Game"
+
+[[rule]]
+name = "dis1_st.exe"
+type = "Game"
+
+[[rule]]
+name = "Dishonored2.exe"
+type = "Game"
+
+[[rule]]
+name = "Dishonored_DO.exe"
+type = "Game"
+
+[[rule]]
+name = "ddv.exe"
+type = "Game"
+
+[[rule]]
+name = "DEM2.exe"
+type = "Game"
+
+[[rule]]
+name = "Rebrushed.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "recolored-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DisneyInfinity3.exe"
+type = "Game"
+
+[[rule]]
+name = "Disney.exe"
+type = "Game"
+
+[[rule]]
+name = "Cars.exe"
+type = "Game"
+
+[[rule]]
+name = "WALL-E.exe"
+type = "Game"
+
+[[rule]]
+name = "Disney_Speedstorm_x64_r.exe"
+type = "Game"
+
+[[rule]]
+name = "Disney_Speedstorm_x64_rtl.exe"
+type = "Game"
+
+[[rule]]
+name = "Dispatch-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dffnt.exe"
+type = "Game"
+
+[[rule]]
+name = "Distance.exe"
+type = "Game"
+
+[[rule]]
+name = "Distant_Space.exe"
+type = "Game"
+
+[[rule]]
+name = "DistantSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "DistantWorlds2.exe"
+type = "Game"
+
+[[rule]]
+name = "DistantWorlds.exe"
+type = "Game"
+
+[[rule]]
+name = "distraint.exe"
+type = "Game"
+
+[[rule]]
+name = "Distrust.exe"
+type = "Game"
+
+[[rule]]
+name = "DivekickD3D11.exe"
+type = "Game"
+
+[[rule]]
+name = "Dividebysheep.exe"
+type = "Game"
+
+[[rule]]
+name = "div.exe"
+type = "Game"
+
+[[rule]]
+name = "DivineFrequency.exe"
+type = "Game"
+
+[[rule]]
+name = "DCApp.exe"
+type = "Game"
+
+[[rule]]
+name = "Divinity2.exe"
+type = "Game"
+
+[[rule]]
+name = "DJMAX RESPECT V.exe"
+type = "Game"
+
+[[rule]]
+name = "DKonline.exe"
+type = "Game"
+
+[[rule]]
+name = "DLC.exe"
+type = "Game"
+
+[[rule]]
+name = "DMC-DevilMayCry.exe"
+type = "Game"
+
+[[rule]]
+name = "DNFDUEL.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DNFDUEL-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dobbel Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "Dodgy Deliveries.exe"
+type = "Game"
+
+[[rule]]
+name = "DOG_UE5.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DOG_UE5-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dogfight1942.exe"
+type = "Game"
+
+[[rule]]
+name = "Dogfight_1942_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "dogpile.exe"
+type = "Game"
+
+[[rule]]
+name = "Dogs.exe"
+type = "Game"
+
+[[rule]]
+name = "DogsOfWar.exe"
+type = "Game"
+
+[[rule]]
+name = "DogsOfWar_Master.exe"
+type = "Game"
+
+[[rule]]
+name = "dohnadohna.exe"
+type = "Game"
+
+[[rule]]
+name = "dohnadohna_eng.exe"
+type = "Game"
+
+[[rule]]
+name = "DkkStm.exe"
+type = "Game"
+
+[[rule]]
+name = "DOKAPON! Sword of Fury.exe"
+type = "Game"
+
+[[rule]]
+name = "DDLC.exe"
+type = "Game"
+
+[[rule]]
+name = "Doki Doki Literature Club Plus.exe"
+type = "Game"
+
+[[rule]]
+name = "Dollar.exe"
+type = "Game"
+
+[[rule]]
+name = "dollImpostor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "dollImpostor-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ToyFactory.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ToyFactory-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DollsNest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DollsNest-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DolocTown.exe"
+type = "Game"
+
+[[rule]]
+name = "Dominion.exe"
+type = "Game"
+
+[[rule]]
+name = "Dominions4.exe"
+type = "Game"
+
+[[rule]]
+name = "Dominions5.exe"
+type = "Game"
+
+[[rule]]
+name = "Dominions6.exe"
+type = "Game"
+
+[[rule]]
+name = "Do no Harm.exe"
+type = "Game"
+
+[[rule]]
+name = "dnftm.exe"
+type = "Game"
+
+[[rule]]
+name = "Do Not Feed the Monkeys 2099.exe"
+type = "Game"
+
+[[rule]]
+name = "DO NOT FEED THE VIRUS.exe"
+type = "Game"
+
+[[rule]]
+name = "dontescape.exe"
+type = "Game"
+
+[[rule]]
+name = "Don't Let It Starve.exe"
+type = "Game"
+
+[[rule]]
+name = "Don't Let It Starve DEMO.exe"
+type = "Game"
+
+[[rule]]
+name = "Don't Panic! It is Just Turbulence.exe"
+type = "Game"
+
+[[rule]]
+name = "Dont Play This.exe"
+type = "Game"
+
+[[rule]]
+name = "DontPullMeDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "DontScream-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dont_Scream.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DontScreamTogether-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DontSleepWithTheFishes.exe"
+type = "Game"
+
+[[rule]]
+name = "INCOLATUS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "INCOLATUS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DonutCounty.exe"
+type = "Game"
+
+[[rule]]
+name = "Doodle Empires.exe"
+type = "Game"
+
+[[rule]]
+name = "DoodleGod.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOMx64vk.exe"
+type = "Game"
+
+[[rule]]
+name = "Doom3.exe"
+type = "Game"
+
+[[rule]]
+name = "Doom3BFG.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOM64_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOM.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOM.EXE"
+type = "Game"
+
+[[rule]]
+name = "DOOMx64.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOMEternalx64vk.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOM II.exe"
+type = "Game"
+
+[[rule]]
+name = "Doomsday.exe"
+type = "Game"
+
+[[rule]]
+name = "launcher_release.exe"
+type = "Game"
+
+[[rule]]
+name = "DOOMTheDarkAges.exe"
+type = "Game"
+
+[[rule]]
+name = "DoorKickers.exe"
+type = "Game"
+
+[[rule]]
+name = "DoorKickers2.exe"
+type = "Game"
+
+[[rule]]
+name = "ActionSquad.exe"
+type = "Game"
+
+[[rule]]
+name = "ActionSquadEd.exe"
+type = "Game"
+
+[[rule]]
+name = "Doors Paradox.exe"
+type = "Game"
+
+[[rule]]
+name = "Doorways.exe"
+type = "Game"
+
+[[rule]]
+name = "DORaEMON STORY OF SEASONS.exe"
+type = "Game"
+
+[[rule]]
+name = "DORAEMON STORY OF SEASONS FotGK.exe"
+type = "Game"
+
+[[rule]]
+name = "Dordogne.exe"
+type = "Game"
+
+[[rule]]
+name = "Dorfromantik.exe"
+type = "Game"
+
+[[rule]]
+name = "dosa.exe"
+type = "Game"
+
+[[rule]]
+name = "dota2.exe"
+type = "Game"
+
+[[rule]]
+name = "dotAge.exe"
+type = "Game"
+
+[[rule]]
+name = "underlords.exe"
+type = "Game"
+
+[[rule]]
+name = "dot_defence.exe"
+type = "Game"
+
+[[rule]]
+name = "Double Dealers - Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "DoubleDragonGaiden_ROTD.exe"
+type = "Game"
+
+[[rule]]
+name = "DoubleDragon.exe"
+type = "Game"
+
+[[rule]]
+name = "DoubleShoulders.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DoubleShoulders-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dl.exe"
+type = "Game"
+
+[[rule]]
+name = "Downfall.exe"
+type = "Game"
+
+[[rule]]
+name = "DOWNFALL.exe"
+type = "Game"
+
+[[rule]]
+name = "downwell.exe"
+type = "Game"
+
+[[rule]]
+name = "Downwell.exe"
+type = "Game"
+
+[[rule]]
+name = "DPET.exe"
+type = "Game"
+
+[[rule]]
+name = "dps2.exe"
+type = "Game"
+
+[[rule]]
+name = "dracuriot.exe"
+type = "Game"
+
+[[rule]]
+name = "dracuriot64.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonAge2.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonAgeInquisition.exe"
+type = "Game"
+
+[[rule]]
+name = "DAOriginsLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Dragon Age The Veilguard.exe"
+type = "Game"
+
+[[rule]]
+name = "DBFighterZ.exe"
+type = "Game"
+
+[[rule]]
+name = "SparkingZERO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SparkingZERO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON BALL THE BREAKERS.exe"
+type = "Game"
+
+[[rule]]
+name = "DBXV.exe"
+type = "Game"
+
+[[rule]]
+name = "DBXV2.exe"
+type = "Game"
+
+[[rule]]
+name = "AT-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dragonheir.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonkinTheBanished.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DragonkinTheBanished-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonNest_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "DNSteamLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2_AS.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2_EU.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2_AS_TRIAL.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2_EU_TRIAL.exe"
+type = "Game"
+
+[[rule]]
+name = "DQB2_TRIAL.exe"
+type = "Game"
+
+[[rule]]
+name = "DQH2.exe"
+type = "Game"
+
+[[rule]]
+name = "DQH.exe"
+type = "Game"
+
+[[rule]]
+name = "DQIIIHD2DRemake.exe"
+type = "Game"
+
+[[rule]]
+name = "DQIandIIHD2DRemake.exe"
+type = "Game"
+
+[[rule]]
+name = "DQMonsters3.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonQuestTreasures.exe"
+type = "Game"
+
+[[rule]]
+name = "DQ7R.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DQ7R-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DQ7R_DEMO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DQ7R_DEMO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "OverwriteSettings.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DRAGON QUEST XI (No Denuvo).exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI (Test).exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI.exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI S.exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI S Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI S Demo (No Denuvo).exe"
+type = "Game"
+
+[[rule]]
+name = "DRAGON QUEST XI S Demo (Test).exe"
+type = "Game"
+
+[[rule]]
+name = "DragonRoad.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DragonRoad-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dnt.exe"
+type = "Game"
+
+[[rule]]
+name = "DD2.exe"
+type = "Game"
+
+[[rule]]
+name = "DD2CCS.exe"
+type = "Game"
+
+[[rule]]
+name = "DDDA.exe"
+type = "Game"
+
+[[rule]]
+name = "Dragon Shelter.exe"
+type = "Game"
+
+[[rule]]
+name = "DSClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DSClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonTraveler.exe"
+type = "Game"
+
+[[rule]]
+name = "DR3D_Streets2.exe"
+type = "Game"
+
+[[rule]]
+name = "thinclient.exe"
+type = "Game"
+
+[[rule]]
+name = "DMMd_ch_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "DMMd_trad_ch_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "DMMd_en_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "DRAPLINE.exe"
+type = "Game"
+
+[[rule]]
+name = "DrawAStickman.Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Drawful 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Draw&Guess.exe"
+type = "Game"
+
+[[rule]]
+name = "Drawquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "Codex.exe"
+type = "Game"
+
+[[rule]]
+name = "local-game-server-windows.exe"
+type = "Service"
+
+[[rule]]
+name = "DreadDawn.exe"
+type = "Game"
+
+[[rule]]
+name = "Dread Delusion.exe"
+type = "Game"
+
+[[rule]]
+name = "DREAD FLATS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "project_A-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DreadHunger.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DreadHunger-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dreadout.exe"
+type = "Game"
+
+[[rule]]
+name = "dreadout32.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamcore-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamcore.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ddadds.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreameaters.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dreameaters-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamfall Chapters.exe"
+type = "Game"
+
+[[rule]]
+name = "dreamfall.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreaming Isles.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamland.exe"
+type = "Game"
+
+[[rule]]
+name = "Dreamscaper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Dreamscaper-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dreamseeker.exe"
+type = "Game"
+
+[[rule]]
+name = "DreamsofDesire.exe"
+type = "Game"
+
+[[rule]]
+name = "DREDGE.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift86 V3.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift21.exe"
+type = "Game"
+
+[[rule]]
+name = "Drifter Star.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift Horizon.exe"
+type = "Game"
+
+[[rule]]
+name = "Driftland.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Driftland-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift Legends 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Drift Streets Japan.exe"
+type = "Game"
+
+[[rule]]
+name = "Drill Core.exe"
+type = "Game"
+
+[[rule]]
+name = "Drink Factory Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "DRIVERally.exe"
+type = "Game"
+
+[[rule]]
+name = "DriverBooster.exe"
+type = "Game"
+
+[[rule]]
+name = "Boost.exe"
+type = "Game"
+
+[[rule]]
+name = "DriverParallelLines.exe"
+type = "Game"
+
+[[rule]]
+name = "DR LIVESEY ROM AND DEATH EDITION.exe"
+type = "Game"
+
+[[rule]]
+name = "DroneSector.exe"
+type = "Game"
+
+[[rule]]
+name = "DropDisk.exe"
+type = "Game"
+
+[[rule]]
+name = "DropDuchy.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DropDuchy-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dropsy.exe"
+type = "Game"
+
+[[rule]]
+name = "Drova.exe"
+type = "Game"
+
+[[rule]]
+name = "DrugDealerSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DrugDealerSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DrugDealerSimulator2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DrugDealerSimulator2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DrugLordTycoon.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DrugLordTycoon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DW2.exe"
+type = "Game"
+
+[[rule]]
+name = "DW2Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "DSX.exe"
+type = "Game"
+
+[[rule]]
+name = "D-topia.exe"
+type = "Game"
+
+[[rule]]
+name = "Ducati.exe"
+type = "Game"
+
+[[rule]]
+name = "DucatiX64.exe"
+type = "Game"
+
+[[rule]]
+name = "Duck Detective - The Ghost of Glamping.exe"
+type = "Game"
+
+[[rule]]
+name = "Duck Detective - The Secret Salami.exe"
+type = "Game"
+
+[[rule]]
+name = "DuckGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Duckoleon.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Duckoleon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ducks.exe"
+type = "Game"
+
+[[rule]]
+name = "DUCKS.exe"
+type = "Game"
+
+[[rule]]
+name = "DuckSeason.exe"
+type = "Game"
+
+[[rule]]
+name = "DucksideClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DucksideClient_BE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DucksideClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DuckTales.exe"
+type = "Game"
+
+[[rule]]
+name = "DudeSimulator3.exe"
+type = "Game"
+
+[[rule]]
+name = "Duel Corp.exe"
+type = "Game"
+
+[[rule]]
+name = "Duelist Idle Expedition.exe"
+type = "Game"
+
+[[rule]]
+name = "Duelyst.exe"
+type = "Game"
+
+[[rule]]
+name = "Duelyst2.exe"
+type = "Game"
+
+[[rule]]
+name = "DueProcess.exe"
+type = "Game"
+
+[[rule]]
+name = "EM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "EM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "duke3d.exe"
+type = "Game"
+
+[[rule]]
+name = "DukeForever.exe"
+type = "Game"
+
+[[rule]]
+name = "Dummynation.exe"
+type = "Game"
+
+[[rule]]
+name = "DuneCrawl.exe"
+type = "Game"
+
+[[rule]]
+name = "DuneImperium.exe"
+type = "Game"
+
+[[rule]]
+name = "D4X.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Alchemist.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonClawler.exe"
+type = "Game"
+
+[[rule]]
+name = "dungeoncrusher.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonDefenders.exe"
+type = "Game"
+
+[[rule]]
+name = "DDS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DDS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Drafters.exe"
+type = "Game"
+
+[[rule]]
+name = "DFO.exe"
+type = "Game"
+
+[[rule]]
+name = "NeopleLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DKII-DX.exe"
+type = "Game"
+
+[[rule]]
+name = "DKII.EXE"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Keeper.exe"
+type = "Game"
+
+[[rule]]
+name = "dungeonmans.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Munchies.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonofElements.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonoftheEndless.exe"
+type = "Game"
+
+[[rule]]
+name = "berkelium.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonRampage.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonRaze.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Rushers.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons2.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons3.exe"
+type = "Game"
+
+[[rule]]
+name = "d4.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons 4.exe"
+type = "Game"
+
+[[rule]]
+name = "DnDG_64.exe"
+type = "Game"
+
+[[rule]]
+name = "ManaGame.exe"
+type = "Game"
+
+[[rule]]
+name = "DarkAlliance.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "DarkAlliance-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "nwn2.exe"
+type = "Game"
+
+[[rule]]
+name = "nwn2_DMx64.exe"
+type = "Game"
+
+[[rule]]
+name = "DNDLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "dndclient.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Settlers(Beta).exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons & Furries.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonSiege.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonSiege2.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Siege III.exe"
+type = "Game"
+
+[[rule]]
+name = "dungeonslasher.exe"
+type = "Game"
+
+[[rule]]
+name = "dobad.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons of Dredmor.exe"
+type = "Game"
+
+[[rule]]
+name = "DoE.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeons of Hinterberg.exe"
+type = "Game"
+
+[[rule]]
+name = "Archon-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungeon Team.exe"
+type = "Game"
+
+[[rule]]
+name = "DT1.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonTycoon.exe"
+type = "Game"
+
+[[rule]]
+name = "DungeonWarfare2.exe"
+type = "Game"
+
+[[rule]]
+name = "Dungreed.exe"
+type = "Game"
+
+[[rule]]
+name = "Dupery.exe"
+type = "Game"
+
+[[rule]]
+name = "DurkaSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "DUSK.exe"
+type = "Game"
+
+[[rule]]
+name = "Duskworld.exe"
+type = "Game"
+
+[[rule]]
+name = "Dusk City.exe"
+type = "Game"
+
+[[rule]]
+name = "Duskers.exe"
+type = "Game"
+
+[[rule]]
+name = "Duskfade.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Duskfade-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Dusk Pub.exe"
+type = "Game"
+
+[[rule]]
+name = "DustAET.exe"
+type = "Game"
+
+[[rule]]
+name = "Dustforce.exe"
+type = "Game"
+
+[[rule]]
+name = "Dust Front RTS.exe"
+type = "Game"
+
+[[rule]]
+name = "DustlandDelivery.exe"
+type = "Game"
+
+[[rule]]
+name = "Dwarf Eats Mountain.exe"
+type = "Game"
+
+[[rule]]
+name = "Dwarf Fortress.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectAlpha.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectAlpha-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "dwarves.exe"
+type = "Game"
+
+[[rule]]
+name = "DXBall2.exe"
+type = "Game"
+
+[[rule]]
+name = "DyingLightGame.exe"
+type = "Game"
+
+[[rule]]
+name = "DyingLightGame_x64_rwdi.exe"
+type = "Game"
+
+[[rule]]
+name = "DyingLightGame_TheBeast_x64_rwdi.exe"
+type = "Game"
+
+[[rule]]
+name = "DyingLightGame_TheBeast_x64_rd.exe"
+type = "Game"
+
+[[rule]]
+name = "Dynamic Dungeons Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "Dynast.io.exe"
+type = "Game"
+
+[[rule]]
+name = "SM6EN.exe"
+type = "Game"
+
+[[rule]]
+name = "SM6JP.exe"
+type = "Game"
+
+[[rule]]
+name = "Launch_EA.exe"
+type = "Game"
+
+[[rule]]
+name = "Launch_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "DW9.exe"
+type = "Game"
+
+[[rule]]
+name = "DW9Emp.exe"
+type = "Game"
+
+[[rule]]
+name = "DWORIGINS.exe"
+type = "Game"
+
+[[rule]]
+name = "DWORIGINS_Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Dynomite.exe"
+type = "Game"
+
+[[rule]]
+name = "DYO.exe"
+type = "Game"
+
+[[rule]]
+name = "DYSMANTLE-OpenGL.exe"
+type = "Game"
+
+[[rule]]
+name = "DYSMANTLE.exe"
+type = "Game"
+
+[[rule]]
+name = "DSPGAME.exe"
+type = "Game"
+
+[[rule]]
+name = "Dysplaced.exe"
+type = "Game"
+
+[[rule]]
+name = "dystopia.exe"
+type = "Game"
+
+[[rule]]
+name = "Dystopika.exe"
+type = "Game"

@@ -1,0 +1,8 @@
+[[rule]]
+name = "corectrl"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "corectrl_helper"
+type = "LowLatency_RT"
+ionice = 1

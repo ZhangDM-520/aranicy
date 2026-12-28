@@ -1,0 +1,3 @@
+[[rule]]
+name = "keyd"
+type = "LowLatency_RT"

@@ -1,0 +1,3 @@
+[[rule]]
+name = "gerbera"
+type = "BG_CPUIO"

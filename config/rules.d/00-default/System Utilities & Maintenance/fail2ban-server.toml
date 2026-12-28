@@ -1,0 +1,3 @@
+[[rule]]
+name = "fail2ban-server"
+type = "BG_CPUIO"

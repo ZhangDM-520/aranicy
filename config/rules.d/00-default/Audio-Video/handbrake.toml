@@ -1,0 +1,3 @@
+[[rule]]
+name = "ghb"
+type = "BG_CPUIO"

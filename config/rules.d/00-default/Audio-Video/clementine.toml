@@ -1,0 +1,7 @@
+[[rule]]
+name = "clementine"
+type = "Player-Audio"
+
+[[rule]]
+name = "clementine-tagreader"
+type = "Player-Audio"

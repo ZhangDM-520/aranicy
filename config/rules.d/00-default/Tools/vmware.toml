@@ -1,0 +1,7 @@
+[[rule]]
+name = "vmware-vmx"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "vmware"
+type = "Heavy_CPU"

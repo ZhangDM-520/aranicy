@@ -1,0 +1,7 @@
+[[rule]]
+name = "bitwig-studio"
+type = "Player-Audio"
+
+[[rule]]
+name = "BitwigStudioEngine"
+type = "Player-Audio"

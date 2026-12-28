@@ -1,0 +1,1311 @@
+[[rule]]
+name = "ValofeNAgeclassic.exe"
+type = "Game"
+
+[[rule]]
+name = "NDM.exe"
+type = "Game"
+
+[[rule]]
+name = "Naild_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "naisho.exe"
+type = "Game"
+
+[[rule]]
+name = "Nakara.exe"
+type = "Game"
+
+[[rule]]
+name = "NMA1.exe"
+type = "Game"
+
+[[rule]]
+name = "NMA2.exe"
+type = "Game"
+
+[[rule]]
+name = "NanosWorld.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NanosWorld-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "narci2.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNS2.exe"
+type = "Game"
+
+[[rule]]
+name = "NS3FB.exe"
+type = "Game"
+
+[[rule]]
+name = "NS3FB_option1.exe"
+type = "Game"
+
+[[rule]]
+name = "NS3FB_option2.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNS4.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNSR.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNSR_launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNSR_option1.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNSR_option2.exe"
+type = "Game"
+
+[[rule]]
+name = "NARUTO.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NARUTO-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNS1.exe"
+type = "Game"
+
+[[rule]]
+name = "NSUNSC.exe"
+type = "Game"
+
+[[rule]]
+name = "Narvas.exe"
+type = "Game"
+
+[[rule]]
+name = "NASCAR15.exe"
+type = "Game"
+
+[[rule]]
+name = "NASCAR25_Steam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NASCAR25_Steam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NASCARHeat4.exe"
+type = "Game"
+
+[[rule]]
+name = "NascarHeat5.exe"
+type = "Game"
+
+[[rule]]
+name = "NationRed.exe"
+type = "Game"
+
+[[rule]]
+name = "Tracy.exe"
+type = "Game"
+
+[[rule]]
+name = "NS2.exe"
+type = "Game"
+
+[[rule]]
+name = "ns2.exe"
+type = "Game"
+
+[[rule]]
+name = "Server.exe"
+type = "Service"
+
+[[rule]]
+name = "NavalActionCrashSender.exe"
+type = "Game"
+
+[[rule]]
+name = "NavalArt.exe"
+type = "Game"
+
+[[rule]]
+name = "Start Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FleetMissionLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "FleetMissionLauncherUS.exe"
+type = "Game"
+
+[[rule]]
+name = "FleetMission.exe"
+type = "Game"
+
+[[rule]]
+name = "nba2k14.exe"
+type = "Game"
+
+[[rule]]
+name = "nba2k15.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K16.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K17.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K18.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K19.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K20.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K21.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K22.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K23.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K24.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K25.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2K26.exe"
+type = "Game"
+
+[[rule]]
+name = "NBAPlaygrounds2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NBAPlaygrounds2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NBA2KVRX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NBA2KVRX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "P1GameClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "P1GameClient-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "nebuchadnezzar.exe"
+type = "Game"
+
+[[rule]]
+name = "Nebulous.exe"
+type = "Game"
+
+[[rule]]
+name = "Necesse.exe"
+type = "Game"
+
+[[rule]]
+name = "Necroking.exe"
+type = "Game"
+
+[[rule]]
+name = "Necrosmith.exe"
+type = "Game"
+
+[[rule]]
+name = "Necrosmith2.exe"
+type = "Game"
+
+[[rule]]
+name = "NecroVisioN.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS16.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS16_trial.exe"
+type = "Game"
+
+[[rule]]
+name = "NeedForSpeedHeat.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS11.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS11Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS13.exe"
+type = "Game"
+
+[[rule]]
+name = "speed.exe"
+type = "Game"
+
+[[rule]]
+name = "NeedForSpeedPayback.exe"
+type = "Game"
+
+[[rule]]
+name = "NeedForSpeedPaybackTrial.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS14.exe"
+type = "Game"
+
+[[rule]]
+name = "NFS14_x86.exe"
+type = "Game"
+
+[[rule]]
+name = "Shift.exe"
+type = "Game"
+
+[[rule]]
+name = "NeedForSpeedUnbound.exe"
+type = "Game"
+
+[[rule]]
+name = "nfs.exe"
+type = "Game"
+
+[[rule]]
+name = "Speed.exe"
+type = "Game"
+
+[[rule]]
+name = "speed2.exe"
+type = "Game"
+
+[[rule]]
+name = "Windose.exe"
+type = "Game"
+
+[[rule]]
+name = "JP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Neighbours back From Hell.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_after.exe"
+type = "Game"
+
+[[rule]]
+name = "NEKOPARA - Catboys Paradise.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_extra.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_vol0.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_vol1.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_vol2.exe"
+type = "Game"
+
+[[rule]]
+name = "NEKOPARAvol3.exe"
+type = "Game"
+
+[[rule]]
+name = "nekopara_vol4.exe"
+type = "Game"
+
+[[rule]]
+name = "Neko Station.exe"
+type = "Game"
+
+[[rule]]
+name = "Nelke_and_the_Legendary_Alchemists.exe"
+type = "Game"
+
+[[rule]]
+name = "NemesisLD.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NemesisLDServer-Win64-Shipping.exe"
+type = "Service"
+
+[[rule]]
+name = "NemesisLDServer.exe"
+type = "Service"
+
+[[rule]]
+name = "NemesisLD-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NeonAbyss.exe"
+type = "Game"
+
+[[rule]]
+name = "NeonAbyss2.exe"
+type = "Game"
+
+[[rule]]
+name = "Neon White.exe"
+type = "Game"
+
+[[rule]]
+name = "NEOScavenger.exe"
+type = "Game"
+
+[[rule]]
+name = "NEO The World Ends with You.exe"
+type = "Game"
+
+[[rule]]
+name = "NEOVERSE.exe"
+type = "Game"
+
+[[rule]]
+name = "NERTS! Online.exe"
+type = "Game"
+
+[[rule]]
+name = "Nested Lands.exe"
+type = "Game"
+
+[[rule]]
+name = "Net.Attack().exe"
+type = "Game"
+
+[[rule]]
+name = "Neva.exe"
+type = "Game"
+
+[[rule]]
+name = "nightmare.exe"
+type = "Game"
+
+[[rule]]
+name = "NeverGrave.exe"
+type = "Game"
+
+[[rule]]
+name = "nevergrind.exe"
+type = "Game"
+
+[[rule]]
+name = "nevergrind-online.exe"
+type = "Game"
+
+[[rule]]
+name = "Never Second in Rome.exe"
+type = "Game"
+
+[[rule]]
+name = "Neverwinter.exe"
+type = "Game"
+
+[[rule]]
+name = "nwmain.exe"
+type = "Game"
+
+[[rule]]
+name = "NewAgeClient.exe"
+type = "Game"
+
+[[rule]]
+name = "New Cycle.exe"
+type = "Game"
+
+[[rule]]
+name = "New Day.exe"
+type = "Game"
+
+[[rule]]
+name = "NewGundamBreaker.exe"
+type = "Game"
+
+[[rule]]
+name = "MONOPOLY.exe"
+type = "Game"
+
+[[rule]]
+name = "NSGP.exe"
+type = "Game"
+
+[[rule]]
+name = "Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "NSS5.exe"
+type = "Game"
+
+[[rule]]
+name = "News Tower.exe"
+type = "Game"
+
+[[rule]]
+name = "NewWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "Nexomon.exe"
+type = "Game"
+
+[[rule]]
+name = "Nexomon Extinction.exe"
+type = "Game"
+
+[[rule]]
+name = "nextday.exe"
+type = "Game"
+
+[[rule]]
+name = "NEXT JUMP Shmup Tactics.exe"
+type = "Game"
+
+[[rule]]
+name = "Nexus Legacy.exe"
+type = "Game"
+
+[[rule]]
+name = "NGUIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "NGU INDUSTRIES.exe"
+type = "Game"
+
+[[rule]]
+name = "NiceDayForFishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Niche.exe"
+type = "Game"
+
+[[rule]]
+name = "Nickelodeon All-Star Brawl.exe"
+type = "Game"
+
+[[rule]]
+name = "Launcher Nickelodeon All-Star Brawl.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Nickelodeon All-Star Brawl 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Nidhogg.exe"
+type = "Game"
+
+[[rule]]
+name = "Nidhogg_2.exe"
+type = "Game"
+
+[[rule]]
+name = "NierAutomata.exe"
+type = "Game"
+
+[[rule]]
+name = "NieR Replicant ver.1.22474487139.exe"
+type = "Game"
+
+[[rule]]
+name = "NightClubSimulater.exe"
+type = "Game"
+
+[[rule]]
+name = "NightDrive.exe"
+type = "Game"
+
+[[rule]]
+name = "NWX.exe"
+type = "Game"
+
+[[rule]]
+name = "NWXClient.exe"
+type = "Game"
+
+[[rule]]
+name = "Night in the Woods.exe"
+type = "Game"
+
+[[rule]]
+name = "Night is Coming.exe"
+type = "Game"
+
+[[rule]]
+name = "NiC Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "NMKART.exe"
+type = "Game"
+
+[[rule]]
+name = "NMKART-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NightmareOfDecay.exe"
+type = "Game"
+
+[[rule]]
+name = "NightmareReaper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheSirensCall.exe"
+type = "Game"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheCursedHeart.exe"
+type = "Game"
+
+[[rule]]
+name = "LF-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LF.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NightRaider.exe"
+type = "Game"
+
+[[rule]]
+name = "NIGHT-RUNNERS PROLOGUE.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectSH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectSH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Nights.exe"
+type = "Game"
+
+[[rule]]
+name = "Nightsky.exe"
+type = "Game"
+
+[[rule]]
+name = "CNN.exe"
+type = "Game"
+
+[[rule]]
+name = "CNN_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "Nights of Azure 2_CHT.exe"
+type = "Game"
+
+[[rule]]
+name = "Nights of Azure 2_En.exe"
+type = "Game"
+
+[[rule]]
+name = "Nights of Azure 2_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "night_swarm.exe"
+type = "Game"
+
+[[rule]]
+name = "SkylandsForaging.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SkylandsForaging-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Nihilumbra.exe"
+type = "Game"
+
+[[rule]]
+name = "Nimbatus.exe"
+type = "Game"
+
+[[rule]]
+name = "NimWrite.exe"
+type = "Game"
+
+[[rule]]
+name = "NIMBYRails.exe"
+type = "Game"
+
+[[rule]]
+name = "NIMRODS.exe"
+type = "Game"
+
+[[rule]]
+name = "Nine_Ball_Roulette.exe"
+type = "Game"
+
+[[rule]]
+name = "nineparchments_64bit.exe"
+type = "Game"
+
+[[rule]]
+name = "NineSols.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJAGAIDEN2BLACK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NINJAGAIDEN2BLACK-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJA GAIDEN SIGMA2.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJA GAIDEN 3 Razor's Edge.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJAGAIDEN4-Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJA GAIDEN SIGMA.exe"
+type = "Game"
+
+[[rule]]
+name = "NINJA GAIDEN Ragebound.exe"
+type = "Game"
+
+[[rule]]
+name = "Ninja Kiwi Archive.exe"
+type = "Game"
+
+[[rule]]
+name = "Ninja Rift.exe"
+type = "Game"
+
+[[rule]]
+name = "Nino2.exe"
+type = "Game"
+
+[[rule]]
+name = "NinoKuni_WotWW_Remastered.exe"
+type = "Game"
+
+[[rule]]
+name = "NinOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "nioh2.exe"
+type = "Game"
+
+[[rule]]
+name = "nioh_launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nioh.exe"
+type = "Game"
+
+[[rule]]
+name = "Overdrive.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "OverdriveSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "N++.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBACKUP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBACKUP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Noble.exe"
+type = "Game"
+
+[[rule]]
+name = "Noble Fates.exe"
+type = "Game"
+
+[[rule]]
+name = "Warlords.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Warlords-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NStW_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobody.exe"
+type = "Game"
+
+[[rule]]
+name = "detnoir.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "detnoir-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "DragonKiller-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU16.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU_HADOU_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBU_HADOU.exe"
+type = "Game"
+
+[[rule]]
+name = "N12LauncherPK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBU12PK.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobunaga8WPK_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Nobunaga8WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobunaga7WPK_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobunaga7WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobu14Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBU1.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU14.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU14_ORG.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU14SR_EN.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU14SR_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU14SR_TC.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU15_EN.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU15_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "NOBU15_TC.exe"
+type = "Game"
+
+[[rule]]
+name = "N13LauncherPK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBU13PK.exe"
+type = "Game"
+
+[[rule]]
+name = "Nobunaga11WPK_Launcher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Nobunaga11WPK.exe"
+type = "Game"
+
+[[rule]]
+name = "N6HDLauncher_JP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NOBU6HD_JP.exe"
+type = "Game"
+
+[[rule]]
+name = "NoCaseUnsolved.exe"
+type = "Game"
+
+[[rule]]
+name = "Noctuary.exe"
+type = "Game"
+
+[[rule]]
+name = "Nocturnal.exe"
+type = "Game"
+
+[[rule]]
+name = "NocturnalQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "Nocturne.exe"
+type = "Game"
+
+[[rule]]
+name = "Nodebuster.exe"
+type = "Game"
+
+[[rule]]
+name = "Noel_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "NoFlash.exe"
+type = "Game"
+
+[[rule]]
+name = "NoImNotAHuman.exe"
+type = "Game"
+
+[[rule]]
+name = "Noise-o-matic.exe"
+type = "Game"
+
+[[rule]]
+name = "noita.exe"
+type = "Game"
+
+[[rule]]
+name = "nolimits2stm.exe"
+type = "Game"
+
+[[rule]]
+name = "Nomad Drive Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "NomadIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Nomad Survival.exe"
+type = "Game"
+
+[[rule]]
+name = "NMS.exe"
+type = "Game"
+
+[[rule]]
+name = "nmh.exe"
+type = "Game"
+
+[[rule]]
+name = "nmh3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "nmh3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NoMoreMoney.exe"
+type = "Game"
+
+[[rule]]
+name = "nmrih.exe"
+type = "Game"
+
+[[rule]]
+name = "NMRiH2.exe"
+type = "Game"
+
+[[rule]]
+name = "NSI.exe"
+type = "Game"
+
+[[rule]]
+name = "Nonogram - Master's Legacy.exe"
+type = "Game"
+
+[[rule]]
+name = "Noobs Are Coming.exe"
+type = "Game"
+
+[[rule]]
+name = "WRSH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WRSH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "nophenia.exe"
+type = "Game"
+
+[[rule]]
+name = "NPLH.exe"
+type = "Game"
+
+[[rule]]
+name = "norco.exe"
+type = "Game"
+
+[[rule]]
+name = "NordHold.exe"
+type = "Game"
+
+[[rule]]
+name = "Nordic Ashes.exe"
+type = "Game"
+
+[[rule]]
+name = "NoRestForTheWicked.exe"
+type = "Game"
+
+[[rule]]
+name = "NoReturn.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LBRR996.exe"
+type = "Game"
+
+[[rule]]
+name = "Norland.exe"
+type = "Game"
+
+[[rule]]
+name = "Normal Golf Game.exe"
+type = "Game"
+
+[[rule]]
+name = "NorseSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Norse.exe"
+type = "Game"
+
+[[rule]]
+name = "NORTH_win.exe"
+type = "Game"
+
+[[rule]]
+name = "Northend Tower Defense.exe"
+type = "Game"
+
+[[rule]]
+name = "Northgard Battlegrounds.exe"
+type = "Game"
+
+[[rule]]
+name = "Northgard.exe"
+type = "Game"
+
+[[rule]]
+name = "Nosferatu.exe"
+type = "Game"
+
+[[rule]]
+name = "NoSlackPets.exe"
+type = "Game"
+
+[[rule]]
+name = "NoSleepForKanameDate.exe"
+type = "Game"
+
+[[rule]]
+name = "NostaleLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NostaleClientX.exe"
+type = "Game"
+
+[[rule]]
+name = "NostaleClient.exe"
+type = "Game"
+
+[[rule]]
+name = "NoStrangers.exe"
+type = "Game"
+
+[[rule]]
+name = "NoSuchPlace.exe"
+type = "Game"
+
+[[rule]]
+name = "Not A Banana.exe"
+type = "Game"
+
+[[rule]]
+name = "LEGACY.exe"
+type = "Game"
+
+[[rule]]
+name = "NOT A HERO.exe"
+type = "Game"
+
+[[rule]]
+name = "NotForBroadcast.exe"
+type = "Game"
+
+[[rule]]
+name = "Nothing.exe"
+type = "Game"
+
+[[rule]]
+name = "Nothing Together.exe"
+type = "Game"
+
+[[rule]]
+name = "NoTime64.exe"
+type = "Game"
+
+[[rule]]
+name = "No Time to Relax.exe"
+type = "Game"
+
+[[rule]]
+name = "Not Monday Cafe.exe"
+type = "Game"
+
+[[rule]]
+name = "notruf2019.exe"
+type = "Game"
+
+[[rule]]
+name = "notruf112.exe"
+type = "Game"
+
+[[rule]]
+name = "NotTonight.exe"
+type = "Game"
+
+[[rule]]
+name = "No Umbrellas Allowed.exe"
+type = "Game"
+
+[[rule]]
+name = "NoVacationForAnExecutioner.exe"
+type = "Game"
+
+[[rule]]
+name = "NovaDrift.exe"
+type = "Game"
+
+[[rule]]
+name = "Nova.exe"
+type = "Game"
+
+[[rule]]
+name = "Nova Lands.exe"
+type = "Game"
+
+[[rule]]
+name = "Nova-Life.exe"
+type = "Game"
+
+[[rule]]
+name = "Space Armada.exe"
+type = "Game"
+
+[[rule]]
+name = "Nova Strike.exe"
+type = "Game"
+
+[[rule]]
+name = "NSFWSolitaire.exe"
+type = "Game"
+
+[[rule]]
+name = "NTEGlobalGame.exe"
+type = "Game"
+
+[[rule]]
+name = "NTEGlobalBrowser.exe"
+type = "Game"
+
+[[rule]]
+name = "NTEGlobalLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "NTEGlobalWebBooster.exe"
+type = "Game"
+
+[[rule]]
+name = "HTGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Ntraholic.exe"
+type = "Game"
+
+[[rule]]
+name = "NTR_DejaVu.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NTR_DejaVu-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NNF_FULLVERSION.exe"
+type = "Game"
+
+[[rule]]
+name = "Nubs!.exe"
+type = "Game"
+
+[[rule]]
+name = "nucleardawn.exe"
+type = "Game"
+
+[[rule]]
+name = "Nucleares.exe"
+type = "Game"
+
+[[rule]]
+name = "NuclearNightmare.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NuclearNightmare-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NuclearOption.exe"
+type = "Game"
+
+[[rule]]
+name = "nuclearthrone.exe"
+type = "Game"
+
+[[rule]]
+name = "NUKITASHI.exe"
+type = "Game"
+
+[[rule]]
+name = "NUKITASHI2.exe"
+type = "Game"
+
+[[rule]]
+name = "Nunholy.exe"
+type = "Game"
+
+[[rule]]
+name = "RushGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Nya Nya Nya Girls.exe"
+type = "Game"
+
+[[rule]]
+name = "Nyasha Valkyrie.exe"
+type = "Game"

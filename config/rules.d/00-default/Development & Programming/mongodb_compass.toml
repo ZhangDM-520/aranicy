@@ -1,0 +1,3 @@
+[[rule]]
+name = "MongoDB Compass"
+type = "BG_CPUIO"

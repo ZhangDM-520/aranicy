@@ -1,0 +1,38 @@
+[Unit]
+Description=aranicy collector - scheduler-agnostic BPF task statistics
+Documentation=https://github.com/Genarch-project/aranicy
+After=local-fs.target
+# Optional stats-only companion for dynamic nice bias; aranicy.service does not
+# require this unit, and stops it if both are running.
+PartOf=aranicy.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/aranicy-collectord run
+# Stats socket (/run/aranicy/collector-stats.sock) lives in RuntimeDirectory.
+RuntimeDirectory=aranicy
+RuntimeDirectoryMode=0700
+# Stats-only BPF owner (sched_switch/stat_runtime/waking); aranicy owns its own
+# minimal sched_process_exec BPF ringbuf.
+Nice=-10
+OOMScoreAdjust=-999
+Restart=always
+RestartSec=5
+
+# Hardening (mirrors the daemon unit; BPF needs the listed capabilities)
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+PrivateUsers=no
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_BPF CAP_PERFMON CAP_SYS_ADMIN CAP_DAC_READ_SEARCH
+
+[Install]
+WantedBy=multi-user.target

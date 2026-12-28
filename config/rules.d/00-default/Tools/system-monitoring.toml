@@ -1,0 +1,23 @@
+[[rule]]
+name = "btop"
+type = "Doc-View"
+
+[[rule]]
+name = "htop"
+type = "Doc-View"
+
+[[rule]]
+name = "nvtop"
+type = "Doc-View"
+
+[[rule]]
+name = "gnome-system-monitor"
+type = "Doc-View"
+
+[[rule]]
+name = "missioncenter"
+type = "Doc-View"
+
+[[rule]]
+name = "missioncenter-gatherer"
+type = "Doc-View"

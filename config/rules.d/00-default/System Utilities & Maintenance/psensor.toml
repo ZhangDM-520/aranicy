@@ -1,0 +1,3 @@
+[[rule]]
+name = "psensor"
+type = "BG_CPUIO"

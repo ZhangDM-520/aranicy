@@ -1,0 +1,7 @@
+[[rule]]
+name = "compton"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "picom"
+type = "LowLatency_RT"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "ivpn-service"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "ivpn-ui"
+type = "Doc-View"

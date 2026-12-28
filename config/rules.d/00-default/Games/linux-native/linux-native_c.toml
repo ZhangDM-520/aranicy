@@ -1,0 +1,531 @@
+[[rule]]
+name = "Caliper_launcher"
+type = "Game"
+
+[[rule]]
+name = "CanvasOfKings.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Capsized"
+type = "Game"
+
+[[rule]]
+name = "Carrion"
+type = "Game"
+
+[[rule]]
+name = "CarX_Street.x86_64"
+type = "Game"
+
+[[rule]]
+name = "eac_launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CassetteBeasts.x86_64"
+type = "Game"
+
+[[rule]]
+name = "castlestory-launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Castle Story"
+type = "Game"
+
+[[rule]]
+name = "cataclysm-tiles"
+type = "Game"
+
+[[rule]]
+name = "cataclysm-launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CatBait.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CATO.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CattleCountry"
+type = "Game"
+
+[[rule]]
+name = "CattleCountry.bin.aarch64"
+type = "Game"
+
+[[rule]]
+name = "Caveman World.x86"
+type = "Game"
+
+[[rule]]
+name = "CoQ.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CoQ.x86"
+type = "Game"
+
+[[rule]]
+name = "CaveStory+"
+type = "Game"
+
+[[rule]]
+name = "Celeste.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Chained_Echoes.x86_64"
+type = "Game"
+
+[[rule]]
+name = "rolauncher_steam"
+type = "Game"
+
+[[rule]]
+name = "CHANGE.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Deponia2"
+type = "Game"
+
+[[rule]]
+name = "CharlieMurder"
+type = "Game"
+
+[[rule]]
+name = "CS"
+type = "Game"
+
+[[rule]]
+name = "ChasingTails"
+type = "Game"
+
+[[rule]]
+name = "Chasm"
+type = "Game"
+
+[[rule]]
+name = "ChildrenOfMorta"
+type = "Game"
+
+[[rule]]
+name = "Cos.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CDWGame-Linux"
+type = "Game"
+
+[[rule]]
+name = "chocolate-doom"
+type = "Game"
+
+[[rule]]
+name = "The Choice of Life - Middle Ages.x86_64"
+type = "Game"
+
+[[rule]]
+name = "chonkers.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ChristianMother"
+type = "Game"
+
+[[rule]]
+name = "chromasquad.x86"
+type = "Game"
+
+[[rule]]
+name = "Chronicon"
+type = "Game"
+
+[[rule]]
+name = "CiniCross.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Circle Empires.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Circle Empires.x86"
+type = "Game"
+
+[[rule]]
+name = "Circuits.x86"
+type = "Game"
+
+[[rule]]
+name = "Cities In Motion.bin"
+type = "Game"
+
+[[rule]]
+name = "Cities in Motion 2"
+type = "Game"
+
+[[rule]]
+name = "Cities.x64"
+type = "Game"
+
+[[rule]]
+name = "CityGameStudio32"
+type = "Game"
+
+[[rule]]
+name = "CityGameStudio64"
+type = "Game"
+
+[[rule]]
+name = "CityLightsandLoveBites"
+type = "Game"
+
+[[rule]]
+name = "CityLightsandLoveBitesSeason1"
+type = "Game"
+
+[[rule]]
+name = "BrokenDreamers"
+type = "Game"
+
+[[rule]]
+name = "cividle"
+type = "Game"
+
+[[rule]]
+name = "classic_marathon_launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ClassiCube"
+type = "Game"
+
+[[rule]]
+name = "classicube"
+type = "Game"
+
+[[rule]]
+name = "Class_Of_09"
+type = "Game"
+
+[[rule]]
+name = "Class of '09 Puzzle Showdown.x86_64"
+type = "Game"
+
+[[rule]]
+name = "C09FS"
+type = "Game"
+
+[[rule]]
+name = "C09RU"
+type = "Game"
+
+[[rule]]
+name = "Cleaning Up.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ClearedHot"
+type = "Game"
+
+[[rule]]
+name = "ClockworkTales_OfGlassAndInk_amd64"
+type = "Game"
+
+[[rule]]
+name = "ClockworkTales_OfGlassAndInk_i386"
+type = "Game"
+
+[[rule]]
+name = "Clustertruck.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SS13_Launcher"
+type = "Game"
+
+[[rule]]
+name = "cure_linux"
+type = "Game"
+
+[[rule]]
+name = "CodenameEngine"
+type = "Game"
+
+[[rule]]
+name = "Coin Pusher Casino"
+type = "Game"
+
+[[rule]]
+name = "Coins.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Collectibles.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CollegeBound"
+type = "Game"
+
+[[rule]]
+name = "CollegeKings2"
+type = "Game"
+
+[[rule]]
+name = "CollegeKings"
+type = "Game"
+
+[[rule]]
+name = "colonyclient.x86"
+type = "Game"
+
+[[rule]]
+name = "colonyclient.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ColoringPixels"
+type = "Game"
+
+[[rule]]
+name = "ColoringVoxels"
+type = "Game"
+
+[[rule]]
+name = "CombatMaster.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Comedy Night.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ComeHome"
+type = "Game"
+
+[[rule]]
+name = "Linux.x64"
+type = "Game"
+
+[[rule]]
+name = "CompanyOfHeroes2"
+type = "Game"
+
+[[rule]]
+name = "ConanSandboxServer"
+type = "Service"
+
+[[rule]]
+name = "ConanSandboxServer-Linux-Shipping"
+type = "Service"
+
+[[rule]]
+name = "coe5"
+type = "Game"
+
+[[rule]]
+name = "ConSim2015.x86"
+type = "Game"
+
+[[rule]]
+name = "ConSim2015.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ContraptionMaker"
+type = "Game"
+
+[[rule]]
+name = "NEW_CSD2_PS4Steam"
+type = "Game"
+
+[[rule]]
+name = "CoreKeeper"
+type = "Game"
+
+[[rule]]
+name = "CoreKeeperServer"
+type = "Service"
+
+[[rule]]
+name = "CorpseParty.x64"
+type = "Game"
+
+[[rule]]
+name = "coc2electron"
+type = "Game"
+
+[[rule]]
+name = "CortexCommandHaxLoader"
+type = "Game"
+
+[[rule]]
+name = "cossacks"
+type = "Game"
+
+[[rule]]
+name = "modman"
+type = "Game"
+
+[[rule]]
+name = "editor"
+type = "Game"
+
+[[rule]]
+name = "Cq.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "csgo_linux64"
+type = "Game"
+
+[[rule]]
+name = "cs2"
+type = "Game"
+
+[[rule]]
+name = "cstrike_linux64"
+type = "Game"
+
+[[rule]]
+name = "CountyOfFortune"
+type = "Game"
+
+[[rule]]
+name = "Crab Game.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Cranked.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Crashlands"
+type = "Game"
+
+[[rule]]
+name = "Crawl.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Crawl.x86"
+type = "Game"
+
+[[rule]]
+name = "Crazy Sapper 3D.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Crazy Sapper 3D.x86"
+type = "Game"
+
+[[rule]]
+name = "Crea"
+type = "Game"
+
+[[rule]]
+name = "CW3Launch"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CW3.x86"
+type = "Game"
+
+[[rule]]
+name = "CW3.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CreepyTale.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CreepyTale2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "crimsonland"
+type = "Game"
+
+[[rule]]
+name = "Crisis.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CitK2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "crocotile3d"
+type = "Game"
+
+[[rule]]
+name = "Cronos"
+type = "Game"
+
+[[rule]]
+name = "Cronos-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "Cropdeck.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CrossCode"
+type = "Game"
+
+[[rule]]
+name = "Crownhold_Demo.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ck2"
+type = "Game"
+
+[[rule]]
+name = "ck3"
+type = "Game"
+
+[[rule]]
+name = "CrushCrush"
+type = "Game"
+
+[[rule]]
+name = "NecroDancer"
+type = "Game"
+
+[[rule]]
+name = "Crystal Project.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "CS2D"
+type = "Game"
+
+[[rule]]
+name = "CubeRacer.x86"
+type = "Game"
+
+[[rule]]
+name = "CS.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The Curious Expedition"
+type = "Game"
+
+[[rule]]
+name = "CyberKnights.x86_64"
+type = "Game"
+
+[[rule]]
+name = "cyberpunkdreams"
+type = "Game"

@@ -1,0 +1,29 @@
+[package]
+name = "aranicy-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "aranicy"
+path = "src/main.rs"
+
+[dependencies]
+aranicy-model.workspace = true
+aranicy-rules.workspace = true
+aranicy-procname.workspace = true
+aranicy-wire.workspace = true
+aranicy-apply.workspace = true
+aranicy-events.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+libc.workspace = true
+# `bias.rs` compiles `bias_group.*` regexes into `BiasGroup` at startup.
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml = { version = "0.8", features = ["preserve_order"] }
+tracing.workspace = true
+tracing-subscriber.workspace = true

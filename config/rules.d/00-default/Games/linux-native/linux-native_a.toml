@@ -1,0 +1,491 @@
+[[rule]]
+name = "Awesome.x86"
+type = "Game"
+
+[[rule]]
+name = "Abalon"
+type = "Game"
+
+[[rule]]
+name = "AbsoluteDrift.x64"
+type = "Game"
+
+[[rule]]
+name = "Building.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Building2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AO"
+type = "Game"
+
+[[rule]]
+name = "Abyss_TheWraithsOfEden_amd64"
+type = "Game"
+
+[[rule]]
+name = "Abyss_TheWraithsOfEden_i386"
+type = "Game"
+
+[[rule]]
+name = "Academia.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Castle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AcrossTheObelisk.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ActingLessons"
+type = "Game"
+
+[[rule]]
+name = "ADanceOfFireAndIce"
+type = "Game"
+
+[[rule]]
+name = "ADatewithDeath"
+type = "Game"
+
+[[rule]]
+name = "ADatewithDeath2"
+type = "Game"
+
+[[rule]]
+name = "adom"
+type = "Game"
+
+[[rule]]
+name = "adventure-capitalist.x86_64"
+type = "Game"
+
+[[rule]]
+name = "adventure-capitalist.x86"
+type = "Game"
+
+[[rule]]
+name = "Shuggy"
+type = "Game"
+
+[[rule]]
+name = "AER.x86"
+type = "Game"
+
+[[rule]]
+name = "AER.x86_64"
+type = "Game"
+
+[[rule]]
+name = "aerofly_fs_4_x64"
+type = "Game"
+
+[[rule]]
+name = "ChoppingTrees-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "A Game About Feeding A Black Hole.x86_64"
+type = "Game"
+
+[[rule]]
+name = "The ABC Murders.x86"
+type = "Game"
+
+[[rule]]
+name = "app_main"
+type = "Game"
+
+[[rule]]
+name = "AoW3Launcher.run"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AoW3Launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "AoW3"
+type = "Game"
+
+[[rule]]
+name = "Ages of Conflict.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Aground"
+type = "Game"
+
+[[rule]]
+name = "hatintime.run"
+type = "Game"
+
+[[rule]]
+name = "Air Brawl.x86"
+type = "Game"
+
+[[rule]]
+name = "ATDeluxe"
+type = "Game"
+
+[[rule]]
+name = "GroundATC.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Airships"
+type = "Game"
+
+[[rule]]
+name = "AIWar2Linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AIWarLinux.x86"
+type = "Game"
+
+[[rule]]
+name = "AIWarLinux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Albion-Online"
+type = "Game"
+
+[[rule]]
+name = "attfp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AlienIsolation"
+type = "Game"
+
+[[rule]]
+name = "All Quiet in the Trenches.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Along the Edge"
+type = "Game"
+
+[[rule]]
+name = "ALWD.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AlterWorld.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Altitude"
+type = "Game"
+
+[[rule]]
+name = "runasm.bin"
+type = "Game"
+
+[[rule]]
+name = "AmazingFrog.x86_64"
+type = "Game"
+
+[[rule]]
+name = "amnesia-remaster"
+type = "Game"
+
+[[rule]]
+name = "AmnesiaAMFP.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "AmnesiaAMFP.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Launcher.bin.x86"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Launcher.bin.x86_64"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Amnesia2.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Amnesia2_NoSteam.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Amnesia.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Amnesia.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Amnesia_NOSTEAM.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Amnesia_NOSTEAM.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AmongRipples.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AmongRipples.x86"
+type = "Game"
+
+[[rule]]
+name = "Among the Sleep.x86"
+type = "Game"
+
+[[rule]]
+name = "a-monsters-expedition"
+type = "Game"
+
+[[rule]]
+name = "Amorous.Game.Unix.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "Amorous.Game.Unix.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "An_Amazing_Wizard.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Arcade.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AK.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AncientWarfare3.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AndYetItMoves"
+type = "Game"
+
+[[rule]]
+name = "Anna"
+type = "Game"
+
+[[rule]]
+name = "anna"
+type = "Game"
+
+[[rule]]
+name = "Anomaly2Linux"
+type = "Game"
+
+[[rule]]
+name = "Anomaly Agent.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AnomalyWarzoneEarth"
+type = "Game"
+
+[[rule]]
+name = "AnotherWorld-amd64"
+type = "Game"
+
+[[rule]]
+name = "AntiVirus Girl.x86_64"
+type = "Game"
+
+[[rule]]
+name = "deskjob"
+type = "Game"
+
+[[rule]]
+name = "APICO"
+type = "Game"
+
+[[rule]]
+name = "Planet.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ApocalypsewithFemboy"
+type = "Game"
+
+[[rule]]
+name = "Apotheon"
+type = "Game"
+
+[[rule]]
+name = "Apple.x86_64"
+type = "Game"
+
+[[rule]]
+name = "aquaria"
+type = "Game"
+
+[[rule]]
+name = "Aragami.x86"
+type = "Game"
+
+[[rule]]
+name = "Aragami.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Arcadia Fallen.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Arcanists.x86_64"
+type = "Game"
+
+[[rule]]
+name = "ArchmageIdle.x86_64"
+type = "Game"
+
+[[rule]]
+name = "arma3"
+type = "Game"
+
+[[rule]]
+name = "ArmedSeven.x86"
+type = "Game"
+
+[[rule]]
+name = "armello.x86"
+type = "Game"
+
+[[rule]]
+name = "armello.x86_64"
+type = "Game"
+
+[[rule]]
+name = "_ARTEMIS"
+type = "Game"
+
+[[rule]]
+name = "dcg"
+type = "Game"
+
+[[rule]]
+name = "artofrally.x64"
+type = "Game"
+
+[[rule]]
+name = "aseprite"
+type = "Game"
+
+[[rule]]
+name = "terminus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AShortHike.x86"
+type = "Game"
+
+[[rule]]
+name = "AShortHike.x86_64"
+type = "Game"
+
+[[rule]]
+name = "cactus.x86"
+type = "Game"
+
+[[rule]]
+name = "cactus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "linux_64_client"
+type = "Game"
+
+[[rule]]
+name = "Astalon.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Asteroids___"
+type = "Game"
+
+[[rule]]
+name = "ASAMU"
+type = "Game"
+
+[[rule]]
+name = "Astroloot"
+type = "Game"
+
+[[rule]]
+name = "ATLYSS_LINUX_E.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AtomRPG.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Trudograd.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SteamDeck_Trudograd.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AtomZombieSmasher"
+type = "Game"
+
+[[rule]]
+name = "ThronesOfBritannia"
+type = "Game"
+
+[[rule]]
+name = "Tower.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Audiosurf2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "autumn.run"
+type = "Game"
+
+[[rule]]
+name = "Avorion"
+type = "Game"
+
+[[rule]]
+name = "AvorionServer"
+type = "Service"
+
+[[rule]]
+name = "A Webbing Journey.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AxiomVerge.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "AxiomVerge.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "AxisAndAllies1942Online"
+type = "Game"

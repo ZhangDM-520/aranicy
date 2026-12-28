@@ -1,0 +1,3 @@
+[[rule]]
+name = "collectd"
+type = "BG_CPUIO"

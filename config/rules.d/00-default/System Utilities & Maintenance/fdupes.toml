@@ -1,0 +1,3 @@
+[[rule]]
+name = "fdupes"
+type = "BG_CPUIO"

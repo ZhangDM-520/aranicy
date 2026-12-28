@@ -1,0 +1,15 @@
+[[rule]]
+name = "sway"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "swaync"
+type = "Service"
+
+[[rule]]
+name = "swaync-client"
+type = "Service"
+
+[[rule]]
+name = "swayidle"
+type = "Service"

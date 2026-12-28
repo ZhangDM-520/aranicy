@@ -1,0 +1,2307 @@
+[[rule]]
+name = "PenDriverPro.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PenDriverPro-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pacify.exe"
+type = "Game"
+
+[[rule]]
+name = "Packing Life.exe"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN256.exe"
+type = "Game"
+
+[[rule]]
+name = "PCE2.exe"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN MUSEUM+.exe"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN WORLD 2 Re-PAC.exe"
+type = "Game"
+
+[[rule]]
+name = "PAC-MAN WORLD Re-PAC.exe"
+type = "Game"
+
+[[rule]]
+name = "Pacremental.exe"
+type = "Game"
+
+[[rule]]
+name = "Paddle Paddle Paddle.exe"
+type = "Game"
+
+[[rule]]
+name = "Painkiller-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Painkiller.exe"
+type = "Game"
+
+[[rule]]
+name = "PKHDGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Overdose.exe"
+type = "Game"
+
+[[rule]]
+name = "RecurringEvil.exe"
+type = "Game"
+
+[[rule]]
+name = "Redemption.exe"
+type = "Game"
+
+[[rule]]
+name = "Resurrection.exe"
+type = "Game"
+
+[[rule]]
+name = "PaintTheTownRed.exe"
+type = "Game"
+
+[[rule]]
+name = "PaintTheTownRedVR.exe"
+type = "Game"
+
+[[rule]]
+name = "PaladinsEAC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Paladins.exe"
+type = "Game"
+
+[[rule]]
+name = "ShippingPC-ChaosGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Paleo Pines.exe"
+type = "Game"
+
+[[rule]]
+name = "PaliaClientSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PaliaClientSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Palworld-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Palworld.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PalServer.exe"
+type = "Service"
+
+[[rule]]
+name = "PalServer-Win64-Shipping-Cmd.exe"
+type = "Service"
+
+[[rule]]
+name = "PalServer-Win64-Shipping.exe"
+type = "Service"
+
+[[rule]]
+name = "Pandora's Toybox.exe"
+type = "Game"
+
+[[rule]]
+name = "PanelkiProject-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PanelkiProject.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "pankapu.exe"
+type = "Game"
+
+[[rule]]
+name = "Panoptyca.exe"
+type = "Game"
+
+[[rule]]
+name = "PanOrama.exe"
+type = "Game"
+
+[[rule]]
+name = "PnzSteamLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "PnzCl.exe"
+type = "Game"
+
+[[rule]]
+name = "PanzerCorps2.exe"
+type = "Game"
+
+[[rule]]
+name = "PanzerCorps.exe"
+type = "Game"
+
+[[rule]]
+name = "PanzerStrike.exe"
+type = "Game"
+
+[[rule]]
+name = "PanzerWar-DE.exe"
+type = "Game"
+
+[[rule]]
+name = "PanzerWar.exe"
+type = "Game"
+
+[[rule]]
+name = "CryofWar.exe"
+type = "Game"
+
+[[rule]]
+name = "Waroftanks.exe"
+type = "Game"
+
+[[rule]]
+name = "WindyVerseHub.exe"
+type = "Game"
+
+[[rule]]
+name = "PaoPao Playtest 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Papa's Freezeria Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "Papa's Mocharia Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "Papa's Pizzeria Deluxe.exe"
+type = "Game"
+
+[[rule]]
+name = "PD2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PD2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PaperDollsOriginal.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PDS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PLAY PAPERHEAD.exe"
+type = "Game"
+
+[[rule]]
+name = "PaperLilyCh1.exe"
+type = "Game"
+
+[[rule]]
+name = "PapersPlease.exe"
+type = "Game"
+
+[[rule]]
+name = "Paper Trail.exe"
+type = "Game"
+
+[[rule]]
+name = "PYGame-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Paquerette Down the Bunburrows.exe"
+type = "Game"
+
+[[rule]]
+name = "Paradiddle-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ParadiseKiller.exe"
+type = "Game"
+
+[[rule]]
+name = "Paradise Lust.exe"
+type = "Game"
+
+[[rule]]
+name = "Paragnosia.exe"
+type = "Game"
+
+[[rule]]
+name = "Paralives.exe"
+type = "Game"
+
+[[rule]]
+name = "Parallel Experiment.exe"
+type = "Game"
+
+[[rule]]
+name = "Paranautical Activity.exe"
+type = "Game"
+
+[[rule]]
+name = "PARANOIA.exe"
+type = "Game"
+
+[[rule]]
+name = "Paranoia Place.exe"
+type = "Game"
+
+[[rule]]
+name = "aCleaningHorror.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "aCleaningHorror-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PuzzleGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PuzzleGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PARANORMASIGHT_2.exe"
+type = "Game"
+
+[[rule]]
+name = "PPARANORMASIGHT.exe"
+type = "Game"
+
+[[rule]]
+name = "ParasiteBlack.exe"
+type = "Game"
+
+[[rule]]
+name = "parcel.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "parcel-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "BrasserieSimulator.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BrasserieSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Parkasaurus.exe"
+type = "Game"
+
+[[rule]]
+name = "ParkBeyond.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ParkBeyond-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "garagerally.exe"
+type = "Game"
+
+[[rule]]
+name = "Parkitect.exe"
+type = "Game"
+
+[[rule]]
+name = "ParticleFleet.exe"
+type = "Game"
+
+[[rule]]
+name = "particul.exe"
+type = "Game"
+
+[[rule]]
+name = "Particula.exe"
+type = "Game"
+
+[[rule]]
+name = "Partisans.exe"
+type = "Game"
+
+[[rule]]
+name = "PartTimeWitch.exe"
+type = "Game"
+
+[[rule]]
+name = "PartyAnimals.exe"
+type = "Game"
+
+[[rule]]
+name = "PartyClub.exe"
+type = "Game"
+
+[[rule]]
+name = "PartyHardGame.exe"
+type = "Game"
+
+[[rule]]
+name = "PartyHard2Game.exe"
+type = "Game"
+
+[[rule]]
+name = "ph2.exe"
+type = "Game"
+
+[[rule]]
+name = "PartyPanic.exe"
+type = "Game"
+
+[[rule]]
+name = "Party Quiz.exe"
+type = "Game"
+
+[[rule]]
+name = "PassionIndustry.exe"
+type = "Game"
+
+[[rule]]
+name = "PassionRift.exe"
+type = "Game"
+
+[[rule]]
+name = "Passpartout2.exe"
+type = "Game"
+
+[[rule]]
+name = "Passpartout.exe"
+type = "Game"
+
+[[rule]]
+name = "PATAPON12_REPLAY.exe"
+type = "Game"
+
+[[rule]]
+name = "Patch Quest.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingmaker.exe"
+type = "Game"
+
+[[rule]]
+name = "Wrath.exe"
+type = "Game"
+
+[[rule]]
+name = "PathofAchra.exe"
+type = "Game"
+
+[[rule]]
+name = "Path of Building.exe"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "daojianjianghulu.exe"
+type = "Game"
+
+[[rule]]
+name = "PathOfIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Pathogenesis.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pathogenesis-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pathologic.exe"
+type = "Game"
+
+[[rule]]
+name = "Pathologic3.exe"
+type = "Game"
+
+[[rule]]
+name = "Patrician3.exe"
+type = "Game"
+
+[[rule]]
+name = "Patrician4_addon.exe"
+type = "Game"
+
+[[rule]]
+name = "Patrician4.exe"
+type = "Game"
+
+[[rule]]
+name = "Patrick's Parabox.exe"
+type = "Game"
+
+[[rule]]
+name = "Patron.exe"
+type = "Game"
+
+[[rule]]
+name = "Paunch.exe"
+type = "Game"
+
+[[rule]]
+name = "Pavlov.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pavlov-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pawnbroker Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Pawns OF WAR.exe"
+type = "Game"
+
+[[rule]]
+name = "PPA.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PPA-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PawsAndWhiskers.exe"
+type = "Game"
+
+[[rule]]
+name = "Pawsome Resort.exe"
+type = "Game"
+
+[[rule]]
+name = "PaxAugusta.exe"
+type = "Game"
+
+[[rule]]
+name = "PaxDei.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PaxDeiClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "payday2_win32_release.exe"
+type = "Game"
+
+[[rule]]
+name = "payday2_win32_release_vr.exe"
+type = "Game"
+
+[[rule]]
+name = "PAYDAY3Client-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PAYDAY3Client.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "payday_win32_release.exe"
+type = "Game"
+
+[[rule]]
+name = "PBABowling4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PBABowling4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PCBox.exe"
+type = "Game"
+
+[[rule]]
+name = "PCBS.exe"
+type = "Game"
+
+[[rule]]
+name = "PCBS2.EXE"
+type = "Game"
+
+[[rule]]
+name = "Peach.exe"
+type = "Game"
+
+[[rule]]
+name = "Peach Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "PEAK.exe"
+type = "Game"
+
+[[rule]]
+name = "Peaks of Yore.exe"
+type = "Game"
+
+[[rule]]
+name = "Pebble Knights.exe"
+type = "Game"
+
+[[rule]]
+name = "Pedro clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "Peekaboo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Peekaboo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Peeping Dorm Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "Peggle.exe"
+type = "Game"
+
+[[rule]]
+name = "PeggleExtreme.exe"
+type = "Game"
+
+[[rule]]
+name = "PeggleNights.exe"
+type = "Game"
+
+[[rule]]
+name = "PegIdle.exe"
+type = "Game"
+
+[[rule]]
+name = "Peglin.exe"
+type = "Game"
+
+[[rule]]
+name = "PengPong.exe"
+type = "Game"
+
+[[rule]]
+name = "PenguinsArena.exe"
+type = "Game"
+
+[[rule]]
+name = "Pentiment.exe"
+type = "Game"
+
+[[rule]]
+name = "penumbra.exe"
+type = "Game"
+
+[[rule]]
+name = "PeopleOfNote.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PeopleOfNote-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "People Playground.exe"
+type = "Game"
+
+[[rule]]
+name = "PepperGrinder.exe"
+type = "Game"
+
+[[rule]]
+name = "Per Aspera.exe"
+type = "Game"
+
+[[rule]]
+name = "Perceptum.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Perceptum-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Peregrino.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Peregrino-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Perfect Golf.exe"
+type = "Game"
+
+[[rule]]
+name = "PerfectHeist2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PerfectHeist2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Perfume Atelier.exe"
+type = "Game"
+
+[[rule]]
+name = "Peripeteia.exe"
+type = "Game"
+
+[[rule]]
+name = "P3P.exe"
+type = "Game"
+
+[[rule]]
+name = "P4U2.exe"
+type = "Game"
+
+[[rule]]
+name = "P4G.exe"
+type = "Game"
+
+[[rule]]
+name = "P5R.exe"
+type = "Game"
+
+[[rule]]
+name = "Persona 5 Strikers Bonus Content.exe"
+type = "Game"
+
+[[rule]]
+name = "Persona 5 Tactica.exe"
+type = "Game"
+
+[[rule]]
+name = "PetLands.exe"
+type = "Game"
+
+[[rule]]
+name = "PGATOUR2K23.exe"
+type = "Game"
+
+[[rule]]
+name = "PGATOUR2K25.exe"
+type = "Game"
+
+[[rule]]
+name = "pso2.exe"
+type = "Game"
+
+[[rule]]
+name = "Phantom Brave PC.exe"
+type = "Game"
+
+[[rule]]
+name = "pbbg_win32.exe"
+type = "Game"
+
+[[rule]]
+name = "PhantomBrigade.exe"
+type = "Game"
+
+[[rule]]
+name = "IWTB.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "IWTB-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PhantomSquad.exe"
+type = "Game"
+
+[[rule]]
+name = "Phasmophobia.exe"
+type = "Game"
+
+[[rule]]
+name = "Phobies.exe"
+type = "Game"
+
+[[rule]]
+name = "Phoenix2.exe"
+type = "Game"
+
+[[rule]]
+name = "PhoenixPointWin64.exe"
+type = "Game"
+
+[[rule]]
+name = "PWAAT.exe"
+type = "Game"
+
+[[rule]]
+name = "PhoenotopiaAwakening.exe"
+type = "Game"
+
+[[rule]]
+name = "PHOGS.exe"
+type = "Game"
+
+[[rule]]
+name = "Phonopolis.exe"
+type = "Game"
+
+[[rule]]
+name = "PianoGlow.exe"
+type = "Game"
+
+[[rule]]
+name = "PICAYUNEDREAMS.exe"
+type = "Game"
+
+[[rule]]
+name = "PickCrafter.exe"
+type = "Game"
+
+[[rule]]
+name = "Pickle.exe"
+type = "Game"
+
+[[rule]]
+name = "pico_park_2.exe"
+type = "Game"
+
+[[rule]]
+name = "picross.exe"
+type = "Game"
+
+[[rule]]
+name = "Pictopix.exe"
+type = "Game"
+
+[[rule]]
+name = "Pid.exe"
+type = "Game"
+
+[[rule]]
+name = "Pieceful Gallery.exe"
+type = "Game"
+
+[[rule]]
+name = "pshd.exe"
+type = "Game"
+
+[[rule]]
+name = "Pigface.exe"
+type = "Game"
+
+[[rule]]
+name = "VRExpPluginExample-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "VRExpPluginExample.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pikuniku.exe"
+type = "Game"
+
+[[rule]]
+name = "Pilgrims.exe"
+type = "Game"
+
+[[rule]]
+name = "Pillar.exe"
+type = "Game"
+
+[[rule]]
+name = "PillarsOfEternity.exe"
+type = "Game"
+
+[[rule]]
+name = "PillarsOfEternityII.exe"
+type = "Game"
+
+[[rule]]
+name = "PinballArcade.exe"
+type = "Game"
+
+[[rule]]
+name = "PinballArcade11.exe"
+type = "Game"
+
+[[rule]]
+name = "PinballArcadeCabinet.exe"
+type = "Game"
+
+[[rule]]
+name = "PinballFX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PinballFX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pinball FX3.exe"
+type = "Game"
+
+[[rule]]
+name = "Pinball FX Classic.exe"
+type = "Game"
+
+[[rule]]
+name = "Lokanta.exe"
+type = "Game"
+
+[[rule]]
+name = "Pincremental.exe"
+type = "Game"
+
+[[rule]]
+name = "Pineapple on pizza.exe"
+type = "Game"
+
+[[rule]]
+name = "Pink Noise.exe"
+type = "Game"
+
+[[rule]]
+name = "Pioneers of Pagonia.exe"
+type = "Game"
+
+[[rule]]
+name = "Pioner.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pioner-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pipistrello.exe"
+type = "Game"
+
+[[rule]]
+name = "Pirate101.exe"
+type = "Game"
+
+[[rule]]
+name = "Pirates.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pirates-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PirateShips.exe"
+type = "Game"
+
+[[rule]]
+name = "Pirates Outlaws.exe"
+type = "Game"
+
+[[rule]]
+name = "pvkii_win32.exe"
+type = "Game"
+
+[[rule]]
+name = "pvkii_win64.exe"
+type = "Game"
+
+[[rule]]
+name = "Pistol Whip.exe"
+type = "Game"
+
+[[rule]]
+name = "Pit of Goblin.exe"
+type = "Game"
+
+[[rule]]
+name = "pitpeople.exe"
+type = "Game"
+
+[[rule]]
+name = "PixARK.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Art Coloring Book.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelCollector.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelComposer.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Cup Soccer Ultimate Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "PGMMV.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Gun 2 Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Gun 3D.exe"
+type = "Game"
+
+[[rule]]
+name = "NomNomGalaxy.exe"
+type = "Game"
+
+[[rule]]
+name = "Paint0081.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelPiracy.exe"
+type = "Game"
+
+[[rule]]
+name = "Shrimp Legacy.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Puzzles - Japan.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Puzzles Traditional Jigsaws.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Puzzles Ultimate.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Restorer.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelStrike3D.exe"
+type = "Game"
+
+[[rule]]
+name = "Pixel Studio.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelWorlds.exe"
+type = "Game"
+
+[[rule]]
+name = "PixTheCat.exe"
+type = "Game"
+
+[[rule]]
+name = "Pizza Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "PizzaHouseSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "PizzaHouseSimulator-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PizzaPossum.exe"
+type = "Game"
+
+[[rule]]
+name = "PizzaTower.exe"
+type = "Game"
+
+[[rule]]
+name = "Pizzeria.exe"
+type = "Game"
+
+[[rule]]
+name = "Placid Plastic Duck Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "PlagueIncEvolved.exe"
+type = "Game"
+
+[[rule]]
+name = "PlainsOfPain.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanarConquest.exe"
+type = "Game"
+
+[[rule]]
+name = "Plan B Terraform.exe"
+type = "Game"
+
+[[rule]]
+name = "Planes, Bullets and Vodka.exe"
+type = "Game"
+
+[[rule]]
+name = "Torment.exe"
+type = "Game"
+
+[[rule]]
+name = "Erasers.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetAlpha.exe"
+type = "Game"
+
+[[rule]]
+name = "PA.exe"
+type = "Game"
+
+[[rule]]
+name = "pa.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetaryLife.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetaryLife-demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Planetbase.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetCentauri.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetCoaster.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetCoaster2.exe"
+type = "Game"
+
+[[rule]]
+name = "PE_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Lust.exe"
+type = "Game"
+
+[[rule]]
+name = "Planet of Lana.exe"
+type = "Game"
+
+[[rule]]
+name = "Planet of Lana 2.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanS.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetSide2_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "PlanetZoo.exe"
+type = "Game"
+
+[[rule]]
+name = "Plantera.exe"
+type = "Game"
+
+[[rule]]
+name = "PlantNurserySimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "PVZBattleforNeighborville_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "PVZBattleforNeighborville.exe"
+type = "Game"
+
+[[rule]]
+name = "GW2.Main_Win64_Retail.exe"
+type = "Game"
+
+[[rule]]
+name = "PlantsVsZombies.exe"
+type = "Game"
+
+[[rule]]
+name = "Replanted.exe"
+type = "Game"
+
+[[rule]]
+name = "Plasma.exe"
+type = "Game"
+
+[[rule]]
+name = "PlateUp.exe"
+type = "Game"
+
+[[rule]]
+name = "Platform8.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Platform Control.exe"
+type = "Game"
+
+[[rule]]
+name = "PLATiNA LAB.exe"
+type = "Game"
+
+[[rule]]
+name = "绝地鸭卫.exe"
+type = "Game"
+
+[[rule]]
+name = "PlatypusII.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayaVR.exe"
+type = "Game"
+
+[[rule]]
+name = "Deep.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayClawApp64.exe"
+type = "Game"
+
+[[rule]]
+name = "PH1Plague.exe"
+type = "Game"
+
+[[rule]]
+name = "PLAYNE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Playne.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Playne-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayStationVR2App.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PlayAreaSetup-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayTogether.exe"
+type = "Game"
+
+[[rule]]
+name = "DontTouchAnything.exe"
+type = "Game"
+
+[[rule]]
+name = "PP1.exe"
+type = "Game"
+
+[[rule]]
+name = "PQTC.exe"
+type = "Game"
+
+[[rule]]
+name = "Plentiful.exe"
+type = "Game"
+
+[[rule]]
+name = "Plinbo.exe"
+type = "Game"
+
+[[rule]]
+name = "plutocracy.exe"
+type = "Game"
+
+[[rule]]
+name = "PngTuber Maker.exe"
+type = "Game"
+
+[[rule]]
+name = "PNGTUBER PLUS 1.4.5 STEAM.exe"
+type = "Game"
+
+[[rule]]
+name = "Pocket Rogues.exe"
+type = "Game"
+
+[[rule]]
+name = "PocketWaifu.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Poco.exe"
+type = "Game"
+
+[[rule]]
+name = "POB.exe"
+type = "Game"
+
+[[rule]]
+name = "Pogostuck.exe"
+type = "Game"
+
+[[rule]]
+name = "pojangmacha.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "pojangmacha-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Poker Championship.exe"
+type = "Game"
+
+[[rule]]
+name = "Poker Fate.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerLegends.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerMaster.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerNight2.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerStarsVR.exe"
+type = "Game"
+
+[[rule]]
+name = "PokerWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectPraesidium.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectPraesidium-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Boston.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Boston-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PoliceStories.exe"
+type = "Game"
+
+[[rule]]
+name = "POLYARIS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "POLYARIS_MagicPie-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "polybridge.exe"
+type = "Game"
+
+[[rule]]
+name = "Poly Bridge 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Poly Bridge 3.exe"
+type = "Game"
+
+[[rule]]
+name = "POLYGON-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Poly TD.exe"
+type = "Game"
+
+[[rule]]
+name = "PomoFarm.exe"
+type = "Game"
+
+[[rule]]
+name = "Pompeii.exe"
+type = "Game"
+
+[[rule]]
+name = "PonyIsland.exe"
+type = "Game"
+
+[[rule]]
+name = "PoolLiveTourMax.exe"
+type = "Game"
+
+[[rule]]
+name = "PoolNationFX.exe"
+type = "Game"
+
+[[rule]]
+name = "POOLS.exe"
+type = "Game"
+
+[[rule]]
+name = "POOP.exe"
+type = "Game"
+
+[[rule]]
+name = "Poop.exe"
+type = "Game"
+
+[[rule]]
+name = "POPGOES Arcade Premium.exe"
+type = "Game"
+
+[[rule]]
+name = "Poppy_Playtime.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Poppy_Playtime-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PlaytimeLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PlaytimeLauncher-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Playtime_Prototype4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Playtime_Prototype4-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Playtime_Chapter3.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Playtime_Chapter3-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Playtime_Chapter4.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ch4_pro-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ch5_pro.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ch5_pro-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Popucom.exe"
+type = "Game"
+
+[[rule]]
+name = "Pornographer.exe"
+type = "Game"
+
+[[rule]]
+name = "poup.exe"
+type = "Game"
+
+[[rule]]
+name = "p2ce.exe"
+type = "Game"
+
+[[rule]]
+name = "aak.exe"
+type = "Game"
+
+[[rule]]
+name = "Portal Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "portal_knights_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "PortalOfEvil_StolenRunes.exe"
+type = "Game"
+
+[[rule]]
+name = "revolution.exe"
+type = "Game"
+
+[[rule]]
+name = "PR2.exe"
+type = "Game"
+
+[[rule]]
+name = "PortRoyale3.exe"
+type = "Game"
+
+[[rule]]
+name = "PortRoyale4.exe"
+type = "Game"
+
+[[rule]]
+name = "Pose.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Pose-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Postal Plus.exe"
+type = "Game"
+
+[[rule]]
+name = "Postal2.exe"
+type = "Game"
+
+[[rule]]
+name = "Postal2MP.exe"
+type = "Game"
+
+[[rule]]
+name = "ParadiseLost.exe"
+type = "Game"
+
+[[rule]]
+name = "Postal4.exe"
+type = "Game"
+
+[[rule]]
+name = "POSTAL Brain Damaged.exe"
+type = "Game"
+
+[[rule]]
+name = "p3.exe"
+type = "Game"
+
+[[rule]]
+name = "PostalREDUX-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PostalREDUX.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Mijinko.exe"
+type = "Game"
+
+[[rule]]
+name = "PAMMainGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Post Void.exe"
+type = "Game"
+
+[[rule]]
+name = "Potion Craft.exe"
+type = "Game"
+
+[[rule]]
+name = "Potionomics.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Potionomics-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Potion Permit.exe"
+type = "Game"
+
+[[rule]]
+name = "mma.exe"
+type = "Game"
+
+[[rule]]
+name = "Power Fantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "vangardt.exe"
+type = "Game"
+
+[[rule]]
+name = "powerplay.exe"
+type = "Game"
+
+[[rule]]
+name = "BattleForTheGrid.exe"
+type = "Game"
+
+[[rule]]
+name = "PowerWash Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "PowerWash Simulator 2 Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "PoxNora.exe"
+type = "Game"
+
+[[rule]]
+name = "PractisimDesigner.exe"
+type = "Game"
+
+[[rule]]
+name = "Praetorians.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Praetorians-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Praey For the Gods.exe"
+type = "Game"
+
+[[rule]]
+name = "PRAGMATA.exe"
+type = "Game"
+
+[[rule]]
+name = "PRAGMATA_SKETCHBOOK.exe"
+type = "Game"
+
+[[rule]]
+name = "Pratfall.exe"
+type = "Game"
+
+[[rule]]
+name = "SpaceFish.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PredecessorClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Prehistoric Kingdom.exe"
+type = "Game"
+
+[[rule]]
+name = "Preserve.exe"
+type = "Game"
+
+[[rule]]
+name = "PFAD - Corruption.exe"
+type = "Game"
+
+[[rule]]
+name = "PAB.exe"
+type = "Game"
+
+[[rule]]
+name = "PrettyNeko.exe"
+type = "Game"
+
+[[rule]]
+name = "Prey.exe"
+type = "Game"
+
+[[rule]]
+name = "Priestess Lust.exe"
+type = "Game"
+
+[[rule]]
+name = "primalplanet.exe"
+type = "Game"
+
+[[rule]]
+name = "PrimeMonster.exe"
+type = "Game"
+
+[[rule]]
+name = "PWLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "PWClassic.exe"
+type = "Game"
+
+[[rule]]
+name = "pw_defenders.exe"
+type = "Game"
+
+[[rule]]
+name = "Defenders2.exe"
+type = "Game"
+
+[[rule]]
+name = "PW Nova Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "PrimitiveSocietySimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Primordia.exe"
+type = "Game"
+
+[[rule]]
+name = "primordialis_avx.exe"
+type = "Game"
+
+[[rule]]
+name = "primordialis_sse3.exe"
+type = "Game"
+
+[[rule]]
+name = "PrinceOfPersia_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Prince of Persia.exe"
+type = "Game"
+
+[[rule]]
+name = "TheLostCrown.exe"
+type = "Game"
+
+[[rule]]
+name = "PrinceOfPersia.EXE"
+type = "Game"
+
+[[rule]]
+name = "POP.EXE"
+type = "Game"
+
+[[rule]]
+name = "PrinceOfPersia.exe"
+type = "Game"
+
+[[rule]]
+name = "POP2.EXE"
+type = "Game"
+
+[[rule]]
+name = "PrinceOfSuburbiaRewrite.exe"
+type = "Game"
+
+[[rule]]
+name = "WSgames.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "WSgames-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "pm2.exe"
+type = "Game"
+
+[[rule]]
+name = "Prismata.exe"
+type = "Game"
+
+[[rule]]
+name = "PrismataAI.exe"
+type = "Game"
+
+[[rule]]
+name = "Prison Architect.exe"
+type = "Game"
+
+[[rule]]
+name = "prison architect64.exe"
+type = "Game"
+
+[[rule]]
+name = "Prison Life.exe"
+type = "Game"
+
+[[rule]]
+name = "Prison Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Pro11.exe"
+type = "Game"
+
+[[rule]]
+name = "PBM2025.exe"
+type = "Game"
+
+[[rule]]
+name = "PBM2026.exe"
+type = "Game"
+
+[[rule]]
+name = "Procelio.exe"
+type = "Game"
+
+[[rule]]
+name = "PCM64Beta_protect.exe"
+type = "Game"
+
+[[rule]]
+name = "Prodeus.exe"
+type = "Game"
+
+[[rule]]
+name = "ProductionLine.exe"
+type = "Game"
+
+[[rule]]
+name = "ProductionLine32.exe"
+type = "Game"
+
+[[rule]]
+name = "Pro Eleven.exe"
+type = "Game"
+
+[[rule]]
+name = "pes2013.exe"
+type = "Game"
+
+[[rule]]
+name = "PES2017.exe"
+type = "Game"
+
+[[rule]]
+name = "PES2018.exe"
+type = "Game"
+
+[[rule]]
+name = "PES2019.exe"
+type = "Game"
+
+[[rule]]
+name = "PES6.exe"
+type = "Game"
+
+[[rule]]
+name = "ProFishing.exe"
+type = "Game"
+
+[[rule]]
+name = "Professional Fishing 2.exe"
+type = "Game"
+
+[[rule]]
+name = "WoodCutter2015.exe"
+type = "Game"
+
+[[rule]]
+name = "NauticXP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "NauticXP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProfessorSimulatorDemo.exe"
+type = "Game"
+
+[[rule]]
+name = "ProFishingSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Profit Sea Incremental.exe"
+type = "Game"
+
+[[rule]]
+name = "Progressbar95.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS64.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS2.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS2Gld.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS2QA.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS2AVX.exe"
+type = "Game"
+
+[[rule]]
+name = "pCARS3.exe"
+type = "Game"
+
+[[rule]]
+name = "Project Castaway.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectChromata.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectDoors.exe"
+type = "Game"
+
+[[rule]]
+name = "WindowsPlayer.exe"
+type = "Game"
+
+[[rule]]
+name = "CS_AC130.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CS_AC130-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectHospital.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectKat.exe"
+type = "Game"
+
+[[rule]]
+name = "projectMSDL.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectMotorRacing.exe"
+type = "Game"
+
+[[rule]]
+name = "N.E.K.O.exe"
+type = "Game"
+
+[[rule]]
+name = "projectneko_server.exe"
+type = "Service"
+
+[[rule]]
+name = "ProjectNimbusCompleteEdition.exe"
+type = "Game"
+
+[[rule]]
+name = "projectpitt_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Playtime_Multiplayer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Playtime_Multiplayer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_QT.exe"
+type = "Game"
+
+[[rule]]
+name = "SilverFish.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SilverFish-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectTorque.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectUnknown.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectUnknown-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "pwlc_x64_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "pw_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "Project Warlock 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Werewulf-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Project_Werewulf.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectWingman.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ProjectWingman-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectWinter.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectZomboid32.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectZomboid64.exe"
+type = "Game"
+
+[[rule]]
+name = "PrologueSteam.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PrologueSteam-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Prominence-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Prominence.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "MM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "pronoun_palace.exe"
+type = "Game"
+
+[[rule]]
+name = "PropagationVR.exe"
+type = "Game"
+
+[[rule]]
+name = "PropHunter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PropHunter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProSoccerOnline.exe"
+type = "Game"
+
+[[rule]]
+name = "prun.exe"
+type = "Game"
+
+[[rule]]
+name = "proteus.exe"
+type = "Game"
+
+[[rule]]
+name = "prototypef.exe"
+type = "Game"
+
+[[rule]]
+name = "prototype2.exe"
+type = "Game"
+
+[[rule]]
+name = "Proverbs.exe"
+type = "Game"
+
+[[rule]]
+name = "Prove You Can Win.exe"
+type = "Game"
+
+[[rule]]
+name = "ProWrestlingSim.exe"
+type = "Game"
+
+[[rule]]
+name = "PrprLive.exe"
+type = "Game"
+
+[[rule]]
+name = "pseudoregalia.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "pseudoregalia-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "PsychEngine.exe"
+type = "Game"
+
+[[rule]]
+name = "Psychonauts.exe"
+type = "Game"
+
+[[rule]]
+name = "Psychonauts2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Psychonauts2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "psychopatrolr.exe"
+type = "Game"
+
+[[rule]]
+name = "Psychopomp GOLD.exe"
+type = "Game"
+
+[[rule]]
+name = "TslGame.exe"
+type = "Game"
+
+[[rule]]
+name = "TslGame_BE.exe"
+type = "Game"
+
+[[rule]]
+name = "TslGame_ZK.exe"
+type = "Game"
+
+[[rule]]
+name = "Puck.exe"
+type = "Game"
+
+[[rule]]
+name = "Pugllector.exe"
+type = "Game"
+
+[[rule]]
+name = "PULSAR_LostColony.exe"
+type = "Game"
+
+[[rule]]
+name = "PummelParty.exe"
+type = "Game"
+
+[[rule]]
+name = "Pumping Simulator 2.exe"
+type = "Game"
+
+[[rule]]
+name = "PUMP IT UP RISE.exe"
+type = "Game"
+
+[[rule]]
+name = "PumpkinJack.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PumpkinJackLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "PumpkinJack-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Pumpkin Panic.exe"
+type = "Game"
+
+[[rule]]
+name = "Punch Club.exe"
+type = "Game"
+
+[[rule]]
+name = "Punch Club 2 Fast Forward.exe"
+type = "Game"
+
+[[rule]]
+name = "PGR.exe"
+type = "Game"
+
+[[rule]]
+name = "Punk.exe"
+type = "Game"
+
+[[rule]]
+name = "PUPA.exe"
+type = "Game"
+
+[[rule]]
+name = "PureFarming.exe"
+type = "Game"
+
+[[rule]]
+name = "Pure Sniper.exe"
+type = "Game"
+
+[[rule]]
+name = "PuyoPuyoChampions.exe"
+type = "Game"
+
+[[rule]]
+name = "puyopuyotetris.exe"
+type = "Game"
+
+[[rule]]
+name = "PuyoPuyoTetris2.exe"
+type = "Game"
+
+[[rule]]
+name = "Grickle101.exe"
+type = "Game"
+
+[[rule]]
+name = "Grickle102.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzle Chambers.exe"
+type = "Game"
+
+[[rule]]
+name = "PuzzleCube.exe"
+type = "Game"
+
+[[rule]]
+name = "PuzzleQuest3.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzle Quest.exe"
+type = "Game"
+
+[[rule]]
+name = "PuzzleQuestImmortal.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzle Together.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzline.exe"
+type = "Game"
+
+[[rule]]
+name = "PyramidValley.exe"
+type = "Game"
+
+[[rule]]
+name = "Pyre.exe"
+type = "Game"
+
+[[rule]]
+name = "Pyrene.exe"
+type = "Game"
+
+[[rule]]
+name = "Pyromaniac.exe"
+type = "Game"
+
+[[rule]]
+name = "Pyroworks V1.0.0.exe"
+type = "Game"

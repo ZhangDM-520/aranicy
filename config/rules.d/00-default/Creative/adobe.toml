@@ -1,0 +1,23 @@
+[[rule]]
+name = "Photoshop.exe"
+type = "Image-View"
+
+[[rule]]
+name = "PhotoshopPrefsManager.exe"
+type = "Image-View"
+
+[[rule]]
+name = "convert.exe"
+type = "Image-View"
+
+[[rule]]
+name = "CRWindowsClientService.exe"
+type = "Service"
+
+[[rule]]
+name = "pngquant.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "sniffer.exe"
+type = "BG_CPUIO"

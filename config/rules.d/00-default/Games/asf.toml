@@ -1,0 +1,3 @@
+[[rule]]
+name = "ArchiSteamFarm"
+type = "BG_CPUIO"

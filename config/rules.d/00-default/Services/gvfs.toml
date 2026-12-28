@@ -1,0 +1,51 @@
+[[rule]]
+name = "gvfsd"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-metadata"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-fuse"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-http"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-dnssd"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-network"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-recent"
+type = "Service"
+
+[[rule]]
+name = "gvfsd-trash"
+type = "Service"
+
+[[rule]]
+name = "gvfs-afc-volume-monitor"
+type = "Service"
+
+[[rule]]
+name = "gvfs-gphoto2-volume-monitor"
+type = "Service"
+
+[[rule]]
+name = "gvfs-goa-volume-monitor"
+type = "Service"
+
+[[rule]]
+name = "gvfs-mtp-volume-monitor"
+type = "Service"
+
+[[rule]]
+name = "gvfs-udisks2-volume-monitor"
+type = "Service"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "dms"
+type = "Service"
+
+[[rule]]
+name = "qs"
+type = "Service"

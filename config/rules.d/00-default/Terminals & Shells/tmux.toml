@@ -1,0 +1,3 @@
+[[rule]]
+name = "tmux"
+type = "Doc-View"

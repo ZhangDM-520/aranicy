@@ -1,0 +1,143 @@
+[[rule]]
+name = "narcissu"
+type = "Game"
+
+[[rule]]
+name = "NationRed"
+type = "Game"
+
+[[rule]]
+name = "ns2_linux"
+type = "Game"
+
+[[rule]]
+name = "server_linux"
+type = "Service"
+
+[[rule]]
+name = "nebuchadnezzar"
+type = "Game"
+
+[[rule]]
+name = "NeighboursFromHell.x86"
+type = "Game"
+
+[[rule]]
+name = "NEOScavenger"
+type = "Game"
+
+[[rule]]
+name = "NertsOnline"
+type = "Game"
+
+[[rule]]
+name = "nightmare"
+type = "Game"
+
+[[rule]]
+name = "nwmain-linux"
+type = "Game"
+
+[[rule]]
+name = "NEXT JUMP Shmup Tactics"
+type = "Game"
+
+[[rule]]
+name = "Niche.x86"
+type = "Game"
+
+[[rule]]
+name = "Niche.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Night in the Woods.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Night in the Woods.x86"
+type = "Game"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheSirensCall_i386"
+type = "Game"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheSirensCall_amd64"
+type = "Game"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheCursedHeart_amd64"
+type = "Game"
+
+[[rule]]
+name = "NightmaresFromTheDeep_TheCursedHeart_i386"
+type = "Game"
+
+[[rule]]
+name = "nightsky.x64"
+type = "Game"
+
+[[rule]]
+name = "nightsky.i386"
+type = "Game"
+
+[[rule]]
+name = "Nihilumbra.x86"
+type = "Game"
+
+[[rule]]
+name = "Nihilumbra.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Nimbatus.x86"
+type = "Game"
+
+[[rule]]
+name = "Nimbatus.x86_64"
+type = "Game"
+
+[[rule]]
+name = "N++.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "N++.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NoMoreMoney"
+type = "Game"
+
+[[rule]]
+name = "nophenia.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NordHold.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NordicAshes.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Not A Banana.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NoTime64.x86_64"
+type = "Game"
+
+[[rule]]
+name = "NSFWSolitaire.x86_64"
+type = "Game"
+
+[[rule]]
+name = "nd_linux"
+type = "Game"
+
+[[rule]]
+name = "Nunholy.x86_64"
+type = "Game"

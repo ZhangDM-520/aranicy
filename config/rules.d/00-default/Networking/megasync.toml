@@ -1,0 +1,3 @@
+[[rule]]
+name = "megasync"
+type = "BG_CPUIO"

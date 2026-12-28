@@ -1,0 +1,15 @@
+[[rule]]
+name = "tabtip.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "explorer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "plugplay.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "services.exe"
+type = "BG_CPUIO"

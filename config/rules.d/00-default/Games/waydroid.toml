@@ -1,0 +1,35 @@
+[[rule]]
+name = "tarEN.Arknights"
+type = "Game"
+
+[[rule]]
+name = "xon.bluearchive"
+type = "Game"
+
+[[rule]]
+name = "o.GenshinImpact"
+type = "Game"
+
+[[rule]]
+name = "iHoYo.bh3global"
+type = "Game"
+
+[[rule]]
+name = "se.hkrpgoversea"
+type = "Game"
+
+[[rule]]
+name = "ng.grayraven.en"
+type = "Game"
+
+[[rule]]
+name = ".en.reverse1999"
+type = "Game"
+
+[[rule]]
+name = "ingwaves.global"
+type = "Game"
+
+[[rule]]
+name = "m.HoYoverse.Nap"
+type = "Game"

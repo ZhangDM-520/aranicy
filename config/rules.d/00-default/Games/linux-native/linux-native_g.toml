@@ -1,0 +1,271 @@
+[[rule]]
+name = "GalaxyLife"
+type = "Game"
+
+[[rule]]
+name = "Gambonanza.x86_64"
+type = "Game"
+
+[[rule]]
+name = "gamedevtycoon-bin"
+type = "Game"
+
+[[rule]]
+name = "gamedevtycoon64-bin"
+type = "Game"
+
+[[rule]]
+name = "Gang Beasts.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GargadusasTower"
+type = "Game"
+
+[[rule]]
+name = "gmod"
+type = "Game"
+
+[[rule]]
+name = "GearBlocks.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GearCityFBS1"
+type = "Game"
+
+[[rule]]
+name = "GearCityStart"
+type = "Game"
+
+[[rule]]
+name = "GearCity_ModToolSuite"
+type = "Game"
+
+[[rule]]
+name = "VideoSettings"
+type = "Game"
+
+[[rule]]
+name = "runGearCity"
+type = "Game"
+
+[[rule]]
+name = "Traktor.Amalgam.Game.App"
+type = "Game"
+
+[[rule]]
+name = "GeckoShop.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GeminiRue.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "GeminiRue.bin.x86_64"
+type = "Game"
+
+[[rule]]
+name = "winsetup"
+type = "Game"
+
+[[rule]]
+name = "GeometryWars3"
+type = "Game"
+
+[[rule]]
+name = "GettingOverIt.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GhostOfTokyoMain"
+type = "Game"
+
+[[rule]]
+name = "GiganticArmy.x86"
+type = "Game"
+
+[[rule]]
+name = "Girls! Girls! Girls!.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GlowBall.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GlowBall.x86"
+type = "Game"
+
+[[rule]]
+name = "GNOG.x86"
+type = "Game"
+
+[[rule]]
+name = "GNOG.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Gnomoria"
+type = "Game"
+
+[[rule]]
+name = "GoatGame"
+type = "Game"
+
+[[rule]]
+name = "GoblinCamp.x86_64"
+type = "Game"
+
+[[rule]]
+name = "SushiRoguelike"
+type = "Game"
+
+[[rule]]
+name = "godhood"
+type = "Game"
+
+[[rule]]
+name = "Godlike Burger.x86_64"
+type = "Game"
+
+[[rule]]
+name = "godot.x11.opt.tools.64"
+type = "Game"
+
+[[rule]]
+name = "godot.x11.opt.tools.32"
+type = "Game"
+
+[[rule]]
+name = "Golf Gang.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Golf With Your Friends.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GoneHome.x86"
+type = "Game"
+
+[[rule]]
+name = "GoneHome.x86_64"
+type = "Game"
+
+[[rule]]
+name = "gpro"
+type = "Game"
+
+[[rule]]
+name = "Era"
+type = "Game"
+
+[[rule]]
+name = "Granvir.x64_86"
+type = "Game"
+
+[[rule]]
+name = "gravel.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Graveyard Keeper.x86"
+type = "Game"
+
+[[rule]]
+name = "Graveyard Keeper.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Gremlins_Inc.x86"
+type = "Game"
+
+[[rule]]
+name = "Gremlins_Inc.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Grey Hack.x86"
+type = "Game"
+
+[[rule]]
+name = "Grey Hack.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GridAutosport"
+type = "Game"
+
+[[rule]]
+name = "Griftlands"
+type = "Game"
+
+[[rule]]
+name = "GrimFandango"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_SongOfTheDarkSwan_amd64"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_SongOfTheDarkSwan_i386"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_TheForsakenBride_amd64"
+type = "Game"
+
+[[rule]]
+name = "GrimLegends_TheForsakenBride_i386"
+type = "Game"
+
+[[rule]]
+name = "GroundOfAces"
+type = "Game"
+
+[[rule]]
+name = "GrowHome.x86"
+type = "Game"
+
+[[rule]]
+name = "GrowHome.x86_64"
+type = "Game"
+
+[[rule]]
+name = "GrowingThingsUp"
+type = "Game"
+
+[[rule]]
+name = "guardiansofvictoria"
+type = "Game"
+
+[[rule]]
+name = "GunpointSteam"
+type = "Game"
+
+[[rule]]
+name = "Gunscape.x86"
+type = "Game"
+
+[[rule]]
+name = "Gunscape.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Workshop"
+type = "Game"
+
+[[rule]]
+name = "GunsOfIcarusOnline"
+type = "Game"
+
+[[rule]]
+name = "Guts and Glory.x86"
+type = "Game"
+
+[[rule]]
+name = "Guts and Glory.x86_64"
+type = "Game"

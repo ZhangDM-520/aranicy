@@ -1,0 +1,11 @@
+[[rule]]
+name = "dmemcg-booster"
+type = "Service"
+
+[[rule]]
+name = "foreground_booster"
+type = "Service"
+
+[[rule]]
+name = "niri-focused-booster"
+type = "Service"

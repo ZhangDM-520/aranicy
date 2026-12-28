@@ -1,0 +1,7 @@
+[[rule]]
+name = "mysql-workbench"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "mysql-workbench-bin"
+type = "BG_CPUIO"

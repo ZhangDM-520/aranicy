@@ -1,0 +1,7 @@
+[[rule]]
+name = "wl-copy"
+type = "Service"
+
+[[rule]]
+name = "wl-paste"
+type = "Service"

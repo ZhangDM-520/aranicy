@@ -1,0 +1,7 @@
+[[rule]]
+name = "flutter"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "dart"
+type = "Heavy_CPU"

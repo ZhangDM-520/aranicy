@@ -1,0 +1,83 @@
+[[rule]]
+name = "konsole"
+type = "Doc-View"
+
+[[rule]]
+name = "yakuake"
+type = "Doc-View"
+
+[[rule]]
+name = "st"
+type = "Doc-View"
+
+[[rule]]
+name = "alacritty"
+type = "Doc-View"
+
+[[rule]]
+name = "kitty"
+type = "Doc-View"
+
+[[rule]]
+name = "hyper"
+type = "Doc-View"
+
+[[rule]]
+name = "mosh"
+type = "Doc-View"
+
+[[rule]]
+name = "foot"
+type = "Doc-View"
+
+[[rule]]
+name = "footclient"
+type = "Doc-View"
+
+[[rule]]
+name = "gnome-terminal-server"
+type = "Doc-View"
+
+[[rule]]
+name = "urxvt"
+type = "Doc-View"
+
+[[rule]]
+name = "urxvtc"
+type = "Doc-View"
+
+[[rule]]
+name = "urxvtd"
+type = "Doc-View"
+
+[[rule]]
+name = "urxvt-tabbed"
+type = "Doc-View"
+
+[[rule]]
+name = "wayst"
+type = "Doc-View"
+
+[[rule]]
+name = "wezterm-gui"
+type = "Doc-View"
+
+[[rule]]
+name = "ghostty"
+type = "Doc-View"
+
+[[rule]]
+name = "rio"
+type = "Doc-View"
+
+[[rule]]
+name = "ptyxis"
+type = "Doc-View"
+
+[[rule]]
+name = "ptyxis-agent"
+type = "Doc-View"
+
+[[rule]]
+name = "cosmic-term"
+type = "Doc-View"

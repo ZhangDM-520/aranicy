@@ -1,0 +1,7 @@
+[[rule]]
+name = "blueberry-tray"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "blueman-applet"
+type = "BG_CPUIO"

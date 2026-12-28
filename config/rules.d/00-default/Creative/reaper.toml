@@ -1,0 +1,11 @@
+[[rule]]
+name = "reaper"
+type = "Player-Audio"
+
+[[rule]]
+name = "helgobox"
+type = "Player-Audio"
+
+[[rule]]
+name = "KholorsStation"
+type = "Player-Audio"

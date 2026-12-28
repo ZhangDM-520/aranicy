@@ -1,0 +1,3 @@
+[[rule]]
+name = "stremio"
+type = "Player-Video"

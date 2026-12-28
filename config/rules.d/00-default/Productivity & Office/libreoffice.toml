@@ -1,0 +1,15 @@
+[[rule]]
+name = "oosplash"
+type = "Doc-View"
+
+[[rule]]
+name = "libreoffice"
+type = "Doc-View"
+
+[[rule]]
+name = "soffice"
+type = "Doc-View"
+
+[[rule]]
+name = "soffice.bin"
+type = "Doc-View"

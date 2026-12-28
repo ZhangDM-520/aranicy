@@ -1,0 +1,7 @@
+[[rule]]
+name = "plasmalogin"
+type = "Launcher"
+
+[[rule]]
+name = "plasmalogin-helper"
+type = "Launcher"

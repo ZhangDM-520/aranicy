@@ -1,0 +1,359 @@
+[[rule]]
+name = "dmxconvert.exe"
+type = "Game"
+
+[[rule]]
+name = "jbep3.exe"
+type = "Game"
+
+[[rule]]
+name = "jackal.exe"
+type = "Game"
+
+[[rule]]
+name = "JackStart.exe"
+type = "Game"
+
+[[rule]]
+name = "JackOrlando.exe"
+type = "Game"
+
+[[rule]]
+name = "Jacksmith.exe"
+type = "Game"
+
+[[rule]]
+name = "JadeEmpireConfig.exe"
+type = "Game"
+
+[[rule]]
+name = "JadeEmpireLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "JadeEmpire.exe"
+type = "Game"
+
+[[rule]]
+name = "WF6.exe"
+type = "Game"
+
+[[rule]]
+name = "JA3.exe"
+type = "Game"
+
+[[rule]]
+name = "JA3Debug.exe"
+type = "Game"
+
+[[rule]]
+name = "JaggedAllianceBIA.exe"
+type = "Game"
+
+[[rule]]
+name = "GameJABiA.exe"
+type = "Game"
+
+[[rule]]
+name = "Jalopy.exe"
+type = "Game"
+
+[[rule]]
+name = "Jamestown.exe"
+type = "Game"
+
+[[rule]]
+name = "JapaneseLife.exe"
+type = "Game"
+
+[[rule]]
+name = "JASON.exe"
+type = "Game"
+
+[[rule]]
+name = "Jay and Silent Bob Chronic Blunt Punch.exe"
+type = "Game"
+
+[[rule]]
+name = "Jazzpunk.exe"
+type = "Game"
+
+[[rule]]
+name = "jazzpunk.exe"
+type = "Game"
+
+[[rule]]
+name = "JDM.exe"
+type = "Game"
+
+[[rule]]
+name = "JellyCar Worlds.exe"
+type = "Game"
+
+[[rule]]
+name = "jerezarena_3.exe"
+type = "Game"
+
+[[rule]]
+name = "Jerez'sArena.exe"
+type = "Game"
+
+[[rule]]
+name = "Jet Lancer.exe"
+type = "Game"
+
+[[rule]]
+name = "jrex.exe"
+type = "Game"
+
+[[rule]]
+name = "jetsetradio.exe"
+type = "Game"
+
+[[rule]]
+name = "jsrsetup.exe"
+type = "Game"
+
+[[rule]]
+name = "jng_gold.exe"
+type = "Game"
+
+[[rule]]
+name = "JHL.exe"
+type = "Game"
+
+[[rule]]
+name = "Jigsaw-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JohanasLife.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JohanasLife-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JobSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "John Carpenter's Toxic Commando.exe"
+type = "Game"
+
+[[rule]]
+name = "Jotunnslayer.exe"
+type = "Game"
+
+[[rule]]
+name = "Jotun.exe"
+type = "Game"
+
+[[rule]]
+name = "Journey.exe"
+type = "Game"
+
+[[rule]]
+name = "JoaR.exe"
+type = "Game"
+
+[[rule]]
+name = "Journey of Wrestling.exe"
+type = "Game"
+
+[[rule]]
+name = "Journey to Alien Worlds.exe"
+type = "Game"
+
+[[rule]]
+name = "Journey to Incrementalia.exe"
+type = "Game"
+
+[[rule]]
+name = "JTW.exe"
+type = "Game"
+
+[[rule]]
+name = "YuGang.exe"
+type = "Game"
+
+[[rule]]
+name = "JREAST_TrainSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Dredd.exe"
+type = "Game"
+
+[[rule]]
+name = "JudgeSim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JudgeSim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "judgment.exe"
+type = "Game"
+
+[[rule]]
+name = "Juice Galaxy.exe"
+type = "Game"
+
+[[rule]]
+name = "JuicyRealm.exe"
+type = "Game"
+
+[[rule]]
+name = "Jujutsu Kaisen CC.exe"
+type = "Game"
+
+[[rule]]
+name = "Jujutsu Kaisen Phantom Parade.exe"
+type = "Game"
+
+[[rule]]
+name = "PCGamePlatform.exe"
+type = "Game"
+
+[[rule]]
+name = "JUMP_FORCE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JUMP_FORCE-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JumpKing.exe"
+type = "Game"
+
+[[rule]]
+name = "JKQ.exe"
+type = "Game"
+
+[[rule]]
+name = "Jump Space.exe"
+type = "Game"
+
+[[rule]]
+name = "Junkyard Builder.exe"
+type = "Game"
+
+[[rule]]
+name = "JunkYard.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JunkYard-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JunkyardTruck.exe"
+type = "Game"
+
+[[rule]]
+name = "SimpleRockets2.exe"
+type = "Game"
+
+[[rule]]
+name = "jh.exe"
+type = "Game"
+
+[[rule]]
+name = "JurassicPark100.exe"
+type = "Game"
+
+[[rule]]
+name = "JWE.exe"
+type = "Game"
+
+[[rule]]
+name = "JWE2.exe"
+type = "Game"
+
+[[rule]]
+name = "JWE3.exe"
+type = "Game"
+
+[[rule]]
+name = "JUR.exe"
+type = "Game"
+
+[[rule]]
+name = "JustActNatural.exe"
+type = "Game"
+
+[[rule]]
+name = "JustAnotherNightShift.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JustAnotherNightShift-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JCSetup.exe"
+type = "Game"
+
+[[rule]]
+name = "JustCause.exe"
+type = "Game"
+
+[[rule]]
+name = "JustCause2.exe"
+type = "Game"
+
+[[rule]]
+name = "JcmpLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "JustCause3.exe"
+type = "Game"
+
+[[rule]]
+name = "PlayJCMP.exe"
+type = "Game"
+
+[[rule]]
+name = "JustCause4.exe"
+type = "Game"
+
+[[rule]]
+name = "JDGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "JDGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "JustGo.exe"
+type = "Game"
+
+[[rule]]
+name = "JustIgnoreThemRemake.exe"
+type = "Game"
+
+[[rule]]
+name = "justignorethem.exe"
+type = "Game"
+
+[[rule]]
+name = "Just Pizza.exe"
+type = "Game"
+
+[[rule]]
+name = "JSB.exe"
+type = "Game"
+
+[[rule]]
+name = "JustXiangqi.exe"
+type = "Game"
+
+[[rule]]
+name = "PixelMuseum.exe"
+type = "Game"

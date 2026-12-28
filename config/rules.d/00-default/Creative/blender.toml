@@ -1,0 +1,3 @@
+[[rule]]
+name = "blender"
+type = "Heavy_CPU"

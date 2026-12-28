@@ -1,0 +1,479 @@
+[[rule]]
+name = "BabbleCalibration.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BabbleTrainer"
+type = "Game"
+
+[[rule]]
+name = "espflash"
+type = "Game"
+
+[[rule]]
+name = "BABBDI_1.2.5.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Babel Legacy Demo.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Lunar.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BaddiesInc"
+type = "Game"
+
+[[rule]]
+name = "badendtheater"
+type = "Game"
+
+[[rule]]
+name = "badland"
+type = "Game"
+
+[[rule]]
+name = "bg3"
+type = "Game"
+
+[[rule]]
+name = "Baldur's Gate - Dark Alliance II"
+type = "Game"
+
+[[rule]]
+name = "BaldursGateII"
+type = "Game"
+
+[[rule]]
+name = "ballionaire-linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BallisticNG"
+type = "Game"
+
+[[rule]]
+name = "Banana.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BangAverageFootball.AppImage"
+type = "Game"
+
+[[rule]]
+name = "BaoBao-Linux-Build.x86_64"
+type = "Game"
+
+[[rule]]
+name = "barely_working.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BareWitness"
+type = "Game"
+
+[[rule]]
+name = "barony.x86_64"
+type = "Game"
+
+[[rule]]
+name = "editor.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Barotrauma"
+type = "Game"
+
+[[rule]]
+name = "Basement.x86"
+type = "Game"
+
+[[rule]]
+name = "Basement.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Bastion"
+type = "Game"
+
+[[rule]]
+name = "BatMUD"
+type = "Game"
+
+[[rule]]
+name = "BattleBlockTheater"
+type = "Game"
+
+[[rule]]
+name = "BC"
+type = "Game"
+
+[[rule]]
+name = "BattleChefBrigade.x86"
+type = "Game"
+
+[[rule]]
+name = "BattleChefBrigade.x86_64"
+type = "Game"
+
+[[rule]]
+name = "wesnoth"
+type = "Game"
+
+[[rule]]
+name = "wesnothd"
+type = "Game"
+
+[[rule]]
+name = "BattleNations"
+type = "Game"
+
+[[rule]]
+name = "Battle Ranch"
+type = "Game"
+
+[[rule]]
+name = "BattleSimulatorCounterTerrorist.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Battle Tanks.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BattleTech"
+type = "Game"
+
+[[rule]]
+name = "BeamNG.drive.x64"
+type = "Game"
+
+[[rule]]
+name = "beatbanger.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Beatblock"
+type = "Game"
+
+[[rule]]
+name = "Beatbuddy"
+type = "Game"
+
+[[rule]]
+name = "BeatCop.x86"
+type = "Game"
+
+[[rule]]
+name = "BeatCop.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BeatHazard"
+type = "Game"
+
+[[rule]]
+name = "BeatHazard_Linux2"
+type = "Game"
+
+[[rule]]
+name = "BeaversBeDammed.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BeaversBeDammed.x86"
+type = "Game"
+
+[[rule]]
+name = "BeforeTheEcho"
+type = "Game"
+
+[[rule]]
+name = "Sequence"
+type = "Game"
+
+[[rule]]
+name = "Beholder.x86"
+type = "Game"
+
+[[rule]]
+name = "Beholder.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Beholder2.x86"
+type = "Game"
+
+[[rule]]
+name = "Beholder2.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BeingADIK"
+type = "Game"
+
+[[rule]]
+name = "BATIM.x86"
+type = "Game"
+
+[[rule]]
+name = "BATIM.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Besiege.x86"
+type = "Game"
+
+[[rule]]
+name = "Besiege.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BetweenTwoWorlds"
+type = "Game"
+
+[[rule]]
+name = "Big Pharma.x86"
+type = "Game"
+
+[[rule]]
+name = "bb_linux.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Bioprototype.x86_64"
+type = "Game"
+
+[[rule]]
+name = "bioshock"
+type = "Game"
+
+[[rule]]
+name = "bioshock.i386"
+type = "Game"
+
+[[rule]]
+name = "bitburner"
+type = "Game"
+
+[[rule]]
+name = "Bits & Bops.x86_64"
+type = "Game"
+
+[[rule]]
+name = "runner2"
+type = "Game"
+
+[[rule]]
+name = "Black_Hole_Fishing.x86_64"
+type = "Game"
+
+[[rule]]
+name = "bms_linux"
+type = "Game"
+
+[[rule]]
+name = "BlacksmithMaster.x86_64"
+type = "Game"
+
+[[rule]]
+name = "berimbau"
+type = "Game"
+
+[[rule]]
+name = "Blasphemous.x86_64"
+type = "Game"
+
+[[rule]]
+name = "blazerush"
+type = "Game"
+
+[[rule]]
+name = "Bleed"
+type = "Game"
+
+[[rule]]
+name = "blender-launcher"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Blockstorm"
+type = "Game"
+
+[[rule]]
+name = "bloodthief.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BlushBlush.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Bombe"
+type = "Game"
+
+[[rule]]
+name = "BomberCrew.x86"
+type = "Game"
+
+[[rule]]
+name = "BomberCrew.x86_64"
+type = "Game"
+
+[[rule]]
+name = "bh.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Borderlands2"
+type = "Game"
+
+[[rule]]
+name = "BorderlandsPreSequel"
+type = "Game"
+
+[[rule]]
+name = "bg-holo"
+type = "Game"
+
+[[rule]]
+name = "BoringManRewrite"
+type = "Game"
+
+[[rule]]
+name = "Born_Again.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BoundByFlame"
+type = "Game"
+
+[[rule]]
+name = "BountyOfOne.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Braid.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "BrassBirminghamUnity.x86"
+type = "Game"
+
+[[rule]]
+name = "BrassBirminghamUnity.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Braveland.x86_64"
+type = "Game"
+
+[[rule]]
+name = "bnc_linux.x86"
+type = "Game"
+
+[[rule]]
+name = "Breachway"
+type = "Game"
+
+[[rule]]
+name = "Breakout13"
+type = "Game"
+
+[[rule]]
+name = "BreezeOfPassion"
+type = "Game"
+
+[[rule]]
+name = "BrickRigsSteam-Linux-Shipping"
+type = "Game"
+
+[[rule]]
+name = "BridgeConstructor.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Bridge_Constructor_Portal.x86_64"
+type = "Game"
+
+[[rule]]
+name = "brigador"
+type = "Game"
+
+[[rule]]
+name = "BrightLord"
+type = "Game"
+
+[[rule]]
+name = "Broforce.x86"
+type = "Game"
+
+[[rule]]
+name = "Broforce.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BrokenAge"
+type = "Game"
+
+[[rule]]
+name = "BrokenDreamsLinux"
+type = "Game"
+
+[[rule]]
+name = "BrokenHeartsIsland"
+type = "Game"
+
+[[rule]]
+name = "BS2"
+type = "Game"
+
+[[rule]]
+name = "BS5"
+type = "Game"
+
+[[rule]]
+name = "bs1dc_i386"
+type = "Game"
+
+[[rule]]
+name = "bs1dc_x86_64"
+type = "Game"
+
+[[rule]]
+name = "BS1R"
+type = "Game"
+
+[[rule]]
+name = "Brotato.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Buddha.bin.x86"
+type = "Game"
+
+[[rule]]
+name = "BrutalOrchestra.x86_64"
+type = "Game"
+
+[[rule]]
+name = "Buckshot Roulette.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BulbBoy.x86_64"
+type = "Game"
+
+[[rule]]
+name = "BulbBoy.x86"
+type = "Game"
+
+[[rule]]
+name = "BurningBoundaries"
+type = "Game"
+
+[[rule]]
+name = "Butcher"
+type = "Game"

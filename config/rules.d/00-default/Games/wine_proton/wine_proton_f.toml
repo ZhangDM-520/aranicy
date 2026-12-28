@@ -1,0 +1,2255 @@
+[[rule]]
+name = "F1_2012.exe"
+type = "Game"
+
+[[rule]]
+name = "f1_2014.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2015.exe"
+type = "Game"
+
+[[rule]]
+name = "f1_2015_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2017.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2018.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2018_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2019.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2019_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2020.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2020_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_2021_dx12.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_22.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_23.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_24.exe"
+type = "Game"
+
+[[rule]]
+name = "F1_25.exe"
+type = "Game"
+
+[[rule]]
+name = "F1Manager22.exe"
+type = "Game"
+
+[[rule]]
+name = "F1Manager23.exe"
+type = "Game"
+
+[[rule]]
+name = "F1Manager24.exe"
+type = "Game"
+
+[[rule]]
+name = "FaaastPenguin.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FaaastPenguin-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fable Anniversary.exe"
+type = "Game"
+
+[[rule]]
+name = "Fabledom.exe"
+type = "Game"
+
+[[rule]]
+name = "FableLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Fable3.exe"
+type = "Game"
+
+[[rule]]
+name = "F3Secu.exe"
+type = "Game"
+
+[[rule]]
+name = "Fable.exe"
+type = "Game"
+
+[[rule]]
+name = "FACEMINER.exe"
+type = "Game"
+
+[[rule]]
+name = "FaceRig.exe"
+type = "Game"
+
+[[rule]]
+name = "fowed.exe"
+type = "Game"
+
+[[rule]]
+name = "factorio.exe"
+type = "Game"
+
+[[rule]]
+name = "Factory Town.exe"
+type = "Game"
+
+[[rule]]
+name = "Factory Town 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Factory Town Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "FaeFarmClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FaeFarmClient-Win64-Test.exe"
+type = "Game"
+
+[[rule]]
+name = "FaeFarmClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Faeria.exe"
+type = "Game"
+
+[[rule]]
+name = "FaerySteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Fahrenheit.exe"
+type = "Game"
+
+[[rule]]
+name = "Fairground Online.exe"
+type = "Game"
+
+[[rule]]
+name = "FairyBloomFreesia.exe"
+type = "Game"
+
+[[rule]]
+name = "FAIRY_TAIL.exe"
+type = "Game"
+
+[[rule]]
+name = "FAIRY_TAIL_2.exe"
+type = "Game"
+
+[[rule]]
+name = "FAIRY TAIL DUNGEONS.exe"
+type = "Game"
+
+[[rule]]
+name = "FAITH.exe"
+type = "Game"
+
+[[rule]]
+name = "FAITH Demon Siege.exe"
+type = "Game"
+
+[[rule]]
+name = "fakelay.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallen Aces.exe"
+type = "Game"
+
+[[rule]]
+name = "AceEd.exe"
+type = "Game"
+
+[[rule]]
+name = "Aces Mod Manager.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LeadPipe.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fallen.exe"
+type = "Game"
+
+[[rule]]
+name = "Frontend.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallen Elf Freya.exe"
+type = "Game"
+
+[[rule]]
+name = "LegendaryHeroes.exe"
+type = "Game"
+
+[[rule]]
+name = "Shinobi.exe"
+type = "Game"
+
+[[rule]]
+name = "FallenTear.exe"
+type = "Game"
+
+[[rule]]
+name = "FallGuys_client_game.exe"
+type = "Game"
+
+[[rule]]
+name = "FallGuys_client.exe"
+type = "Game"
+
+[[rule]]
+name = "fallout2.exe"
+type = "Game"
+
+[[rule]]
+name = "FALLOUT2.exe"
+type = "Game"
+
+[[rule]]
+name = "fallout2HR.exe"
+type = "Game"
+
+[[rule]]
+name = "FalloutClient.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallout3Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallout4.exe"
+type = "Game"
+
+[[rule]]
+name = "CreationKit32.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallout4VR.exe"
+type = "Game"
+
+[[rule]]
+name = "Fallout76.exe"
+type = "Game"
+
+[[rule]]
+name = "falloutw.exe"
+type = "Game"
+
+[[rule]]
+name = "FalloutNVLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "FalloutShelter.exe"
+type = "Game"
+
+[[rule]]
+name = "FalloutTacticsLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "fc.exe"
+type = "Game"
+
+[[rule]]
+name = "FantasianND.exe"
+type = "Game"
+
+[[rule]]
+name = "FSM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FSM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fantasy Aquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "FG2.exe"
+type = "Game"
+
+[[rule]]
+name = "FGSteamLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "Fantasy Idle Dungeon.exe"
+type = "Game"
+
+[[rule]]
+name = "fantasysim.exe"
+type = "Game"
+
+[[rule]]
+name = "NFL1.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NFL1-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "fmw_dosd.exe"
+type = "Game"
+
+[[rule]]
+name = "FantasyMapSimulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Fantasy Online 2.exe"
+type = "Game"
+
+[[rule]]
+name = "fantatale.publish_live.exe"
+type = "Game"
+
+[[rule]]
+name = "Farabel.exe"
+type = "Game"
+
+[[rule]]
+name = "FarChangingTides.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry2.exe"
+type = "Game"
+
+[[rule]]
+name = "FC2Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "FC2BenchmarkTool.exe"
+type = "Game"
+
+[[rule]]
+name = "farcry3_d3d11.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry3.exe"
+type = "Game"
+
+[[rule]]
+name = "farcry3.exe"
+type = "Game"
+
+[[rule]]
+name = "FC3Editor.exe"
+type = "Game"
+
+[[rule]]
+name = "FC3UpdaterSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "FC3BDUpdaterSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "fc3_blooddragon.exe"
+type = "Game"
+
+[[rule]]
+name = "fc3_blooddragon_d3d11.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry4.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry5.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCry6.exe"
+type = "Game"
+
+[[rule]]
+name = "FarCryNewDawn.exe"
+type = "Game"
+
+[[rule]]
+name = "FCPrimal.exe"
+type = "Game"
+
+[[rule]]
+name = "Farever.exe"
+type = "Game"
+
+[[rule]]
+name = "FarFarWest.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FarFarWest-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fargone.exe"
+type = "Game"
+
+[[rule]]
+name = "Farlands.exe"
+type = "Game"
+
+[[rule]]
+name = "FarlandsTinyHarvest.exe"
+type = "Game"
+
+[[rule]]
+name = "SolarlandClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SolarlandClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FarLoneSails.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmD.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmEmpire.exe"
+type = "Game"
+
+[[rule]]
+name = "Farmer Against Potatoes Idle.exe"
+type = "Game"
+
+[[rule]]
+name = "Farm2.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmersDynasty.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmersLife.exe"
+type = "Game"
+
+[[rule]]
+name = "Farm Factory Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzyMegaPack.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzyPizzaParty.exe"
+type = "Game"
+
+[[rule]]
+name = "farm.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy3.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy3_America.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy3_Arctica.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy3_Russia.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy3_Madagascar.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzyGoneFishing.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzyAncientRome.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy_Vikings.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmFrenzy4.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2015.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2015Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2017.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2017Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2019.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2019Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2011.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2011Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2013.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2013Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2022.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2022Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2025.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmingSimulator2025Game.exe"
+type = "Game"
+
+[[rule]]
+name = "Farming and Supermarket Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Far Mining.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmManager.exe"
+type = "Game"
+
+[[rule]]
+name = "Farm Manager 2018.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmManager21.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmManagerWorld.exe"
+type = "Game"
+
+[[rule]]
+name = "Farm RPG.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmTogether.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmTogether2.exe"
+type = "Game"
+
+[[rule]]
+name = "FarmToTable.exe"
+type = "Game"
+
+[[rule]]
+name = "farskyExec.exe"
+type = "Game"
+
+[[rule]]
+name = "Farthest Frontier.exe"
+type = "Game"
+
+[[rule]]
+name = "Fast Food Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "FATAL_FRAME_MOBW.exe"
+type = "Game"
+
+[[rule]]
+name = "FATAL_FRAME_MOL.exe"
+type = "Game"
+
+[[rule]]
+name = "FATAL FURY City of the Wolves.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "CotW-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FatalZone.exe"
+type = "Game"
+
+[[rule]]
+name = "fate.exe"
+type = "Game"
+
+[[rule]]
+name = "fateextellalink.exe"
+type = "Game"
+
+[[rule]]
+name = "hollow-win64vc14-release.exe"
+type = "Game"
+
+[[rule]]
+name = "SLASHER.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "SLASHER-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FateReawakened.exe"
+type = "Game"
+
+[[rule]]
+name = "FateSamuraiRemnant.exe"
+type = "Game"
+
+[[rule]]
+name = "fsn2-win64vc14-release.exe"
+type = "Game"
+
+[[rule]]
+name = "Fate War.exe"
+type = "Game"
+
+[[rule]]
+name = "Fattening_Career.exe"
+type = "Game"
+
+[[rule]]
+name = "faultms1.exe"
+type = "Game"
+
+[[rule]]
+name = "FBCFirebreak.exe"
+type = "Game"
+
+[[rule]]
+name = "FEAR.exe"
+type = "Game"
+
+[[rule]]
+name = "FEARMP.exe"
+type = "Game"
+
+[[rule]]
+name = "FEARXP.exe"
+type = "Game"
+
+[[rule]]
+name = "FEARXP2.exe"
+type = "Game"
+
+[[rule]]
+name = "FEAR2.exe"
+type = "Game"
+
+[[rule]]
+name = "F.E.A.R. 3.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears To Fathom.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears To Fathom - Carson House.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears to Fathom - Ironbark Lookout.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears To Fathom - Norwood Hitchhike.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears to Fathom - Scratch Creek.exe"
+type = "Game"
+
+[[rule]]
+name = "Fears to Fathom - Woodbury Getaway.exe"
+type = "Game"
+
+[[rule]]
+name = "FearSurround.exe"
+type = "Game"
+
+[[rule]]
+name = "Feastopia.exe"
+type = "Game"
+
+[[rule]]
+name = "FeeBay.exe"
+type = "Game"
+
+[[rule]]
+name = "Feed and Grow.exe"
+type = "Game"
+
+[[rule]]
+name = "FeedAndGrowFishLauncher.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FeedingFrenzyTwo.exe"
+type = "Game"
+
+[[rule]]
+name = "Feed the Cups.exe"
+type = "Game"
+
+[[rule]]
+name = "Feed the Cups DEMO.exe"
+type = "Game"
+
+[[rule]]
+name = "ftp.exe"
+type = "Game"
+
+[[rule]]
+name = "feedthequeen.exe"
+type = "Game"
+
+[[rule]]
+name = "Feed the Reactor.exe"
+type = "Game"
+
+[[rule]]
+name = "Feign.exe"
+type = "Game"
+
+[[rule]]
+name = "FelixJumpman.exe"
+type = "Game"
+
+[[rule]]
+name = "fellowship.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Fell Seal.exe"
+type = "Game"
+
+[[rule]]
+name = "Fellwood.exe"
+type = "Game"
+
+[[rule]]
+name = "Female Anchor Next Door.exe"
+type = "Game"
+
+[[rule]]
+name = "FEMBOY called it “MASSAGE”.exe"
+type = "Game"
+
+[[rule]]
+name = "FEMBOY FUTA HOUSE.exe"
+type = "Game"
+
+[[rule]]
+name = "Femboy Futa House.exe"
+type = "Game"
+
+[[rule]]
+name = "Femboy Futa Mania.exe"
+type = "Game"
+
+[[rule]]
+name = "Femboy Survival.exe"
+type = "Game"
+
+[[rule]]
+name = "Femtazio.exe"
+type = "Game"
+
+[[rule]]
+name = "Fernbus-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Ferocious.exe"
+type = "Game"
+
+[[rule]]
+name = "SM.exe"
+type = "Game"
+
+[[rule]]
+name = "FetishLocator.exe"
+type = "Game"
+
+[[rule]]
+name = "FetishLocatorWeek3.exe"
+type = "Game"
+
+[[rule]]
+name = "FetishLocatorWeek2.exe"
+type = "Game"
+
+[[rule]]
+name = "TheTrollGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheTrollGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FEZ.exe"
+type = "Game"
+
+[[rule]]
+name = "Fibbage XL.exe"
+type = "Game"
+
+[[rule]]
+name = "Ficket.exe"
+type = "Game"
+
+[[rule]]
+name = "FickleCardLegend.exe"
+type = "Game"
+
+[[rule]]
+name = "Empires_STEAM.exe"
+type = "Game"
+
+[[rule]]
+name = "FIELDOFGLORY2.EXE"
+type = "Game"
+
+[[rule]]
+name = "FOG2Medieval.EXE"
+type = "Game"
+
+[[rule]]
+name = "Kingdoms.exe"
+type = "Game"
+
+[[rule]]
+name = "FieldsOfMistria.exe"
+type = "Game"
+
+[[rule]]
+name = "Fields XY.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA22_Trial.exe"
+type = "Game"
+
+[[rule]]
+name = "FIFA22.exe"
+type = "Game"
+
+[[rule]]
+name = "FightAngelSE.exe"
+type = "Game"
+
+[[rule]]
+name = "FightCrab.exe"
+type = "Game"
+
+[[rule]]
+name = "FIGHT_N_RAGE.exe"
+type = "Game"
+
+[[rule]]
+name = "FightsInTightSpaces.exe"
+type = "Game"
+
+[[rule]]
+name = "FightTheDragon.exe"
+type = "Game"
+
+[[rule]]
+name = "Figment.exe"
+type = "Game"
+
+[[rule]]
+name = "Fill Up The Hole.exe"
+type = "Game"
+
+[[rule]]
+name = "final_exam.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY II.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY III.exe"
+type = "Game"
+
+[[rule]]
+name = "FF3_Win32.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY IV.exe"
+type = "Game"
+
+[[rule]]
+name = "FF4.exe"
+type = "Game"
+
+[[rule]]
+name = "FF4A.exe"
+type = "Game"
+
+[[rule]]
+name = "FF9.exe"
+type = "Game"
+
+[[rule]]
+name = "FFT_enhanced.exe"
+type = "Game"
+
+[[rule]]
+name = "FFT_classic.exe"
+type = "Game"
+
+[[rule]]
+name = "fftype0hd.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY V.exe"
+type = "Game"
+
+[[rule]]
+name = "FF6_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "FF6.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY VI.exe"
+type = "Game"
+
+[[rule]]
+name = "FFVII.exe"
+type = "Game"
+
+[[rule]]
+name = "FFVII_LAUNCHER.exe"
+type = "Game"
+
+[[rule]]
+name = "FF7_Launcher.exe"
+type = "Game"
+
+[[rule]]
+name = "FF7EC.exe"
+type = "Game"
+
+[[rule]]
+name = "FF8_EN.exe"
+type = "Game"
+
+[[rule]]
+name = "ff7_en.exe"
+type = "Game"
+
+[[rule]]
+name = "ff7rebirth.exe"
+type = "Game"
+
+[[rule]]
+name = "ff7remake.exe"
+type = "Game"
+
+[[rule]]
+name = "ff7remake_.exe"
+type = "Game"
+
+[[rule]]
+name = "FFXII_TZA.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxiii2img.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxiiiimg.exe"
+type = "Game"
+
+[[rule]]
+name = "polcfg.exe"
+type = "Game"
+
+[[rule]]
+name = "polboot.exe"
+type = "Game"
+
+[[rule]]
+name = "FINAL FANTASY XI Config.exe"
+type = "Game"
+
+[[rule]]
+name = "pol.exe"
+type = "Game"
+
+[[rule]]
+name = "startpol.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxiv_dx11.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxivboot.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxivlauncher64.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxivlauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxvi.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxvi_demo.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxvi_demo_original.exe"
+type = "Game"
+
+[[rule]]
+name = "ffxv_s.exe"
+type = "Game"
+
+[[rule]]
+name = "FFX&X-2_Will.exe"
+type = "Game"
+
+[[rule]]
+name = "FFX-2.exe"
+type = "Game"
+
+[[rule]]
+name = "FFX.exe"
+type = "Game"
+
+[[rule]]
+name = "TheEnd.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheEndClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Final War.exe"
+type = "Game"
+
+[[rule]]
+name = "Find 100 Ducks And Blast Them!.exe"
+type = "Game"
+
+[[rule]]
+name = "FF_Train_test.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FF_Train_test-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Finding Paradise.exe"
+type = "Game"
+
+[[rule]]
+name = "Find Matt's Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "Fine Sweeper.exe"
+type = "Game"
+
+[[rule]]
+name = "finndorsets.exe"
+type = "Game"
+
+[[rule]]
+name = "FCS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FCS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FireAlpacaSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Fbwg.exe"
+type = "Game"
+
+[[rule]]
+name = "FFSIgnite.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FFSIgnite-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FG.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FG-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Firehawk.exe"
+type = "Game"
+
+[[rule]]
+name = "FireProWrestlingW.exe"
+type = "Game"
+
+[[rule]]
+name = "Firestone.exe"
+type = "Game"
+
+[[rule]]
+name = "Firewatch.exe"
+type = "Game"
+
+[[rule]]
+name = "Fireworks Mania.exe"
+type = "Game"
+
+[[rule]]
+name = "FCTClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FCTClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FirstCutv2.exe"
+type = "Game"
+
+[[rule]]
+name = "First Day.exe"
+type = "Game"
+
+[[rule]]
+name = "FirstDwarf.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FirstDwarf-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FirstStrikeClassic.exe"
+type = "Game"
+
+[[rule]]
+name = "Fischer'sFishingJourney.exe"
+type = "Game"
+
+[[rule]]
+name = "fishbowl.exe"
+type = "Game"
+
+[[rule]]
+name = "Fishermurs.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "BattleBoats-Win32-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "theFisher.exe"
+type = "Game"
+
+[[rule]]
+name = "FishGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FishGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FishTmp.exe"
+type = "Game"
+
+[[rule]]
+name = "FBS.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FBS-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FishingInc.exe"
+type = "Game"
+
+[[rule]]
+name = "FNA.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FNA-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FishingPlanet.exe"
+type = "Game"
+
+[[rule]]
+name = "Fishing_The_Abyss.exe"
+type = "Game"
+
+[[rule]]
+name = "Fishing_The_Abyss_Aquarium.exe"
+type = "Game"
+
+[[rule]]
+name = "Fish to Dish.exe"
+type = "Game"
+
+[[rule]]
+name = "ZingangGame.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "ZingangGame-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FHUOR2.exe"
+type = "Game"
+
+[[rule]]
+name = "flaf.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "flaf-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FiveNightsAtFloppa.exe"
+type = "Game"
+
+[[rule]]
+name = "FiveNightsatFreddys.exe"
+type = "Game"
+
+[[rule]]
+name = "FiveNightsatFreddys2.exe"
+type = "Game"
+
+[[rule]]
+name = "FiveNightsatFreddys3.exe"
+type = "Game"
+
+[[rule]]
+name = "FiveNightsatFreddys4.exe"
+type = "Game"
+
+[[rule]]
+name = "HalloweenEdition.exe"
+type = "Game"
+
+[[rule]]
+name = "freddys.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "freddys-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "HW2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Five Nights at Freddy's Into the Pit.exe"
+type = "Game"
+
+[[rule]]
+name = "FNAF 1 REMAKE.exe"
+type = "Game"
+
+[[rule]]
+name = "FNAF_SOTM.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FNAF_SOTM-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "fnaf9.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fnaf9-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "SisterLocation.exe"
+type = "Game"
+
+[[rule]]
+name = "FlagGame.exe"
+type = "Game"
+
+[[rule]]
+name = "flashinglights.exe"
+type = "Game"
+
+[[rule]]
+name = "FlashParty.exe"
+type = "Game"
+
+[[rule]]
+name = "Flask.exe"
+type = "Game"
+
+[[rule]]
+name = "FlatOut Mod Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "FlatOut.exe"
+type = "Game"
+
+[[rule]]
+name = "FlatOut 2 Mod Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "FlatOut2.exe"
+type = "Game"
+
+[[rule]]
+name = "Flatout.exe"
+type = "Game"
+
+[[rule]]
+name = "Flatout64_s.exe"
+type = "Game"
+
+[[rule]]
+name = "FlatOut Ultimate Carnage Mod Manager.exe"
+type = "Game"
+
+[[rule]]
+name = "Fouc.exe"
+type = "Game"
+
+[[rule]]
+name = "ELFxNINJA.exe"
+type = "Game"
+
+[[rule]]
+name = "Fling to the Finish.exe"
+type = "Game"
+
+[[rule]]
+name = "Saltpeter.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Saltpeter-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Flippant.exe"
+type = "Game"
+
+[[rule]]
+name = "Flipping is Hard Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "FlipWitch.exe"
+type = "Game"
+
+[[rule]]
+name = "FlockAround.exe"
+type = "Game"
+
+[[rule]]
+name = "Florence.exe"
+type = "Game"
+
+[[rule]]
+name = "FlorensiaEAC.exe"
+type = "Game"
+
+[[rule]]
+name = "Florensia.exe"
+type = "Game"
+
+[[rule]]
+name = "Flotsam.exe"
+type = "Game"
+
+[[rule]]
+name = "Flower.exe"
+type = "Game"
+
+[[rule]]
+name = "flowersblooming-32.exe"
+type = "Game"
+
+[[rule]]
+name = "flowersblooming.exe"
+type = "Game"
+
+[[rule]]
+name = "FlowTrak.exe"
+type = "Game"
+
+[[rule]]
+name = "Fluffy Kitchen Saga.exe"
+type = "Game"
+
+[[rule]]
+name = "Fly Corp.exe"
+type = "Game"
+
+[[rule]]
+name = "FlyKnightPrelude.exe"
+type = "Game"
+
+[[rule]]
+name = "Flyout.exe"
+type = "Game"
+
+[[rule]]
+name = "FMTC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FMTC-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FNaF_World.exe"
+type = "Game"
+
+[[rule]]
+name = "Fobia.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Fobia-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Focus Grove.exe"
+type = "Game"
+
+[[rule]]
+name = "Fogpiercer-demo.exe"
+type = "Game"
+
+[[rule]]
+name = "FolieFatale.exe"
+type = "Game"
+
+[[rule]]
+name = "Folk Tale.exe"
+type = "Game"
+
+[[rule]]
+name = "Food Processing Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "FoolishMortals.exe"
+type = "Game"
+
+[[rule]]
+name = "fam.exe"
+type = "Game"
+
+[[rule]]
+name = "FootballCoach.exe"
+type = "Game"
+
+[[rule]]
+name = "Football Life Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "game64.exe"
+type = "Game"
+
+[[rule]]
+name = "FootLOL Mayhem Edition.exe"
+type = "Game"
+
+[[rule]]
+name = "FootLOLSteam.exe"
+type = "Game"
+
+[[rule]]
+name = "Forager.exe"
+type = "Game"
+
+[[rule]]
+name = "Forage Wizard.exe"
+type = "Game"
+
+[[rule]]
+name = "Forbidden-Fantasy.exe"
+type = "Game"
+
+[[rule]]
+name = "ForbiddenSolitaire.exe"
+type = "Game"
+
+[[rule]]
+name = "FORCED.exe"
+type = "Game"
+
+[[rule]]
+name = "ForceOfNature.exe"
+type = "Game"
+
+[[rule]]
+name = "Force of Warships.exe"
+type = "Game"
+
+[[rule]]
+name = "Forefront_Internal.exe"
+type = "Game"
+
+[[rule]]
+name = "Forensics.exe"
+type = "Game"
+
+[[rule]]
+name = "Forensics Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "LastTrain.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LastTrain-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "LastTrainDemo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "LastTrainDemo-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Forest Hustle.exe"
+type = "Game"
+
+[[rule]]
+name = "Forestrike.exe"
+type = "Game"
+
+[[rule]]
+name = "Foretales.exe"
+type = "Game"
+
+[[rule]]
+name = "ForeverSkies.exe"
+type = "Game"
+
+[[rule]]
+name = "FOREWARNED.exe"
+type = "Game"
+
+[[rule]]
+name = "FMF.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FMF-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FMF2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FMF2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Forgotlings.exe"
+type = "Game"
+
+[[rule]]
+name = "forhonor.exe"
+type = "Game"
+
+[[rule]]
+name = "ASCOfflineModsCooker-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "selkis_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "FORSPOKEN.exe"
+type = "Game"
+
+[[rule]]
+name = "FTK.exe"
+type = "Game"
+
+[[rule]]
+name = "For The King II.exe"
+type = "Game"
+
+[[rule]]
+name = "ForTheQueen.exe"
+type = "Game"
+
+[[rule]]
+name = "Fortify.exe"
+type = "Game"
+
+[[rule]]
+name = "FC_64.exe"
+type = "Game"
+
+[[rule]]
+name = "fortresscraft.exe"
+type = "Game"
+
+[[rule]]
+name = "Forts.exe"
+type = "Game"
+
+[[rule]]
+name = "fortsolis.exe"
+type = "Game"
+
+[[rule]]
+name = "FortuneMill.exe"
+type = "Game"
+
+[[rule]]
+name = "ForzaHorizon4.exe"
+type = "Game"
+
+[[rule]]
+name = "ForzaHorizon5.exe"
+type = "Game"
+
+[[rule]]
+name = "forzahorizon6.exe"
+type = "Game"
+
+[[rule]]
+name = "forza_steamworks_release_final.exe"
+type = "Game"
+
+[[rule]]
+name = "foundation.exe"
+type = "Game"
+
+[[rule]]
+name = "Founders Fortune.exe"
+type = "Game"
+
+[[rule]]
+name = "Foundry.exe"
+type = "Game"
+
+[[rule]]
+name = "War.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "War-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fox Sex Farm.exe"
+type = "Game"
+
+[[rule]]
+name = "FPSChess-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FPSMonitor.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fps-mon64.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fps-mon32.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "fpsVR.exe"
+type = "Game"
+
+[[rule]]
+name = "fpsVRcmd.exe"
+type = "Game"
+
+[[rule]]
+name = "FPVKamikazeDrone.exe"
+type = "Game"
+
+[[rule]]
+name = "FPVLOGIC.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FPVLOGIC-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FPV.SkyDive.exe"
+type = "Game"
+
+[[rule]]
+name = "FBW.exe"
+type = "Game"
+
+[[rule]]
+name = "Fracture Field.exe"
+type = "Game"
+
+[[rule]]
+name = "FragPunk.exe"
+type = "Game"
+
+[[rule]]
+name = "FragNeacClient.exe"
+type = "Game"
+
+[[rule]]
+name = "Fragsurf.exe"
+type = "Game"
+
+[[rule]]
+name = "Fran Bow.exe"
+type = "Game"
+
+[[rule]]
+name = "fhm10.exe"
+type = "Game"
+
+[[rule]]
+name = "fhm11.exe"
+type = "Game"
+
+[[rule]]
+name = "fhm12.exe"
+type = "Game"
+
+[[rule]]
+name = "Fraymakers.exe"
+type = "Game"
+
+[[rule]]
+name = "Pizzeria Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Frederic.exe"
+type = "Game"
+
+[[rule]]
+name = "Freedom.Exe"
+type = "Game"
+
+[[rule]]
+name = "fp.exe"
+type = "Game"
+
+[[rule]]
+name = "FP2.exe"
+type = "Game"
+
+[[rule]]
+name = "Freeman Guerrilla Warfare.exe"
+type = "Game"
+
+[[rule]]
+name = "StartFGW.exe"
+type = "Game"
+
+[[rule]]
+name = "FreeSolitaire.exe"
+type = "Game"
+
+[[rule]]
+name = "FreeStyle2.exe"
+type = "Game"
+
+[[rule]]
+name = "FSeFootball.exe"
+type = "Game"
+
+[[rule]]
+name = "Freeways.exe"
+type = "Game"
+
+[[rule]]
+name = "FreshStart.exe"
+type = "Game"
+
+[[rule]]
+name = "ChloesDesireExpress.exe"
+type = "Game"
+
+[[rule]]
+name = "Julia in Japan.exe"
+type = "Game"
+
+[[rule]]
+name = "Funkin.exe"
+type = "Game"
+
+[[rule]]
+name = "AntipathyPsych.exe"
+type = "Game"
+
+[[rule]]
+name = "Mario.exe"
+type = "Game"
+
+[[rule]]
+name = "Hypnos Lullaby.exe"
+type = "Game"
+
+[[rule]]
+name = "F13.exe"
+type = "Game"
+
+[[rule]]
+name = "SummerCamp.exe"
+type = "Game"
+
+[[rule]]
+name = "Friendly Steps.exe"
+type = "Game"
+
+[[rule]]
+name = "FriendshipwithBenefits.exe"
+type = "Game"
+
+[[rule]]
+name = "Friends vs Friends.exe"
+type = "Game"
+
+[[rule]]
+name = "The_Haunted_Island.exe"
+type = "Game"
+
+[[rule]]
+name = "Froggin Around.exe"
+type = "Game"
+
+[[rule]]
+name = "FROGGY HATES SNOW.exe"
+type = "Game"
+
+[[rule]]
+name = "Frogs.exe"
+type = "Game"
+
+[[rule]]
+name = "From_Dust.exe"
+type = "Game"
+
+[[rule]]
+name = "FROM FEAR.exe"
+type = "Game"
+
+[[rule]]
+name = "From Glory To Goo.exe"
+type = "Game"
+
+[[rule]]
+name = "from Madness with Love.exe"
+type = "Game"
+
+[[rule]]
+name = "FromSpace.exe"
+type = "Game"
+
+[[rule]]
+name = "From_The_Depths.exe"
+type = "Game"
+
+[[rule]]
+name = "Frontier_Hunter.exe"
+type = "Game"
+
+[[rule]]
+name = "Frontline 1942.exe"
+type = "Game"
+
+[[rule]]
+name = "FrontlineLogistics.exe"
+type = "Game"
+
+[[rule]]
+name = "ffow.exe"
+type = "Game"
+
+[[rule]]
+name = "FRONT MISSION 1st Remake.exe"
+type = "Game"
+
+[[rule]]
+name = "Front Mission 3 Remake.exe"
+type = "Game"
+
+[[rule]]
+name = "FrontMissionEvolved.exe"
+type = "Game"
+
+[[rule]]
+name = "Front Office Football Eight.exe"
+type = "Game"
+
+[[rule]]
+name = "Card.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Card-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Frosthaven.exe"
+type = "Game"
+
+[[rule]]
+name = "Kronos.exe"
+type = "Game"
+
+[[rule]]
+name = "Frostpunk.exe"
+type = "Game"
+
+[[rule]]
+name = "Frostpunk2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Frostpunk2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Frostrain.exe"
+type = "Game"
+
+[[rule]]
+name = "Frostrain 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Frozenheim.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Frozenheim-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FrozenShip.exe"
+type = "Game"
+
+[[rule]]
+name = "FrozenSynapse.exe"
+type = "Game"
+
+[[rule]]
+name = "Fruitbus.exe"
+type = "Game"
+
+[[rule]]
+name = "FruitMountain.exe"
+type = "Game"
+
+[[rule]]
+name = "Fruits.exe"
+type = "Game"
+
+[[rule]]
+name = "Fruit Stand Fortune.exe"
+type = "Game"
+
+[[rule]]
+name = "FTLGame.exe"
+type = "Game"
+
+[[rule]]
+name = "FH.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FH-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FP.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FP-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FueledUp.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FueledUp-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fuel Harvest Together.exe"
+type = "Game"
+
+[[rule]]
+name = "TANK.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FullAce.exe"
+type = "Game"
+
+[[rule]]
+name = "FullMojo.exe"
+type = "Game"
+
+[[rule]]
+name = "FullStride.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FullStride-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Throttle.exe"
+type = "Game"
+
+[[rule]]
+name = "FuncKey.exe"
+type = "Game"
+
+[[rule]]
+name = "Funguys.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Funguys-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fun Hospital.exe"
+type = "Game"
+
+[[rule]]
+name = "Funi_Raccoon_Game.exe"
+type = "Game"
+
+[[rule]]
+name = "FunnelRunners.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "StormEscape-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Fun with Ragdolls.exe"
+type = "Game"
+
+[[rule]]
+name = "Furi.exe"
+type = "Game"
+
+[[rule]]
+name = "FurnishMaster.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FurnishMaster-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FurryAimTrainer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FurryAimTrainer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FurryBoss.exe"
+type = "Game"
+
+[[rule]]
+name = "Furry Love.exe"
+type = "Game"
+
+[[rule]]
+name = "Furry Love 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Fury of Dracula.exe"
+type = "Game"
+
+[[rule]]
+name = "FuryUnleashed.exe"
+type = "Game"
+
+[[rule]]
+name = "FutaFight&Fuck.exe"
+type = "Game"
+
+[[rule]]
+name = "FUTA FUCKS FEMBOYS.exe"
+type = "Game"
+
+[[rule]]
+name = "FutaRunner.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "FutaRunner-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Future_Fragments.exe"
+type = "Game"

@@ -1,0 +1,23 @@
+[[rule]]
+name = "transgui"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "transmission-cli"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "transmission-daemon"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "transmission-gtk"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "transmission-qt"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "transmission-remote"
+type = "BG_CPUIO"

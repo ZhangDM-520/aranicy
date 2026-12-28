@@ -1,0 +1,3 @@
+[[rule]]
+name = "pcmanfm-qt"
+type = "LowLatency_RT"

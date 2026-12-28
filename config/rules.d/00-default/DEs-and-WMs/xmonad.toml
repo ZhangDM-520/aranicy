@@ -1,0 +1,7 @@
+[[rule]]
+name = "xmobar"
+type = "Service"
+
+[[rule]]
+name = "xmonad-x86_64-linux"
+type = "LowLatency_RT"

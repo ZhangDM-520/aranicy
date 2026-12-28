@@ -1,0 +1,851 @@
+[[rule]]
+name = "KABOUNCE.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KABOUNCE-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "KabutoPark.exe"
+type = "Game"
+
+[[rule]]
+name = "Kade Engine.exe"
+type = "Game"
+
+[[rule]]
+name = "Kagura_Survivors.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KaguraSurvivors-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "kaiju_no8_the_game.exe"
+type = "Game"
+
+[[rule]]
+name = "Kaiju Princess 2.exe"
+type = "Game"
+
+[[rule]]
+name = "kairo.exe"
+type = "Game"
+
+[[rule]]
+name = "Kaiserpunk.exe"
+type = "Game"
+
+[[rule]]
+name = "Kaizen.exe"
+type = "Game"
+
+[[rule]]
+name = "kakele.exe"
+type = "Game"
+
+[[rule]]
+name = "KakuAncientSeal_protected.exe"
+type = "Game"
+
+[[rule]]
+name = "Kalimba.exe"
+type = "Game"
+
+[[rule]]
+name = "KALPA CosmicSymphony.exe"
+type = "Game"
+
+[[rule]]
+name = "KAMI.exe"
+type = "Game"
+
+[[rule]]
+name = "KAMiBAKO.exe"
+type = "Game"
+
+[[rule]]
+name = "KAMITSUBAKI CITY ENSEMBLE.exe"
+type = "Game"
+
+[[rule]]
+name = "Kandidatos.exe"
+type = "Game"
+
+[[rule]]
+name = "knlterm.exe"
+type = "Game"
+
+[[rule]]
+name = "kaneandlynch.exe"
+type = "Game"
+
+[[rule]]
+name = "KL2.exe"
+type = "Game"
+
+[[rule]]
+name = "Kao the Kangaroo.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kao-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "kao2.exe"
+type = "Game"
+
+[[rule]]
+name = "KARAKARA.exe"
+type = "Game"
+
+[[rule]]
+name = "KarateSurvivor.exe"
+type = "Game"
+
+[[rule]]
+name = "kards.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "kards-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Karma.exe"
+type = "Game"
+
+[[rule]]
+name = "KarmaZoo.exe"
+type = "Game"
+
+[[rule]]
+name = "launchpoint.exe"
+type = "Game"
+
+[[rule]]
+name = "karos.exe"
+type = "Game"
+
+[[rule]]
+name = "project_k.exe"
+type = "Game"
+
+[[rule]]
+name = "kart.exe"
+type = "Game"
+
+[[rule]]
+name = "KartDrift.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KartDrift-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "katamari.exe"
+type = "Game"
+
+[[rule]]
+name = "Katana ZERO.exe"
+type = "Game"
+
+[[rule]]
+name = "Katawa Shoujo.exe"
+type = "Game"
+
+[[rule]]
+name = "KathanaLauncher.exe"
+type = "Game"
+
+[[rule]]
+name = "KathanaGame.exe"
+type = "Game"
+
+[[rule]]
+name = "KathyRain.exe"
+type = "Game"
+
+[[rule]]
+name = "kathyrain.exe"
+type = "Game"
+
+[[rule]]
+name = "KathyRain2.exe"
+type = "Game"
+
+[[rule]]
+name = "KathyRainDirectorsCut.exe"
+type = "Game"
+
+[[rule]]
+name = "GixJK.exe"
+type = "Game"
+
+[[rule]]
+name = "Kayak_VR.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kayak_VR-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Kaz_Win64.exe"
+type = "Game"
+
+[[rule]]
+name = "Kebab Chefs! - Restaurant Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Kebab Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Kebab Chefs! - Restaurant Simulator Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "KeepDigging.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KeepDigging-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "KeepDriving.exe"
+type = "Game"
+
+[[rule]]
+name = "Keeper.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Keeper-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "keeper.exe"
+type = "Game"
+
+[[rule]]
+name = "Keeper's Toll.exe"
+type = "Game"
+
+[[rule]]
+name = "Kaching.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kaching-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectLiftoff.exe"
+type = "Game"
+
+[[rule]]
+name = "ProjectLiftoff-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Keep Me Gifted.exe"
+type = "Game"
+
+[[rule]]
+name = "Keep on Mining!.exe"
+type = "Game"
+
+[[rule]]
+name = "Keep on Mining! - Worlds.exe"
+type = "Game"
+
+[[rule]]
+name = "ktane.exe"
+type = "Game"
+
+[[rule]]
+name = "けものティータイム.exe"
+type = "Game"
+
+[[rule]]
+name = "Kena.exe"
+type = "Game"
+
+[[rule]]
+name = "pillars.exe"
+type = "Game"
+
+[[rule]]
+name = "pillars64.exe"
+type = "Game"
+
+[[rule]]
+name = "kenshi_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "KentuckyRouteZero.exe"
+type = "Game"
+
+[[rule]]
+name = "Keplerth.exe"
+type = "Game"
+
+[[rule]]
+name = "KSP_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "KSP2_x64.exe"
+type = "Game"
+
+[[rule]]
+name = "KeroBlaster.exe"
+type = "Game"
+
+[[rule]]
+name = "KeyWe.exe"
+type = "Game"
+
+[[rule]]
+name = "Kholat.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kholat-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Kiborg-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Kiborg.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kiki.exe"
+type = "Game"
+
+[[rule]]
+name = "Killer7Win.exe"
+type = "Game"
+
+[[rule]]
+name = "Killer Bean.exe"
+type = "Game"
+
+[[rule]]
+name = "KillerChat_Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "KillerFrequency.exe"
+type = "Game"
+
+[[rule]]
+name = "KillerInfectedOU.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KillerInfectedOU-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Killer Inn.exe"
+type = "Game"
+
+[[rule]]
+name = "KillerInstinctX64_r.exe"
+type = "Game"
+
+[[rule]]
+name = "KidGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Diony.exe"
+type = "Game"
+
+[[rule]]
+name = "KillingFloor.exe"
+type = "Game"
+
+[[rule]]
+name = "KFGame.exe"
+type = "Game"
+
+[[rule]]
+name = "Nightfall.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NightfallClient.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "NightfallClient-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "KillingRoom.exe"
+type = "Game"
+
+[[rule]]
+name = "KILL KNIGHT.exe"
+type = "Game"
+
+[[rule]]
+name = "KillKnightRunner.exe"
+type = "Game"
+
+[[rule]]
+name = "revolver.exe"
+type = "Game"
+
+[[rule]]
+name = "Kill The Lich.exe"
+type = "Game"
+
+[[rule]]
+name = "KilnGDKBootstrap.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kiln-WinGDK-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Kindergarten.exe"
+type = "Game"
+
+[[rule]]
+name = "Kindergarten2.exe"
+type = "Game"
+
+[[rule]]
+name = "Kindergarten3.exe"
+type = "Game"
+
+[[rule]]
+name = "Kind Words.exe"
+type = "Game"
+
+[[rule]]
+name = "Kinetic Void.exe"
+type = "Game"
+
+[[rule]]
+name = "KA_KT.exe"
+type = "Game"
+
+[[rule]]
+name = "KA_LIX.exe"
+type = "Game"
+
+[[rule]]
+name = "KAG.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom80s.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS Birth by Sleep FINAL MIX.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS FINAL MIX.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS HD 1.5+2.5 ReMIX.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS II FINAL MIX.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS Re_Chain of Memories.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS Theater.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS 0.2 Birth by Sleep.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS Dream Drop Distance.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS HD 2.8 Final Chapter Prologue.exe"
+type = "Game"
+
+[[rule]]
+name = "WaitTitleProject.exe"
+type = "Game"
+
+[[rule]]
+name = "KINGDOM HEARTS III.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush Alliance.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush Genesis Demo.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush Frontiers.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush Origins.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush.exe"
+type = "Game"
+
+[[rule]]
+name = "Kingdom Rush Vengeance.exe"
+type = "Game"
+
+[[rule]]
+name = "KingdomsAndCastles.exe"
+type = "Game"
+
+[[rule]]
+name = "Reckoning.exe"
+type = "Game"
+
+[[rule]]
+name = "koa.exe"
+type = "Game"
+
+[[rule]]
+name = "kingdoms_of_the_dump.exe"
+type = "Game"
+
+[[rule]]
+name = "KingdomsReborn.exe"
+type = "Game"
+
+[[rule]]
+name = "KingdomTwoCrowns.exe"
+type = "Game"
+
+[[rule]]
+name = "Dawn.exe"
+type = "Game"
+
+[[rule]]
+name = "Dof.exe"
+type = "Game"
+
+[[rule]]
+name = "King of Crabs.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfKinks.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfRetail.exe"
+type = "Game"
+
+[[rule]]
+name = "KingofRetail2.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KingofRetail2-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "KingOfTheCastle.exe"
+type = "Game"
+
+[[rule]]
+name = "kingpin.exe"
+type = "Game"
+
+[[rule]]
+name = "kb.exe"
+type = "Game"
+
+[[rule]]
+name = "KBDarkside.exe"
+type = "Game"
+
+[[rule]]
+name = "KingsBounty2.exe"
+type = "Game"
+
+[[rule]]
+name = "KingsBounty.exe"
+type = "Game"
+
+[[rule]]
+name = "KBWotN.exe"
+type = "Game"
+
+[[rule]]
+name = "King's Orders.exe"
+type = "Game"
+
+[[rule]]
+name = "KingsQuest.exe"
+type = "Game"
+
+[[rule]]
+name = "KinitoPET.exe"
+type = "Game"
+
+[[rule]]
+name = "lense.exe"
+type = "Game"
+
+[[rule]]
+name = "Kink Inc Steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Kinkoi.exe"
+type = "Game"
+
+[[rule]]
+name = "Kinky Cats.exe"
+type = "Game"
+
+[[rule]]
+name = "Kiosk.exe"
+type = "Game"
+
+[[rule]]
+name = "Kitaria Fables.exe"
+type = "Game"
+
+[[rule]]
+name = "Kitchen_Simulator.exe"
+type = "Game"
+
+[[rule]]
+name = "Kitchen Wars.exe"
+type = "Game"
+
+[[rule]]
+name = "Kitman.exe"
+type = "Game"
+
+[[rule]]
+name = "Kittens Game.exe"
+type = "Game"
+
+[[rule]]
+name = "matchmaker.exe"
+type = "Game"
+
+[[rule]]
+name = "Kiwi Clicker.exe"
+type = "Game"
+
+[[rule]]
+name = "KLETKA.exe"
+type = "Game"
+
+[[rule]]
+name = "Klonoa.exe"
+type = "Game"
+
+[[rule]]
+name = "Knightfall.exe"
+type = "Game"
+
+[[rule]]
+name = "Knightica.exe"
+type = "Game"
+
+[[rule]]
+name = "Knightly_passions.exe"
+type = "Game"
+
+[[rule]]
+name = "Knightly_passions-32.exe"
+type = "Game"
+
+[[rule]]
+name = "KnightOnLine.exe"
+type = "Game"
+
+[[rule]]
+name = "KM_TPR.exe"
+type = "Game"
+
+[[rule]]
+name = "Knights_and_Merchants_steam.exe"
+type = "Game"
+
+[[rule]]
+name = "Puzzle_KaM.exe"
+type = "Game"
+
+[[rule]]
+name = "KnightsEnd.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "KnightsEnd-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "KnightShift.exe"
+type = "Game"
+
+[[rule]]
+name = "KnightsInTightSpaces.exe"
+type = "Game"
+
+[[rule]]
+name = "braveknights.exe"
+type = "Game"
+
+[[rule]]
+name = "KoH.exe"
+type = "Game"
+
+[[rule]]
+name = "Sovereign.exe"
+type = "Game"
+
+[[rule]]
+name = "knightspp.exe"
+type = "Game"
+
+[[rule]]
+name = "kopp2.exe"
+type = "Game"
+
+[[rule]]
+name = "knock.cfg.exe"
+type = "Game"
+
+[[rule]]
+name = "knock.exe"
+type = "Game"
+
+[[rule]]
+name = "Knock.exe"
+type = "Game"
+
+[[rule]]
+name = "KoboldKare.exe"
+type = "Game"
+
+[[rule]]
+name = "fableverse.exe"
+type = "Game"
+
+[[rule]]
+name = "Koltera 2.exe"
+type = "Game"
+
+[[rule]]
+name = "Komadori Inn.exe"
+type = "Game"
+
+[[rule]]
+name = "Kona.exe"
+type = "Game"
+
+[[rule]]
+name = "KotamaAcademyCitadel.exe"
+type = "Game"
+
+[[rule]]
+name = "FPSAimTrainer-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "FPSAimTrainer.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kristala.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "Kristala-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "krita.exe"
+type = "Game"
+
+[[rule]]
+name = "kritarunner.exe"
+type = "Game"
+
+[[rule]]
+name = "Official Krunker.io Client.exe"
+type = "Game"
+
+[[rule]]
+name = "kknd2.exe"
+type = "Game"
+
+[[rule]]
+name = "KKND2.exe"
+type = "Game"
+
+[[rule]]
+name = "Kukoro Stream chat games.exe"
+type = "Game"
+
+[[rule]]
+name = "KuloNiku.exe"
+type = "Game"
+
+[[rule]]
+name = "KungFuStrike.exe"
+type = "Game"
+
+[[rule]]
+name = "KunitsuGami.exe"
+type = "Game"
+
+[[rule]]
+name = "Kuroinu Redux.exe"
+type = "Game"
+
+[[rule]]
+name = "TheChase.exe"
+type = "BG_CPUIO"
+
+[[rule]]
+name = "TheChase-Win64-Shipping.exe"
+type = "Game"
+
+[[rule]]
+name = "Kynseed.exe"
+type = "Game"
+
+[[rule]]
+name = "kyoto_xanadu.exe"
+type = "Game"

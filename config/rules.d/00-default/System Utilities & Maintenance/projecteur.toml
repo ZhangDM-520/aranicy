@@ -1,0 +1,3 @@
+[[rule]]
+name = "projecteur"
+type = "BG_CPUIO"

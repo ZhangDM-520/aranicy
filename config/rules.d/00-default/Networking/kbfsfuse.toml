@@ -1,0 +1,3 @@
+[[rule]]
+name = "kbfsfuse"
+type = "BG_CPUIO"

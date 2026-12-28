@@ -1,0 +1,11 @@
+[[rule]]
+name = "dbus-daemon"
+type = "Service"
+
+[[rule]]
+name = "dbus-broker"
+type = "Service"
+
+[[rule]]
+name = "dbus-broker-launch"
+type = "Service"

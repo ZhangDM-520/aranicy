@@ -1,0 +1,3 @@
+[[rule]]
+name = "fossilize_replay"
+type = "BG_CPUIO"

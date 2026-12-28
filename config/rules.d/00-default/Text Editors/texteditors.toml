@@ -1,0 +1,155 @@
+[[rule]]
+name = "anytype"
+type = "Doc-View"
+
+[[rule]]
+name = "anytypeHelper"
+type = "Doc-View"
+
+[[rule]]
+name = "atom"
+type = "Doc-View"
+
+[[rule]]
+name = "pulsar"
+type = "Doc-View"
+
+[[rule]]
+name = "codium"
+type = "Doc-View"
+
+[[rule]]
+name = "code"
+type = "Doc-View"
+
+[[rule]]
+name = "code-insiders"
+type = "Doc-View"
+
+[[rule]]
+name = "code.js"
+type = "Doc-View"
+
+[[rule]]
+name = "micro"
+type = "Doc-View"
+
+[[rule]]
+name = "nvim"
+type = "Doc-View"
+
+[[rule]]
+name = "vim"
+type = "Doc-View"
+
+[[rule]]
+name = "lapce"
+type = "Doc-View"
+
+[[rule]]
+name = "sublime_merge"
+type = "Doc-View"
+
+[[rule]]
+name = "sublime-text"
+type = "Doc-View"
+
+[[rule]]
+name = "nano"
+type = "Doc-View"
+
+[[rule]]
+name = "plugin_host"
+type = "Doc-View"
+
+[[rule]]
+name = "subl3"
+type = "Doc-View"
+
+[[rule]]
+name = "sublime_text"
+type = "Doc-View"
+
+[[rule]]
+name = "kate"
+type = "Doc-View"
+
+[[rule]]
+name = "emacs"
+type = "Doc-View"
+
+[[rule]]
+name = "emacsclient"
+type = "Doc-View"
+
+[[rule]]
+name = "kak"
+type = "Doc-View"
+
+[[rule]]
+name = "hx"
+type = "Doc-View"
+
+[[rule]]
+name = "zed-editor"
+type = "Doc-View"
+
+[[rule]]
+name = "texworks"
+type = "Doc-View"
+
+[[rule]]
+name = "cosmic-edit"
+type = "Doc-View"
+
+[[rule]]
+name = "idea"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "pycharm"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "webstorm"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "phpstorm"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "clion"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "Rider.Backend"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "goland"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "rider"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "rubymine"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "datagrip"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "rustrover"
+type = "Heavy_CPU"
+
+[[rule]]
+name = "mochi"
+type = "Doc-View"
+
+[[rule]]
+name = "notepad++.exe"
+type = "Doc-View"

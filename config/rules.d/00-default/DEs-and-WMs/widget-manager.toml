@@ -1,0 +1,23 @@
+[[rule]]
+name = "ags"
+type = "Doc-View"
+
+[[rule]]
+name = "rofi"
+type = "Doc-View"
+
+[[rule]]
+name = "wofi"
+type = "Doc-View"
+
+[[rule]]
+name = "tofi"
+type = "Doc-View"
+
+[[rule]]
+name = "tofi-run"
+type = "Doc-View"
+
+[[rule]]
+name = "tofi-drun"
+type = "Doc-View"

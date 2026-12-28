@@ -1,0 +1,3 @@
+[[rule]]
+name = "tiny-rdm"
+type = "BG_CPUIO"

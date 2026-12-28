@@ -1,0 +1,11 @@
+[[rule]]
+name = "bspwm"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "bspc"
+type = "LowLatency_RT"
+
+[[rule]]
+name = "bsp-layout"
+type = "LowLatency_RT"

@@ -1,0 +1,7 @@
+[[rule]]
+name = "sopcast-player"
+type = "Player-Video"
+
+[[rule]]
+name = "sopcast-player.py"
+type = "Player-Video"

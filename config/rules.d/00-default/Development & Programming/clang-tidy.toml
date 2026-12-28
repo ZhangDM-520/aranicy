@@ -1,0 +1,3 @@
+[[rule]]
+name = "clang-tidy"
+type = "BG_CPUIO"

@@ -1,0 +1,15 @@
+[[rule]]
+name = "obs"
+type = "Player-Video"
+
+[[rule]]
+name = "obs-studio"
+type = "Player-Video"
+
+[[rule]]
+name = "obs-ffmpeg-mux"
+type = "Player-Video"
+
+[[rule]]
+name = "obs-nvenc-test"
+type = "Player-Video"
